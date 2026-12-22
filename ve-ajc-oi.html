@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Về AJC ƠI! - Câu chuyện, mục tiêu và đội ngũ thực hiện</title>
+  <meta name="description" content="AJC ƠI! là dự án website được xây dựng bởi nhóm sinh viên năm 4 chuyên ngành Truyền thông đa phương tiện, Học viện Báo chí và Tuyên truyền, trong khuôn khổ học phần Thiết kế Web và Ứng dụng.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css?v=pre-web2">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Bỏ qua đến nội dung chính</a>
+
+  <!-- Shared Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="AJC ƠI! - Về trang chủ">
+        <img class="brand-mark" src="assets/images/logo-ajc.png" alt="Logo Học viện Báo chí và Tuyên truyền" width="44" height="44">
+        <span>
+          AJC ƠI!
+          <span class="brand-tagline">36 Xuân Thủy</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-hoc-tap">
+              Học tập
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-hoc-tap" class="nav-dropdown" hidden>
+              <li><a href="kham-pha-ajc.html">Khám phá AJC<span>Tổng quan trường, khoa và ngành học</span></a></li>
+              <li><a href="chuyen-hoc-hanh.html">Chuyện học hành<span>Tín chỉ, học bổng và bí kíp ôn thi</span></a></li>
+              <li><a href="ajc-sos.html">AJC SOS<span>Xử lý nhanh sự cố khẩn cấp</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-cong-dong">
+              Cộng đồng
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-cong-dong" class="nav-dropdown" hidden>
+              <li><a href="kham-pha-clb.html">Khám phá CLB<span>Hơn 40 câu lạc bộ và đội nhóm</span></a></li>
+              <li><a href="goc-sinh-vien.html">Góc sinh viên<span>Chia sẻ kinh nghiệm từ AJC-ers</span></a></li>
+              <li><a href="su-kien-ajc.html">Sự kiện AJC<span>Lịch hoạt động và lễ hội nổi bật</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-doi-song">
+              Đời sống
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-doi-song" class="nav-dropdown" hidden>
+              <li><a href="kham-pha-truong.html">Khám phá trường<span>Bản đồ tòa nhà và không gian học</span></a></li>
+              <li><a href="tien-ich-sinh-vien.html">Tiện ích sinh viên<span>Thư viện, gửi xe, photo, xe buýt</span></a></li>
+              <li><a href="an-uong-quanh-truong.html">Ăn uống quanh trường<span>Quán ngon và cà phê chạy deadline</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-ho-tro">
+              Hỗ trợ
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-ho-tro" class="nav-dropdown" hidden>
+              <li><a href="faq.html">FAQ<span>Câu hỏi thường gặp cho sinh viên</span></a></li>
+              <li><a href="timeline-ajc.html">Timeline AJC<span>Các mốc quan trọng trong năm học</span></a></li>
+              <li><a href="lien-he-gop-y.html">Liên hệ &amp; góp ý<span>Gửi câu hỏi hoặc cộng tác nội dung</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="ve-ajc-oi.html">Về AJC ƠI!</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-search aria-label="Mở tìm kiếm toàn trang (phím tắt /)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="search-btn-label">Tìm kiếm</span>
+          <span class="kbd-hint" aria-hidden="true">/</span>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="Mở menu điều hướng">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop" hidden></div>
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Menu di động" hidden>
+    <div class="mobile-drawer-header">
+      <strong style="color:var(--color-navy); font-size:1.1rem;">Menu AJC ƠI!</strong>
+      <button type="button" class="icon-btn" data-mobile-menu-close aria-label="Đóng menu">&times;</button>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Học tập</p>
+      <ul class="mobile-nav-links">
+        <li><a href="kham-pha-ajc.html">Khám phá AJC</a></li>
+        <li><a href="chuyen-hoc-hanh.html">Chuyện học hành</a></li>
+        <li><a href="ajc-sos.html">AJC SOS</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Cộng đồng</p>
+      <ul class="mobile-nav-links">
+        <li><a href="kham-pha-clb.html">Khám phá CLB</a></li>
+        <li><a href="goc-sinh-vien.html">Góc sinh viên</a></li>
+        <li><a href="su-kien-ajc.html">Sự kiện AJC</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Đời sống</p>
+      <ul class="mobile-nav-links">
+        <li><a href="kham-pha-truong.html">Khám phá trường</a></li>
+        <li><a href="tien-ich-sinh-vien.html">Tiện ích sinh viên</a></li>
+        <li><a href="an-uong-quanh-truong.html">Ăn uống quanh trường</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Hỗ trợ &amp; Giới thiệu</p>
+      <ul class="mobile-nav-links">
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="timeline-ajc.html">Timeline AJC</a></li>
+        <li><a href="lien-he-gop-y.html">Liên hệ &amp; góp ý</a></li>
+        <li><a href="ve-ajc-oi.html">Về AJC ƠI!</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <nav aria-label="Đường dẫn trang">
+        <ol class="breadcrumb">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><span aria-current="page">Về AJC ƠI!</span></li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. Sunrise Hero + Subtle Watermark + Winding Yellow Ribbon -->
+    <section class="sippa-hero sippa-hero--sunrise watermark-bg" data-watermark="AJC ƠI!" aria-labelledby="about-title">
+      <div class="container">
+        <div class="sippa-hero-grid">
+          <div>
+            <span class="sticker-badge">Từ sinh viên, dành cho sinh viên</span>
+            <h1 id="about-title" class="sippa-hero-title mt-1">Về AJC ƠI!</h1>
+            <p class="mb-0">Một không gian để tìm kiếm thông tin, kết nối cộng đồng, chia sẻ trải nghiệm và cùng nhau tạo nên những năm tháng đại học đáng nhớ tại AJC.</p>
+          </div>
+          <div style="display:flex; justify-content:flex-end;">
+            <div class="floating-preview" style="max-width:340px;">
+              <span class="pill pill-navy">AJC ƠI!</span>
+              <p class="mt-1" style="font-weight:800; color:var(--color-navy); font-size:1.15rem;">AJC-ers hỏi gì có đó</p>
+              <p class="mb-0">Dự án website của nhóm sinh viên năm 4 chuyên ngành Truyền thông đa phương tiện, Học viện Báo chí và Tuyên truyền.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Winding Yellow Curved Text Ribbon -->
+      <div class="winding-ribbon hero-ribbon" aria-hidden="true">
+        <svg viewBox="0 0 1440 165">
+          <defs>
+            <path id="about-hero-curve" d="M -80,98 C 280,22 560,158 920,76 C 1180,20 1340,126 1540,72"/>
+          </defs>
+          <use href="#about-hero-curve" fill="none" stroke="#fbed22" stroke-width="54" stroke-linecap="round"/>
+          <text dy="10">
+            <textPath href="#about-hero-curve">DO SINH VIÊN • VÌ SINH VIÊN • HỌC VIỆN BÁO CHÍ VÀ TUYÊN TRUYỀN • MINH BẠCH • THÂN THIỆN •</textPath>
+          </text>
+        </svg>
+      </div>
+
+      <div class="scallop-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 64" preserveAspectRatio="none">
+          <path fill="#faf7f0" d="M0,26 Q120,64 240,26 T480,26 T720,26 T960,26 T1200,26 T1440,26 L1440,64 L0,64 Z"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="manifesto-heading">
+      <div class="container" data-reveal>
+        <h2 id="manifesto-heading" class="editorial-statement">Bắt đầu từ những câu hỏi rất đỗi quen thuộc: <span class="inline-pill inline-pill--yellow">Đăng ký tín chỉ?</span> <span class="inline-pill inline-pill--sage">Hôm nay ăn gì?</span> <span class="inline-pill inline-pill--lavender">Chọn CLB nào?</span></h2>
+      </div>
+    </section>
+
+    <section class="section section--warm" aria-labelledby="mission-heading">
+      <div class="container" data-reveal>
+        <h2 id="mission-heading" style="text-align:center;">2. AJC ƠI! là gì?</h2>
+        <div class="about-split">
+          <figure class="about-photo">
+            <img src="assets/images/goc-sinh-vien/hero-goc-sinh-vien.jpg" alt="Sinh viên Học viện Báo chí và Tuyên truyền tại khuôn viên 36 Xuân Thủy" loading="lazy">
+          </figure>
+          <div>
+            <span class="about-kicker">Dự án sinh viên TTĐPT</span>
+            <p class="about-lead">AJC ƠI! là dự án website được xây dựng bởi nhóm sinh viên năm 4 chuyên ngành Truyền thông đa phương tiện, Học viện Báo chí và Tuyên truyền, trong khuôn khổ học phần Thiết kế Web và Ứng dụng.</p>
+            <p class="about-body">Website hướng đến việc xây dựng một không gian thông tin tập trung, gần gũi và dễ tiếp cận dành cho cộng đồng sinh viên AJC. Từ những thông tin về học tập, thủ tục hành chính, câu lạc bộ, sự kiện đến các tiện ích và câu chuyện đời sống sinh viên, AJC ƠI! mong muốn giúp người dùng dễ dàng tìm kiếm những nội dung phù hợp với nhu cầu của mình.</p>
+            <blockquote class="about-pullquote">Không chỉ là nơi tra cứu thông tin, AJC ƠI! còn là không gian để mỗi sinh viên được chia sẻ, kết nối và khám phá những màu sắc khác nhau của cuộc sống tại Học viện.</blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="story-heading">
+      <div class="container" data-reveal>
+        <h2 id="story-heading" style="text-align:center;">3. Câu chuyện hình thành</h2>
+        <p style="text-align:center; font-weight:700; color:var(--color-indigo); margin-bottom:0.5rem;">Bắt đầu từ những câu hỏi rất đỗi quen thuộc...</p>
+        <ul class="sr-only">
+          <li>Đăng ký tín chỉ như thế nào?</li>
+          <li>Mất thẻ sinh viên thì phải làm gì?</li>
+          <li>Hôm nay ăn gì quanh trường?</li>
+          <li>Nên tham gia câu lạc bộ nào?</li>
+        </ul>
+      </div>
+      <div class="winding-ribbon" style="margin-block:0.5rem 1.75rem;" aria-hidden="true">
+        <svg viewBox="0 0 1440 165">
+          <defs>
+            <path id="about-story-curve" d="M -80,82 C 260,152 560,18 900,90 C 1150,145 1320,30 1540,86"/>
+          </defs>
+          <use href="#about-story-curve" fill="none" stroke="#fbed22" stroke-width="56" stroke-linecap="round"/>
+          <text dy="10">
+            <textPath href="#about-story-curve">ĐĂNG KÝ TÍN CHỈ NHƯ THẾ NÀO? • MẤT THẺ SINH VIÊN THÌ PHẢI LÀM GÌ? • HÔM NAY ĂN GÌ QUANH TRƯỜNG? • NÊN THAM GIA CÂU LẠC BỘ NÀO? •</textPath>
+          </text>
+        </svg>
+      </div>
+      <div class="container" data-reveal>
+        <div class="about-split" style="margin-top:0.5rem;">
+          <div>
+            <span class="about-kicker">Khởi nguồn từ đời sống AJC</span>
+            <p class="about-body">Trong quá trình học tập tại AJC, sinh viên có thể gặp phải rất nhiều câu hỏi liên quan đến học tập và đời sống. Tuy nhiên, thông tin đôi khi nằm rải rác trên nhiều website, fanpage, hội nhóm và các kênh khác nhau, khiến việc tìm kiếm trở nên mất thời gian.</p>
+            <p class="about-body">Xuất phát từ chính những vấn đề gần gũi ấy, chúng mình mong muốn xây dựng một website giúp sinh viên chủ động tiếp cận thông tin, dễ dàng tìm được hướng giải quyết và khám phá thêm những trải nghiệm thú vị tại Học viện.</p>
+            <blockquote class="about-pullquote">Từ đó, AJC ƠI! ra đời với mong muốn trở thành một người bạn đồng hành trong hành trình đại học của mỗi AJC-er.</blockquote>
+          </div>
+          <figure class="about-photo about-photo--sage">
+            <img src="assets/images/kham-pha-truong/checkin-hanh-lang.jpg" alt="Hành lang giảng đường Học viện Báo chí và Tuyên truyền" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--warm" aria-labelledby="naming-heading">
+      <div class="container" data-reveal>
+        <h2 id="naming-heading" style="text-align:center;">4. Ý nghĩa tên gọi và slogan</h2>
+        <div class="about-duo">
+          <div class="about-duo-col">
+            <span class="about-kicker">Ý nghĩa tên gọi</span>
+            <p class="about-display-word">AJC ƠI!</p>
+            <p class="about-body">“AJC ƠI!” được lấy cảm hứng từ cách gọi thân thuộc trong giao tiếp hằng ngày. Từ “ơi” tạo cảm giác gần gũi, tự nhiên, giống như khi chúng ta gọi một người bạn mỗi lúc cần giúp đỡ hoặc muốn chia sẻ điều gì đó.</p>
+            <p class="about-body mb-0">Tên gọi thể hiện mong muốn xây dựng một website thân thiện, không tạo khoảng cách với người dùng và mang đậm tinh thần của cộng đồng sinh viên AJC.</p>
+          </div>
+          <div class="about-duo-col">
+            <span class="about-kicker">Ý nghĩa slogan</span>
+            <p class="about-display-word about-display-word--accent">AJC-ers hỏi gì có đó</p>
+            <p class="about-body">“AJC-ers hỏi gì có đó” thể hiện định hướng trở thành một nơi tra cứu thông tin đa dạng, hỗ trợ sinh viên tìm kiếm câu trả lời cho những vấn đề thường gặp trong quá trình học tập và sinh hoạt tại Học viện.</p>
+            <p class="about-body mb-0">Slogan mang cách diễn đạt trẻ trung, dễ nhớ và phù hợp với đối tượng sinh viên.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="pillars-heading">
+      <div class="container" data-reveal>
+        <h2 id="pillars-heading" style="text-align:center;">5. Mục tiêu của AJC ƠI!</h2>
+        <div class="card-grid-2">
+          <article class="bento-card bento-card--sage"><h3>Tối ưu việc tìm kiếm thông tin</h3><p class="mb-0">Giúp sinh viên tiếp cận những thông tin cần thiết một cách nhanh chóng và thuận tiện.</p></article>
+          <article class="bento-card bento-card--lavender"><h3>Hỗ trợ đời sống sinh viên</h3><p class="mb-0">Cung cấp hướng dẫn và gợi ý giải quyết những vấn đề thường gặp trong cuộc sống đại học.</p></article>
+          <article class="bento-card bento-card--soft-yellow"><h3>Kết nối cộng đồng</h3><p class="mb-0">Tạo không gian giới thiệu hoạt động, câu lạc bộ và chia sẻ những câu chuyện của sinh viên.</p></article>
+          <article class="bento-card bento-card--blush"><h3>Lan tỏa những giá trị tích cực</h3><p class="mb-0">Góp phần xây dựng một cộng đồng sinh viên năng động, chủ động, sáng tạo và gắn kết.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--warm" aria-labelledby="principles-heading">
+      <div class="container" data-reveal>
+        <h2 id="principles-heading" style="text-align:center;">6. AJC ƠI! dành cho ai?</h2>
+        <div class="card-grid-3">
+          <article class="bento-card bento-card--yellow">
+            <h3>Tân sinh viên</h3>
+            <p class="mb-0">Những bạn đang trong quá trình làm quen với môi trường đại học, cần tìm hiểu về Học viện, phương pháp học tập, các thủ tục và hoạt động sinh viên.</p>
+          </article>
+          <article class="bento-card bento-card--sage">
+            <h3>Sinh viên đang theo học tại AJC</h3>
+            <p class="mb-0">Những bạn có nhu cầu tra cứu thông tin, giải quyết các vấn đề trong học tập, tìm kiếm tiện ích và khám phá các hoạt động của cộng đồng sinh viên.</p>
+          </article>
+          <article class="bento-card bento-card--lavender">
+            <h3>Học sinh quan tâm đến AJC</h3>
+            <p class="mb-0">Những bạn đang tìm hiểu về Học viện và mong muốn có thêm góc nhìn thực tế về môi trường học tập, hoạt động ngoại khóa và đời sống sinh viên tại đây.</p>
+          </article>
+        </div>
+
+        <h2 id="values-heading" style="margin-top:2.5rem; text-align:center;">7. Những giá trị chúng mình hướng đến</h2>
+        <div class="value-tags-wrap" role="list" aria-label="Danh sách giá trị hướng đến">
+          <div class="value-tags-row">
+            <button type="button" class="value-tag value-tag--yellow" role="listitem" data-cursor-tip="Nội dung xuất phát từ nhu cầu thực tế của sinh viên.">Hữu ích</button>
+            <button type="button" class="value-tag value-tag--sage" role="listitem" data-cursor-tip="Ưu tiên nguồn thông tin chính thức, kiểm chứng nội dung trước khi đăng tải.">Tin cậy</button>
+            <button type="button" class="value-tag value-tag--lavender" role="listitem" data-cursor-tip="Sử dụng ngôn ngữ trẻ trung, dễ hiểu và phù hợp với sinh viên.">Gần gũi</button>
+          </div>
+          <div class="value-tags-row">
+            <button type="button" class="value-tag value-tag--blush" role="listitem" data-cursor-tip="Kết hợp bài viết, hình ảnh, video và các hình thức truyền thông đa phương tiện.">Sáng tạo</button>
+            <button type="button" class="value-tag value-tag--soft-yellow" role="listitem" data-cursor-tip="Khuyến khích sinh viên chia sẻ trải nghiệm, đóng góp ý kiến và hỗ trợ lẫn nhau.">Kết nối</button>
+          </div>
+        </div>
+        <div id="value-cursor-tooltip" class="cursor-tooltip" role="tooltip" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="team-heading">
+      <div class="container" data-reveal>
+        <h2 id="team-heading" style="text-align:center;">8. Đội ngũ thực hiện</h2>
+        <p style="text-align:center; font-weight:800; color:var(--color-indigo); margin-bottom:0.75rem;">Những người đứng sau AJC ƠI!</p>
+        <p style="text-align:center; max-width:74ch; margin-inline:auto;">Chúng mình là những sinh viên năm 4 chuyên ngành Truyền thông đa phương tiện tại Học viện Báo chí và Tuyên truyền. Với những trải nghiệm tích lũy trong quá trình học tập, chúng mình mong muốn vận dụng kiến thức chuyên ngành để xây dựng một sản phẩm có giá trị thực tiễn đối với cộng đồng sinh viên.</p>
+        <p style="text-align:center; max-width:74ch; margin-inline:auto;">AJC ƠI! là kết quả của quá trình nghiên cứu, lên ý tưởng, sản xuất nội dung, thiết kế giao diện và phát triển website của các thành viên trong nhóm.</p>
+        <p class="mb-0" style="text-align:center; max-width:74ch; margin-inline:auto;">Thông qua dự án, chúng mình hy vọng có thể đóng góp một phần nhỏ vào việc cải thiện trải nghiệm tìm kiếm thông tin và đời sống sinh viên tại Học viện.</p>
+
+        <h2 id="message-heading" style="margin-top:2.5rem; text-align:center;">9. Lời nhắn từ AJC ƠI!</h2>
+        <div class="bento-card bento-card--navy mt-1">
+          <div class="section-header mb-0" style="align-items:center;">
+            <div>
+              <h3 style="color:var(--color-yellow); margin-top:0; margin-bottom:0.45rem;">Thanh xuân tại AJC sẽ thú vị hơn khi chúng ta đồng hành cùng nhau.</h3>
+              <p class="mb-0">AJC ƠI! có thể chưa có tất cả câu trả lời, nhưng chúng mình luôn sẵn sàng lắng nghe và hoàn thiện từng ngày. Mỗi ý kiến đóng góp, mỗi câu chuyện được chia sẻ đều là một phần giúp website trở nên hữu ích hơn.</p>
+            </div>
+            <a class="btn btn-yellow" href="lien-he-gop-y.html">Gửi góp ý cho chúng mình &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-logo" href="index.html" style="color:var(--color-white); padding-left:0;">
+            <img class="brand-mark" src="assets/images/logo-ajc.png" alt="Logo Học viện Báo chí và Tuyên truyền" width="44" height="44">
+            <span>AJC ƠI!</span>
+          </a>
+          <p style="color:#e6e8ff; margin-top:0.75rem; font-size:0.92rem;">
+            Trang web do nhóm sinh viên Học viện Báo chí và Tuyên truyền (36 Xuân Thủy, Cầu Giấy, Hà Nội) xây dựng với mục đích học tập và hỗ trợ cộng đồng sinh viên.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Học tập</h2>
+          <ul class="footer-links">
+            <li><a href="kham-pha-ajc.html">Khám phá AJC</a></li>
+            <li><a href="chuyen-hoc-hanh.html">Chuyện học hành</a></li>
+            <li><a href="ajc-sos.html">AJC SOS</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Cộng đồng</h2>
+          <ul class="footer-links">
+            <li><a href="kham-pha-clb.html">Khám phá CLB</a></li>
+            <li><a href="goc-sinh-vien.html">Góc sinh viên</a></li>
+            <li><a href="su-kien-ajc.html">Sự kiện AJC</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Đời sống</h2>
+          <ul class="footer-links">
+            <li><a href="kham-pha-truong.html">Khám phá trường</a></li>
+            <li><a href="tien-ich-sinh-vien.html">Tiện ích sinh viên</a></li>
+            <li><a href="an-uong-quanh-truong.html">Ăn uống quanh trường</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Hỗ trợ</h2>
+          <ul class="footer-links">
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="timeline-ajc.html">Timeline AJC</a></li>
+            <li><a href="lien-he-gop-y.html">Liên hệ &amp; góp ý</a></li>
+            <li><a href="ve-ajc-oi.html">Về AJC ƠI!</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2025 - 2026 AJC ƠI! Dự án sinh viên phi lợi nhuận. Không phải cổng thông tin chính thức của Học viện.</span>
+        <span>Chuẩn tiếp cận WCAG 2.1 AA</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site-data.js?v=pre-web2"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    (function () {
+      var tip = document.getElementById("value-cursor-tooltip");
+      var tags = document.querySelectorAll("[data-cursor-tip]");
+      if (!tip || !tags.length) return;
+
+      function positionTip(clientX, clientY) {
+        var offsetX = 16;
+        var offsetY = 18;
+        var rect = tip.getBoundingClientRect();
+        var x = clientX + offsetX;
+        var y = clientY + offsetY;
+        if (x + rect.width > window.innerWidth - 12) {
+          x = Math.max(12, clientX - rect.width - 14);
+        }
+        if (y + rect.height > window.innerHeight - 12) {
+          y = Math.max(12, clientY - rect.height - 14);
+        }
+        tip.style.transform = "translate3d(" + x + "px, " + y + "px, 0)";
+      }
+
+      function showFor(el, clientX, clientY) {
+        tip.textContent = el.getAttribute("data-cursor-tip") || "";
+        tip.setAttribute("aria-hidden", "false");
+        tip.classList.add("is-visible");
+        positionTip(clientX, clientY);
+      }
+
+      function hideTip() {
+        tip.classList.remove("is-visible");
+        tip.setAttribute("aria-hidden", "true");
+      }
+
+      tags.forEach(function (tag) {
+        tag.addEventListener("pointerenter", function (e) {
+          showFor(tag, e.clientX, e.clientY);
+        });
+        tag.addEventListener("pointermove", function (e) {
+          if (tip.classList.contains("is-visible")) {
+            positionTip(e.clientX, e.clientY);
+          }
+        });
+        tag.addEventListener("pointerleave", hideTip);
+        tag.addEventListener("focus", function () {
+          var r = tag.getBoundingClientRect();
+          showFor(tag, r.left, r.bottom);
+        });
+        tag.addEventListener("blur", hideTip);
+      });
+    })();
+  </script>
+</body>
+</html>

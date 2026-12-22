@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khám phá AJC - Lịch sử, khoa ngành và thông tin cho tân sinh viên</title>
+  <meta name="description" content="Tổng quan Học viện Báo chí và Tuyên truyền: lịch sử từ 1962, cơ cấu tổ chức, các khoa và ngành đào tạo, nhịp sống và thông tin tuyển sinh cho tân sinh viên.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css?v=pre-web2">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Bỏ qua đến nội dung chính</a>
+
+  <!-- Shared Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="AJC ƠI! - Về trang chủ">
+        <img class="brand-mark" src="assets/images/logo-ajc.png" alt="Logo Học viện Báo chí và Tuyên truyền" width="44" height="44">
+        <span>
+          AJC ƠI!
+          <span class="brand-tagline">36 Xuân Thủy</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-hoc-tap">
+              Học tập
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-hoc-tap" class="nav-dropdown" hidden>
+              <li><a href="kham-pha-ajc.html">Khám phá AJC<span>Tổng quan trường, khoa và ngành học</span></a></li>
+              <li><a href="chuyen-hoc-hanh.html">Chuyện học hành<span>Tín chỉ, học bổng và bí kíp ôn thi</span></a></li>
+              <li><a href="ajc-sos.html">AJC SOS<span>Xử lý nhanh sự cố khẩn cấp</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-cong-dong">
+              Cộng đồng
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-cong-dong" class="nav-dropdown" hidden>
+              <li><a href="kham-pha-clb.html">Khám phá CLB<span>Hơn 40 câu lạc bộ và đội nhóm</span></a></li>
+              <li><a href="goc-sinh-vien.html">Góc sinh viên<span>Chia sẻ kinh nghiệm từ AJC-ers</span></a></li>
+              <li><a href="su-kien-ajc.html">Sự kiện AJC<span>Lịch hoạt động và lễ hội nổi bật</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-doi-song">
+              Đời sống
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-doi-song" class="nav-dropdown" hidden>
+              <li><a href="kham-pha-truong.html">Khám phá trường<span>Bản đồ tòa nhà và không gian học</span></a></li>
+              <li><a href="tien-ich-sinh-vien.html">Tiện ích sinh viên<span>Thư viện, gửi xe, photo, xe buýt</span></a></li>
+              <li><a href="an-uong-quanh-truong.html">Ăn uống quanh trường<span>Quán ngon và cà phê chạy deadline</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-ho-tro">
+              Hỗ trợ
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-ho-tro" class="nav-dropdown" hidden>
+              <li><a href="faq.html">FAQ<span>Câu hỏi thường gặp cho sinh viên</span></a></li>
+              <li><a href="timeline-ajc.html">Timeline AJC<span>Các mốc quan trọng trong năm học</span></a></li>
+              <li><a href="lien-he-gop-y.html">Liên hệ &amp; góp ý<span>Gửi câu hỏi hoặc cộng tác nội dung</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="ve-ajc-oi.html">Về AJC ƠI!</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-search aria-label="Mở tìm kiếm toàn trang (phím tắt /)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="search-btn-label">Tìm kiếm</span>
+          <span class="kbd-hint" aria-hidden="true">/</span>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="Mở menu điều hướng">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop" hidden></div>
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Menu di động" hidden>
+    <div class="mobile-drawer-header">
+      <strong style="color:var(--color-navy); font-size:1.1rem;">Menu AJC ƠI!</strong>
+      <button type="button" class="icon-btn" data-mobile-menu-close aria-label="Đóng menu">&times;</button>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Học tập</p>
+      <ul class="mobile-nav-links">
+        <li><a href="kham-pha-ajc.html">Khám phá AJC</a></li>
+        <li><a href="chuyen-hoc-hanh.html">Chuyện học hành</a></li>
+        <li><a href="ajc-sos.html">AJC SOS</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Cộng đồng</p>
+      <ul class="mobile-nav-links">
+        <li><a href="kham-pha-clb.html">Khám phá CLB</a></li>
+        <li><a href="goc-sinh-vien.html">Góc sinh viên</a></li>
+        <li><a href="su-kien-ajc.html">Sự kiện AJC</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Đời sống</p>
+      <ul class="mobile-nav-links">
+        <li><a href="kham-pha-truong.html">Khám phá trường</a></li>
+        <li><a href="tien-ich-sinh-vien.html">Tiện ích sinh viên</a></li>
+        <li><a href="an-uong-quanh-truong.html">Ăn uống quanh trường</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Hỗ trợ &amp; Giới thiệu</p>
+      <ul class="mobile-nav-links">
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="timeline-ajc.html">Timeline AJC</a></li>
+        <li><a href="lien-he-gop-y.html">Liên hệ &amp; góp ý</a></li>
+        <li><a href="ve-ajc-oi.html">Về AJC ƠI!</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <nav aria-label="Đường dẫn trang">
+        <ol class="breadcrumb">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="kham-pha-ajc.html">Học tập</a></li>
+          <li><span aria-current="page">Khám phá AJC</span></li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. Sunrise Hero + Watermark + Winding Yellow Ribbon + Scallop -->
+    <section class="sippa-hero sippa-hero--sunrise watermark-bg" data-watermark="AJC 1962" aria-labelledby="kp-title">
+      <div class="container">
+        <div class="sippa-hero-grid">
+          <div>
+            <div class="flex-wrap" style="margin-bottom:0.85rem;">
+              <span class="sticker-badge">Học tập: Khám phá AJC</span>
+              <span class="pill pill-navy">36 Xuân Thủy, Cầu Giấy</span>
+            </div>
+            <h1 id="kp-title" class="sippa-hero-title">Khám phá Học viện Báo chí và Tuyên truyền</h1>
+            <p>
+              Học viện Báo chí và Tuyên truyền là một trường của Đảng với nhiệm vụ đào tạo, bồi dưỡng giảng viên lý luận chính trị, cán bộ làm công tác tuyên giáo, công tác xây dựng Đảng; đào tạo đại học, sau đại học chuyên ngành báo chí, tuyên truyền và một số ngành khoa học xã hội và nhân văn khác; là cơ sở nghiên cứu khoa học về lý luận chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh, đường lối của Đảng, chính sách, pháp luật của Nhà nước về lĩnh vực tư tưởng - văn hóa, báo chí - truyền thông nhằm nâng cao chất lượng đào tạo, bồi dưỡng cán bộ và góp phần vào việc hoạch định đường lối, chủ trương của Đảng, chính sách, pháp luật của Nhà nước.
+            </p>
+            <div class="flex-wrap">
+              <a class="btn btn-primary" href="#khoa-nganh">Xem các khoa và ngành</a>
+              <a class="btn btn-outline" href="#tan-sinh-vien">Cẩm nang tân sinh viên</a>
+            </div>
+          </div>
+
+          <div class="sippa-hero-media">
+            <div class="media-frame" style="max-width:440px; border-radius:28px;">
+              <img src="assets/images/kham-pha-truong/checkin-hanh-lang.jpg" alt="Không gian khuôn viên Học viện Báo chí và Tuyên truyền tại 36 Xuân Thủy" loading="eager">
+            </div>
+            <aside class="floating-preview" aria-label="Thông tin nhanh về AJC">
+              <span class="pill pill-yellow">Trường Báo 36 Xuân Thủy</span>
+              <p class="mt-1 mb-0"><strong>60+ năm truyền thống</strong> cùng hơn 8 nhóm khoa, viện đào tạo báo chí, truyền thông và khoa học xã hội.</p>
+            </aside>
+          </div>
+        </div>
+      </div>
+
+      <div class="winding-ribbon hero-ribbon" aria-hidden="true">
+        <svg viewBox="0 0 1440 165">
+          <defs>
+            <path id="kp-hero-curve" d="M -80,98 C 280,22 560,158 920,76 C 1180,20 1340,126 1540,72"/>
+          </defs>
+          <use href="#kp-hero-curve" fill="none" stroke="#fbed22" stroke-width="54" stroke-linecap="round"/>
+          <text dy="10">
+            <textPath href="#kp-hero-curve">60+ NĂM TRUYỀN THỐNG • BÁO CHÍ &amp; TUYÊN TRUYỀN • 36 XUÂN THỦY •</textPath>
+          </text>
+        </svg>
+      </div>
+
+      <div class="scallop-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 64" preserveAspectRatio="none">
+          <path fill="#faf7f0" d="M0,26 Q120,64 240,26 T480,26 T720,26 T960,26 T1200,26 T1440,26 L1440,64 L0,64 Z"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 2. Editorial Statement -->
+    <section class="section" aria-labelledby="kp-statement">
+      <div class="container" data-reveal>
+        <h2 id="kp-statement" class="editorial-statement">
+          Hơn sáu thập kỷ hun đúc bản lĩnh
+          <span class="inline-pill inline-pill--yellow">người làm báo</span>,
+          nuôi dưỡng tư duy
+          <span class="inline-pill inline-pill--sage">truyền thông hiện đại</span>
+          và tinh thần
+          <span class="inline-pill inline-pill--lavender">sáng tạo không giới hạn</span>
+          giữa lòng Hà Nội.
+        </h2>
+      </div>
+    </section>
+
+    <!-- 3. Tổng quan, Lịch sử & Cơ cấu tổ chức -->
+    <section class="section section--tight" id="lich-su" aria-labelledby="history-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="pill pill-red">Tổng quan và lịch sử</span>
+            <h2 id="history-heading" class="mt-1 mb-0">Hành trình phát triển từ 1962 đến nay</h2>
+          </div>
+          <p class="section-subtitle">Các mốc lịch sử mang tính tổng hợp để bạn dễ hình dung; hãy đối chiếu website chính thức của Học viện khi cần trích dẫn.</p>
+        </div>
+
+        <div class="bento-grid" data-reveal>
+          <div class="col-7">
+            <ol class="timeline" style="list-style:none; margin:0;">
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="bento-card bento-card--soft-yellow">
+                  <span class="pill pill-navy" style="align-self:flex-start;">1962</span>
+                  <h3>Thành lập Trường Tuyên huấn Trung ương</h3>
+                  <p class="mb-0">Cơ sở tiền thân đào tạo đội ngũ cán bộ tuyên truyền, báo chí và lý luận chính trị cho cả nước.</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="bento-card bento-card--lavender">
+                  <span class="pill pill-indigo" style="align-self:flex-start;">1990</span>
+                  <h3>Chuyển đổi sang mô hình đại học chính quy</h3>
+                  <p class="mb-0">Mở rộng đào tạo bậc đại học, hình thành Phân viện Báo chí và Tuyên truyền, đánh dấu bước chuyển mạnh về đào tạo báo chí.</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="bento-card">
+                  <span class="pill pill-navy" style="align-self:flex-start;">1993</span>
+                  <h3>Khẳng định vị thế trực thuộc Học viện Chính trị quốc gia</h3>
+                  <p class="mb-0">Từng bước kiện toàn bộ máy đào tạo, nghiên cứu khoa học và mở rộng hợp tác với các cơ quan báo chí lớn.</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="bento-card bento-card--sage">
+                  <span class="pill pill-navy" style="align-self:flex-start;">2000 - 2015</span>
+                  <h3>Đa dạng hóa ngành truyền thông và xã hội</h3>
+                  <p class="mb-0">Bổ sung các ngành quan hệ công chúng, quảng cáo, xuất bản, quan hệ quốc tế, xã hội học và đào tạo sau đại học.</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="bento-card bento-card--yellow">
+                  <span class="pill pill-navy" style="align-self:flex-start;">Hiện nay</span>
+                  <h3>Đào tạo tín chỉ, chất lượng cao và hội nhập quốc tế</h3>
+                  <p class="mb-0">Đầu tư phòng thực hành đa phương tiện, chương trình liên kết quốc tế cùng cộng đồng hơn 40 CLB sinh viên năng động.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="col-5" style="display:flex; flex-direction:column; gap:1.25rem;">
+            <div class="media-frame" style="border-radius:24px; overflow:hidden;">
+              <img src="assets/images/kham-pha-ajc/lich-su-hinh-thanh.jpg" alt="Tư liệu lịch sử hình thành và phát triển Học viện Báo chí và Tuyên truyền" loading="lazy">
+            </div>
+            <article class="bento-card bento-card--navy">
+              <span class="pill pill-yellow" style="align-self:flex-start;">Cơ cấu tổ chức</span>
+              <h3 style="color:var(--color-yellow);">Học viện vận hành ra sao?</h3>
+              <ul style="margin:0; padding-left:1.25rem; display:flex; flex-direction:column; gap:0.65rem;">
+                <li><strong>Ban Giám đốc:</strong> lãnh đạo, điều hành chung toàn Học viện.</li>
+                <li><strong>Các khoa, viện chuyên môn:</strong> trực tiếp giảng dạy, nghiên cứu và hướng dẫn thực hành.</li>
+                <li><strong>Phòng chức năng:</strong> Đào tạo, Công tác sinh viên, Tài chính - Kế toán, Khảo thí, Hành chính.</li>
+                <li><strong>Trung tâm hỗ trợ:</strong> Thư viện, Thông tin - Khoa học, Ngoại ngữ - Tin học, Ký túc xá.</li>
+                <li><strong>Đoàn Thanh niên, Hội Sinh viên và CLB:</strong> kết nối phong trào sinh viên.</li>
+              </ul>
+            </article>
+
+            <article class="bento-card bento-card--blush">
+              <span class="pill pill-red" style="align-self:flex-start;">Địa chỉ quen thuộc</span>
+              <h3>36 Xuân Thủy, Cầu Giấy, Hà Nội</h3>
+              <p class="mb-0">Nằm ngay trục đường Xuân Thủy sầm uất, thuận tiện đi xe buýt, tuyến đường sắt đô thị Nhổn - Ga Hà Nội và gần nhiều trường đại học lớn.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 4. Các khoa, viện đào tạo (Sippa Arch Cards + Filter) -->
+    <section class="section section--warm" id="khoa-nganh" aria-labelledby="khoa-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="pill pill-navy">Hệ thống đào tạo</span>
+            <h2 id="khoa-heading" class="mt-1 mb-0">Các khoa, viện và ngành đào tạo</h2>
+          </div>
+          <p class="section-subtitle">Lọc nhanh theo nhóm ngành để tìm chuyên ngành bạn quan tâm. Tên gọi và chỉ tiêu cập nhật theo từng năm tuyển sinh.</p>
+        </div>
+
+        <div class="filter-bar" data-filter-group="khoa" role="group" aria-label="Lọc khoa theo nhóm ngành">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Tất cả</button>
+          <button type="button" class="filter-btn" data-filter="bao-chi" aria-pressed="false">Viện Báo chí - Truyền thông</button>
+          <button type="button" class="filter-btn" data-filter="truyen-thong" aria-pressed="false">Truyền thông &amp; Ngoại ngữ</button>
+          <button type="button" class="filter-btn" data-filter="ly-luan" aria-pressed="false">Chính trị &amp; Lý luận</button>
+        </div>
+        <p class="filter-status" data-filter-status="khoa" aria-live="polite">Đang hiển thị 15 trên tổng số 15 mục.</p>
+
+        <div class="card-grid-4 mt-2" data-filter-target="khoa" data-reveal>
+          <article class="arch-card" data-filter-item data-category="bao-chi">
+            <span class="corner-pill">8 chuyên ngành</span>
+            <div class="arch-avatar" aria-hidden="true">BC</div>
+            <h3>Viện Báo chí - Truyền thông</h3>
+            <p class="mb-0">Bao gồm 8 chuyên ngành: Báo in, Ảnh báo chí, Phát thanh, Truyền hình, Báo mạng điện tử, Quay phim truyền hình, Truyền thông đại chúng, Truyền thông đa phương tiện.</p>
+          </article>
+          <article class="arch-card" data-filter-item data-category="truyen-thong">
+            <span class="corner-pill">Truyền thông</span>
+            <div class="arch-avatar" aria-hidden="true">PR</div>
+            <h3>Khoa Quan hệ công chúng và Quảng cáo</h3>
+            <p class="mb-0">Đào tạo chuyên sâu về quan hệ công chúng, quảng cáo, truyền thông tích hợp và xây dựng thương hiệu.</p>
+          </article>
+          <article class="arch-card" data-filter-item data-category="truyen-thong">
+            <span class="corner-pill">Truyền thông</span>
+            <div class="arch-avatar" aria-hidden="true">TT</div>
+            <h3>Khoa Tuyên truyền</h3>
+            <p class="mb-0">Đào tạo công tác tuyên truyền, truyền thông chính sách và tổ chức hoạt động tư tưởng - văn hóa.</p>
+          </article>
+          <article class="arch-card" data-filter-item data-category="truyen-thong">
+            <span class="corner-pill">Xuất bản</span>
+            <div class="arch-avatar" aria-hidden="true">XB</div>
+            <h3>Khoa Xuất bản</h3>
+            <p class="mb-0">Đào tạo biên tập xuất bản, xuất bản điện tử, kinh doanh xuất bản phẩm và quản trị nội dung số.</p>
+          </article>
+          <article class="arch-card" data-filter-item data-category="truyen-thong">
+            <span class="corner-pill">Ngoại ngữ</span>
+            <div class="arch-avatar" aria-hidden="true">NN</div>
+            <h3>Khoa Ngoại ngữ</h3>
+            <p class="mb-0">Đào tạo ngoại ngữ chuyên ngành, biên phiên dịch và tiếng Anh phục vụ báo chí - truyền thông.</p>
+          </article>
+          <article class="arch-card" data-filter-item data-category="truyen-thong">
+            <span class="corner-pill">Đối ngoại</span>
+            <div class="arch-avatar" aria-hidden="true">QH</div>
+            <h3>Khoa Quan hệ quốc tế</h3>
+            <p class="mb-0">Đào tạo quan hệ quốc tế, thông tin đối ngoại và truyền thông quốc tế.</p>
+          </article>
+          <article class="arch-card" data-filter-item data-category="ly-luan">
+            <span class="corner-pill">Xã hội</span>
+            <div class="arch-avatar" aria-hidden="true">XH</div>
+            <h3>Khoa Xã hội học và Phát triển</h3>
+            <p class="mb-0">Đào tạo xã hội học, công tác xã hội, nghiên cứu dư luận và phát triển cộng đồng.</p>
+          </article>
+          <article class="arch-card" data-filter-item data-category="ly-luan">
+            <span class="corner-pill">Pháp luật</span>
+            <div class="arch-avatar" aria-hidden="true">PL</div>
+            <h3>Khoa Nhà nước và Pháp luật</h3>
+            <p class="mb-0">Đào tạo quản lý nhà nước, hành chính công và kiến thức pháp luật.</p>
+          </article>
+          <article class="arch-card" data-filter-item data-category="ly-luan">
+            <span class="corner-pill">Chính trị</span>
+            <div class="arch-avatar" aria-hidden="true">XĐ</div>
+            <h3>Khoa Xây dựng Đảng</h3>
+            <p class="mb-0">Đào tạo cán bộ nghiên cứu, giảng dạy và tham mưu công tác xây dựng Đảng.</p>
+          </article>
+          <article class="arch-card" data-filter-item data-category="ly-luan">
+            <span class="corner-pill">Chính trị</span>
+            <div class="arch-avatar" aria-hidden="true">CT</div>
+            <h3>Khoa Chính trị học</h3>
+            <p class="mb-0">Đào tạo chính trị học, tư duy chính trị và phân tích chính sách công.</p>
+          </article>
+          <article class="arch-card" data-filter-item data-category="ly-luan">
+            <span class="corner-pill">Lý luận</span>
+            <div class="arch-avatar" aria-hidden="true">TH</div>
+            <h3>Khoa Triết học</h3>
+            <p class="mb-0">Giảng dạy và nghiên cứu triết học Mác - Lênin, tư duy biện chứng và phương pháp luận khoa học.</p>
+          </article>
+          <article class="arch-card" data-filter-item data-category="ly-luan">
+            <span class="corner-pill">Lý luận</span>
+            <div class="arch-avatar" aria-hidden="true">CN</div>
+            <h3>Khoa Chủ nghĩa xã hội khoa học</h3>
+            <p class="mb-0">Đào tạo giảng viên và nghiên cứu viên chuyên ngành chủ nghĩa xã hội khoa học.</p>
+          </article>
+          <article class="arch-card" data-filter-item data-category="ly-luan">
+            <span class="corner-pill">Lý luận</span>
+            <div class="arch-avatar" aria-hidden="true">HCM</div>
+            <h3>Khoa Tư tưởng Hồ Chí Minh</h3>
+            <p class="mb-0">Nghiên cứu và giảng dạy chuyên sâu về tư tưởng, đạo đức, phong cách Hồ Chí Minh.</p>
+          </article>
+          <article class="arch-card" data-filter-item data-category="ly-luan">
+            <span class="corner-pill">Kinh tế</span>
+            <div class="arch-avatar" aria-hidden="true">KT</div>
+            <h3>Khoa Kinh tế chính trị</h3>
+            <p class="mb-0">Đào tạo kinh tế chính trị, quản lý kinh tế và phân tích chính sách phát triển.</p>
+          </article>
+          <article class="arch-card" data-filter-item data-category="ly-luan">
+            <span class="corner-pill">Lịch sử</span>
+            <div class="arch-avatar" aria-hidden="true">LS</div>
+            <h3>Khoa Lịch sử Đảng</h3>
+            <p class="mb-0">Nghiên cứu và giảng dạy lịch sử Đảng Cộng sản Việt Nam cùng lịch sử cách mạng.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Vertical Story Strip: 1 ngày ở AJC -->
+    <section class="section" aria-labelledby="day-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="pill pill-indigo">Nhịp sống trường Báo</span>
+            <h2 id="day-heading" class="mt-1 mb-0">1 ngày ở AJC diễn ra thế nào?</h2>
+          </div>
+          <a class="btn btn-outline" href="kham-pha-truong.html">Xem bản đồ khuôn viên &rarr;</a>
+        </div>
+
+        <div class="story-strip" data-reveal>
+          <article class="story-card">
+            <img src="assets/images/kham-pha-truong/checkin-ghe-da.png" alt="Sinh viên trò chuyện tại khuôn viên trường Báo" loading="lazy">
+            <div class="story-caption">7h30 sáng: Ghé ngõ Xuân Thủy mua bánh mì, lên giảng đường bắt đầu tiết 1 đầy năng lượng.</div>
+          </article>
+
+          <article class="story-card story-card--quote">
+            <span class="pill pill-navy" style="align-self:flex-start; margin-bottom:auto;">Giờ thực hành</span>
+            <div class="story-caption">"Ở trường Báo, bài tập môn có thể là một bản tin truyền hình, một chiến dịch PR hay một bộ ảnh phóng sự thực thụ."</div>
+          </article>
+
+          <article class="story-card">
+            <img src="assets/images/kham-pha-truong/checkin-b11.png" alt="Không gian giảng đường B11 Học viện Báo chí và Tuyên truyền" loading="lazy">
+            <div class="story-caption">14h00 chiều: Họp nhóm chạy deadline ở thư viện hoặc quán cà phê yên tĩnh quanh trường.</div>
+          </article>
+
+          <article class="story-card story-card--quote">
+            <span class="pill pill-red" style="align-self:flex-start; margin-bottom:auto;">17h30 chiều</span>
+            <div class="story-caption">"Tan học không về ngay đâu: sân trường lại rộn ràng tiếng tập văn nghệ, họp CLB và tập thể thao."</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Tuyển sinh & Tân sinh viên -->
+    <section class="section section--warm" id="tan-sinh-vien" aria-labelledby="fresh-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="sticker-badge">Dành cho tân sinh viên</span>
+            <h2 id="fresh-heading" class="mt-1 mb-0">Tuyển sinh và những điều cần biết về AJC</h2>
+          </div>
+        </div>
+
+        <div class="bento-grid" data-reveal>
+          <article class="bento-card bento-card--yellow col-5">
+            <span class="pill pill-navy" style="align-self:flex-start;">Tuyển sinh</span>
+            <h3>Phương án tuyển sinh AJC</h3>
+            <p>Theo dõi phương án tuyển sinh chính thức, tổ hợp xét tuyển, chỉ tiêu các ngành và lưu ý cho từng phương thức xét tuyển của Học viện.</p>
+            <a class="btn btn-primary" href="https://drive.google.com/file/d/1K0rTYgFJ1P0Tk-4vk37M7p5MV7Y77IKG/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" style="align-self:flex-start;">Xem Phương án tuyển sinh &rarr;</a>
+          </article>
+
+          <article class="bento-card bento-card--sage col-7">
+            <span class="pill pill-navy" style="align-self:flex-start;">Cẩm nang tân sinh viên K46</span>
+            <h3>11 đầu mục nhập học quan trọng</h3>
+            <ol style="margin:0; padding-left:1.25rem; display:flex; flex-direction:column; gap:0.45rem; font-size:0.95rem;">
+              <li><strong>Phương án tuyển sinh:</strong> <a href="https://drive.google.com/file/d/1K0rTYgFJ1P0Tk-4vk37M7p5MV7Y77IKG/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Xem tài liệu tuyển sinh</a></li>
+              <li><strong>Tra cứu kết quả xét tuyển:</strong> <a href="https://daotaoajc.edu.vn/ket-qua-tuyen-sinh-c171.html" target="_blank" rel="noopener noreferrer">daotaoajc.edu.vn</a> | <a href="http://kqmb.hust.edu.vn/" target="_blank" rel="noopener noreferrer">kqmb.hust.edu.vn</a></li>
+              <li><strong>Hồ sơ nhập học cần chuẩn bị:</strong> <a href="https://media.daotaoajc.edu.vn//uploads/files/2026/08/12//ho-so-nhap-hoc-sv-k46.docx" target="_blank" rel="noopener noreferrer">ho-so-nhap-hoc-sv-k46.docx</a></li>
+              <li><strong>Hướng dẫn chuẩn bị hồ sơ cho sinh viên:</strong> <a href="https://media.daotaoajc.edu.vn//uploads/files/2026/08/11//huong-dan-chuan-bi-hs-cho-sv-k46.pdf" target="_blank" rel="noopener noreferrer">huong-dan-chuan-bi-hs-cho-sv-k46.pdf</a></li>
+              <li><strong>Thông tin học phí:</strong> <a href="https://media.daotaoajc.edu.vn//uploads/files/2026/08/12//hoc-phi-khoa-46-1.xlsx" target="_blank" rel="noopener noreferrer">hoc-phi-khoa-46-1.xlsx</a></li>
+              <li><strong>Đăng ký địa chỉ nhận giấy báo nhập học:</strong> <a href="https://forms.gle/X81D1zrcUiBZgdrx7" target="_blank" rel="noopener noreferrer">Điền biểu mẫu đăng ký</a></li>
+              <li><strong>Lệ phí khám sức khỏe &amp; BHYT (bắt buộc 15 tháng: 01/10/2026 - 31/12/2027):</strong> <a href="https://docs.google.com/forms/d/e/1FAIpQLSe_X_oTZo1KiHQA4AV76_INua8nAKpLnREojC8ptldSf4X8tg/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">Điền form thông tin BHYT</a></li>
+              <li><strong>Sơ đồ tiếp sinh K46 ngày 22/8:</strong> <a href="https://media.daotaoajc.edu.vn//uploads/files/2026/08/11//so-do-tiep-sinh-k46-ngay-22-8.xls" target="_blank" rel="noopener noreferrer">so-do-tiep-sinh-k46-ngay-22-8.xls</a></li>
+              <li><strong>Sơ yếu lý lịch A3 theo mẫu Học viện:</strong> <a href="https://media.daotaoajc.edu.vn//uploads/files/2026/08/11//syll-a3-2.docx" target="_blank" rel="noopener noreferrer">syll-a3-2.docx</a></li>
+              <li><strong>Hướng dẫn nộp giấy chuyển NVQS:</strong> <a href="https://media.daotaoajc.edu.vn//uploads/files/2026/08/12//hd-nop-giay-chuyen-nvqs.jpg" target="_blank" rel="noopener noreferrer">hd-nop-giay-chuyen-nvqs.jpg</a></li>
+              <li><strong>Hướng dẫn thủ tục đăng ký KTX:</strong> <a href="https://media.daotaoajc.edu.vn//uploads/files/2026/08/12//tb-o-ktx.pdf" target="_blank" rel="noopener noreferrer">tb-o-ktx.pdf</a></li>
+            </ol>
+          </article>
+
+          <article class="bento-card bento-card--lavender col-4">
+            <span class="pill pill-indigo" style="align-self:flex-start;">Thư viện</span>
+            <h3>Thư viện và học liệu</h3>
+            <p class="mb-0">Kho giáo trình, báo chí, tài liệu số và không gian tự học mát mẻ. Nhớ mang thẻ sinh viên khi mượn sách.</p>
+          </article>
+
+          <article class="bento-card bento-card--blush col-4">
+            <span class="pill pill-red" style="align-self:flex-start;">Ký túc xá</span>
+            <h3>Ký túc xá sinh viên</h3>
+            <p class="mb-0">Bố trí chỗ ở theo kế hoạch của Học viện với mức phí tiết kiệm. Hồ sơ đăng ký thường mở ngay dịp nhập học.</p>
+          </article>
+
+          <article class="bento-card col-4">
+            <span class="pill pill-navy" style="align-self:flex-start;">Khởi đầu</span>
+            <h3>Tuần sinh hoạt công dân</h3>
+            <p class="mb-0">Dịp nhận tài khoản cổng đào tạo, email sinh viên, làm quen cố vấn học tập và nắm quy chế ngay từ tuần đầu.</p>
+          </article>
+
+          <div class="bento-card bento-card--navy col-12">
+            <div class="section-header mb-0" style="align-items:center;">
+              <div>
+                <h3 style="color:var(--color-yellow); margin-bottom:0.35rem;">Bước tiếp theo cho hành trình tại AJC</h3>
+                <p class="mb-0">Khám phá bản đồ khuôn viên, học cách đăng ký tín chỉ hoặc lưu ngay cẩm nang AJC SOS.</p>
+              </div>
+              <div class="flex-wrap">
+                <a class="btn btn-yellow" href="kham-pha-truong.html">Khám phá trường &rarr;</a>
+                <a class="btn btn-yellow" href="chuyen-hoc-hanh.html">Chuyện học hành &rarr;</a>
+                <a class="btn btn-yellow" href="ajc-sos.html">AJC SOS &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-logo" href="index.html" style="color:var(--color-white); padding-left:0;">
+            <img class="brand-mark" src="assets/images/logo-ajc.png" alt="Logo Học viện Báo chí và Tuyên truyền" width="44" height="44">
+            <span>AJC ƠI!</span>
+          </a>
+          <p style="color:#e6e8ff; margin-top:0.75rem; font-size:0.92rem;">
+            Trang web do nhóm sinh viên Học viện Báo chí và Tuyên truyền (36 Xuân Thủy, Cầu Giấy, Hà Nội) xây dựng với mục đích học tập và hỗ trợ cộng đồng sinh viên.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Học tập</h2>
+          <ul class="footer-links">
+            <li><a href="kham-pha-ajc.html">Khám phá AJC</a></li>
+            <li><a href="chuyen-hoc-hanh.html">Chuyện học hành</a></li>
+            <li><a href="ajc-sos.html">AJC SOS</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Cộng đồng</h2>
+          <ul class="footer-links">
+            <li><a href="kham-pha-clb.html">Khám phá CLB</a></li>
+            <li><a href="goc-sinh-vien.html">Góc sinh viên</a></li>
+            <li><a href="su-kien-ajc.html">Sự kiện AJC</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Đời sống</h2>
+          <ul class="footer-links">
+            <li><a href="kham-pha-truong.html">Khám phá trường</a></li>
+            <li><a href="tien-ich-sinh-vien.html">Tiện ích sinh viên</a></li>
+            <li><a href="an-uong-quanh-truong.html">Ăn uống quanh trường</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Hỗ trợ</h2>
+          <ul class="footer-links">
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="timeline-ajc.html">Timeline AJC</a></li>
+            <li><a href="lien-he-gop-y.html">Liên hệ &amp; góp ý</a></li>
+            <li><a href="ve-ajc-oi.html">Về AJC ƠI!</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2025 - 2026 AJC ƠI! Dự án sinh viên phi lợi nhuận. Không phải cổng thông tin chính thức của Học viện.</span>
+        <span>Chuẩn tiếp cận WCAG 2.1 AA</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site-data.js?v=pre-web2"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

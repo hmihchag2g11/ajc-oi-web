@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ - Câu hỏi thường gặp | AJC ƠI!</title>
+  <meta name="description" content="Giải đáp nhanh các câu hỏi thường gặp của sinh viên Học viện Báo chí và Tuyên truyền về học tập, thủ tục, tài chính, tài khoản và đời sống.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css?v=pre-web2">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Bỏ qua đến nội dung chính</a>
+
+  <!-- Shared Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="AJC ƠI! - Về trang chủ">
+        <img class="brand-mark" src="assets/images/logo-ajc.png" alt="Logo Học viện Báo chí và Tuyên truyền" width="44" height="44">
+        <span>
+          AJC ƠI!
+          <span class="brand-tagline">36 Xuân Thủy</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-hoc-tap">
+              Học tập
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-hoc-tap" class="nav-dropdown" hidden>
+              <li><a href="kham-pha-ajc.html">Khám phá AJC<span>Tổng quan trường, khoa và ngành học</span></a></li>
+              <li><a href="chuyen-hoc-hanh.html">Chuyện học hành<span>Tín chỉ, học bổng và bí kíp ôn thi</span></a></li>
+              <li><a href="ajc-sos.html">AJC SOS<span>Xử lý nhanh sự cố khẩn cấp</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-cong-dong">
+              Cộng đồng
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-cong-dong" class="nav-dropdown" hidden>
+              <li><a href="kham-pha-clb.html">Khám phá CLB<span>Hơn 40 câu lạc bộ và đội nhóm</span></a></li>
+              <li><a href="goc-sinh-vien.html">Góc sinh viên<span>Chia sẻ kinh nghiệm từ AJC-ers</span></a></li>
+              <li><a href="su-kien-ajc.html">Sự kiện AJC<span>Lịch hoạt động và lễ hội nổi bật</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-doi-song">
+              Đời sống
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-doi-song" class="nav-dropdown" hidden>
+              <li><a href="kham-pha-truong.html">Khám phá trường<span>Bản đồ tòa nhà và không gian học</span></a></li>
+              <li><a href="tien-ich-sinh-vien.html">Tiện ích sinh viên<span>Thư viện, gửi xe, photo, xe buýt</span></a></li>
+              <li><a href="an-uong-quanh-truong.html">Ăn uống quanh trường<span>Quán ngon và cà phê chạy deadline</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-ho-tro">
+              Hỗ trợ
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-ho-tro" class="nav-dropdown" hidden>
+              <li><a href="faq.html">FAQ<span>Câu hỏi thường gặp cho sinh viên</span></a></li>
+              <li><a href="timeline-ajc.html">Timeline AJC<span>Các mốc quan trọng trong năm học</span></a></li>
+              <li><a href="lien-he-gop-y.html">Liên hệ &amp; góp ý<span>Gửi câu hỏi hoặc cộng tác nội dung</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="ve-ajc-oi.html">Về AJC ƠI!</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-search aria-label="Mở tìm kiếm toàn trang (phím tắt /)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="search-btn-label">Tìm kiếm</span>
+          <span class="kbd-hint" aria-hidden="true">/</span>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="Mở menu điều hướng">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop" hidden></div>
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Menu di động" hidden>
+    <div class="mobile-drawer-header">
+      <strong style="color:var(--color-navy); font-size:1.1rem;">Menu AJC ƠI!</strong>
+      <button type="button" class="icon-btn" data-mobile-menu-close aria-label="Đóng menu">&times;</button>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Học tập</p>
+      <ul class="mobile-nav-links">
+        <li><a href="kham-pha-ajc.html">Khám phá AJC</a></li>
+        <li><a href="chuyen-hoc-hanh.html">Chuyện học hành</a></li>
+        <li><a href="ajc-sos.html">AJC SOS</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Cộng đồng</p>
+      <ul class="mobile-nav-links">
+        <li><a href="kham-pha-clb.html">Khám phá CLB</a></li>
+        <li><a href="goc-sinh-vien.html">Góc sinh viên</a></li>
+        <li><a href="su-kien-ajc.html">Sự kiện AJC</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Đời sống</p>
+      <ul class="mobile-nav-links">
+        <li><a href="kham-pha-truong.html">Khám phá trường</a></li>
+        <li><a href="tien-ich-sinh-vien.html">Tiện ích sinh viên</a></li>
+        <li><a href="an-uong-quanh-truong.html">Ăn uống quanh trường</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Hỗ trợ &amp; Giới thiệu</p>
+      <ul class="mobile-nav-links">
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="timeline-ajc.html">Timeline AJC</a></li>
+        <li><a href="lien-he-gop-y.html">Liên hệ &amp; góp ý</a></li>
+        <li><a href="ve-ajc-oi.html">Về AJC ƠI!</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <nav aria-label="Đường dẫn trang">
+        <ol class="breadcrumb">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="faq.html">Hỗ trợ</a></li>
+          <li><span aria-current="page">FAQ</span></li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. Sunrise Hero + Live Search -->
+    <section class="sippa-hero sippa-hero--sunrise watermark-bg" data-watermark="FAQ" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="sippa-hero-grid">
+          <div>
+            <span class="sticker-badge">Hỗ trợ sinh viên</span>
+            <h1 id="faq-title" class="sippa-hero-title mt-1">Câu hỏi thường gặp</h1>
+            <p>Gõ từ khóa để tìm nhanh câu trả lời về học tập, thủ tục, tài chính, tài khoản và đời sống tại 36 Xuân Thủy.</p>
+            <div class="form-group" style="max-width:600px; margin-bottom:0;">
+              <label class="form-label" for="faq-search">Tìm nhanh trong 18 câu hỏi</label>
+              <input type="search" id="faq-search" class="form-control" data-filter-search="faq" placeholder="Ví dụ: thẻ sinh viên, học phí, học bổng, thư viện..." autocomplete="off">
+            </div>
+          </div>
+          <div style="display:flex; justify-content:flex-end;">
+            <div class="floating-preview" style="max-width:320px;">
+              <span class="pill pill-navy">Tra cứu 30 giây</span>
+              <p class="stat-number mt-1" style="font-size:2.5rem; margin-bottom:0.25rem;">18</p>
+              <p class="mb-0">Giải đáp ngắn gọn 5 nhóm chủ đề thiết yếu nhất của AJC-ers, kèm link tới hướng dẫn chi tiết.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scallop-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 64" preserveAspectRatio="none">
+          <path fill="#faf7f0" d="M0,26 Q120,64 240,26 T480,26 T720,26 T960,26 T1200,26 T1440,26 L1440,64 L0,64 Z"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 2. Playful Pill Cloud of Popular Questions -->
+    <section class="section section--tight" aria-labelledby="popular-heading">
+      <div class="container" data-reveal>
+        <div class="bento-card bento-card--sage">
+          <div class="section-header" style="margin-bottom:1rem;">
+            <div>
+              <span class="pill pill-navy">Hỏi nhiều nhất</span>
+              <h2 id="popular-heading" class="mt-1 mb-0">Câu hỏi phổ biến nhất</h2>
+            </div>
+            <p class="section-subtitle mb-0">Chạm vào một chủ đề để nhảy thẳng tới phần giải đáp bên dưới.</p>
+          </div>
+          <div class="pill-cloud">
+          <a class="btn btn-yellow" href="#faq-trigger-5" style="border-radius:999px; font-size:0.95rem; padding:0.6rem 1.15rem;">Làm lại thẻ sinh viên ở đâu?</a>
+          <a class="btn btn-outline" href="#faq-trigger-9" style="border-radius:999px; font-size:0.95rem; padding:0.6rem 1.15rem;">Học phí đóng khi nào?</a>
+          <a class="btn btn-outline" href="#faq-trigger-1" style="border-radius:999px; font-size:0.95rem; padding:0.6rem 1.15rem;">Đăng ký tín chỉ thế nào?</a>
+          <a class="btn btn-yellow" href="#faq-trigger-3" style="border-radius:999px; font-size:0.95rem; padding:0.6rem 1.15rem;">Điều kiện xét học bổng?</a>
+          <a class="btn btn-outline" href="#faq-trigger-12" style="border-radius:999px; font-size:0.95rem; padding:0.6rem 1.15rem;">Quên mật khẩu cổng sinh viên?</a>
+          <a class="btn btn-outline" href="#faq-trigger-15" style="border-radius:999px; font-size:0.95rem; padding:0.6rem 1.15rem;">Giờ mở cửa thư viện?</a>
+          <a class="btn btn-yellow" href="#faq-trigger-6" style="border-radius:999px; font-size:0.95rem; padding:0.6rem 1.15rem;">Xin giấy xác nhận sinh viên?</a>
+          <a class="btn btn-outline" href="#faq-trigger-17" style="border-radius:999px; font-size:0.95rem; padding:0.6rem 1.15rem;">Cách tham gia CLB tại AJC?</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Winding Yellow Ribbon -->
+    <div class="winding-ribbon winding-ribbon--band" aria-hidden="true">
+      <svg viewBox="0 0 1440 160">
+        <defs>
+          <path id="faq-ribbon-curve" d="M -80,82 C 260,150 560,16 900,90 C 1150,145 1320,30 1540,86"/>
+        </defs>
+        <use href="#faq-ribbon-curve" fill="none" stroke="#fbed22" stroke-width="56" stroke-linecap="round"/>
+        <text dy="10">
+          <textPath href="#faq-ribbon-curve">HỎI GÌ CÓ ĐÓ • TÍN CHỈ • HỌC BỔNG • THỦ TỤC • TÀI KHOẢN •</textPath>
+        </text>
+      </svg>
+    </div>
+
+    <!-- 4. Categorized Accordions -->
+    <section class="section section--tight" aria-labelledby="faq-list-heading">
+      <div class="container" data-reveal>
+        <div>
+          <div class="section-header" style="margin-bottom:1rem;">
+            <div>
+              <span class="pill pill-indigo">Danh mục đầy đủ</span>
+              <h2 id="faq-list-heading" class="mt-1 mb-0">Tất cả câu hỏi theo chủ đề</h2>
+            </div>
+          </div>
+          <div class="filter-bar" data-filter-group="faq" role="group" aria-label="Lọc câu hỏi theo chủ đề">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Tất cả</button>
+          <button type="button" class="filter-btn" data-filter="hoc-tap" aria-pressed="false">Học tập</button>
+          <button type="button" class="filter-btn" data-filter="thu-tuc" aria-pressed="false">Thủ tục</button>
+          <button type="button" class="filter-btn" data-filter="tai-chinh" aria-pressed="false">Tài chính</button>
+          <button type="button" class="filter-btn" data-filter="tai-khoan" aria-pressed="false">Tài khoản</button>
+          <button type="button" class="filter-btn" data-filter="doi-song" aria-pressed="false">Đời sống</button>
+          </div>
+          <p class="filter-status" data-filter-status="faq" aria-live="polite">Đang hiển thị 18 trên tổng số 18 mục.</p>
+
+          <div class="accordion" data-accordion data-filter-target="faq">
+          <div class="accordion-item" data-filter-item data-category="hoc-tap">
+            <h3 class="faq-heading" style="margin:0;">
+              <button type="button" class="accordion-trigger" id="faq-trigger-1" aria-expanded="false" aria-controls="faq-panel-1">
+                <span><span class="pill pill-indigo" style="margin-right:0.6rem;">Học tập</span>Đăng ký tín chỉ như thế nào và khi nào mở cổng?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-panel-1" class="accordion-panel" role="region" aria-labelledby="faq-trigger-1" hidden>
+              <p>Cổng đăng ký học phần thường mở trước mỗi học kỳ vài tuần theo thông báo của Phòng Đào tạo. Hãy đăng nhập bằng tài khoản sinh viên, chọn học phần theo chương trình đào tạo của khóa và kiểm tra lại lịch học trước khi xác nhận.</p>
+              <p class="mb-0"><a href="chuyen-hoc-hanh.html" style="font-weight:800;">Xem hướng dẫn tại Chuyện học hành &rarr;</a></p>
+            </div>
+          </div>
+          <div class="accordion-item" data-filter-item data-category="hoc-tap">
+            <h3 class="faq-heading" style="margin:0;">
+              <button type="button" class="accordion-trigger" id="faq-trigger-2" aria-expanded="false" aria-controls="faq-panel-2">
+                <span><span class="pill pill-indigo" style="margin-right:0.6rem;">Học tập</span>Học phần bị trùng lịch thì xử lý ra sao?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-panel-2" class="accordion-panel" role="region" aria-labelledby="faq-trigger-2" hidden>
+              <p>Hệ thống thường không cho đăng ký hai học phần trùng tiết. Nếu cần học vượt hoặc học lại, bạn nên liên hệ cố vấn học tập hoặc Phòng Đào tạo để được hướng dẫn chọn lớp thay thế.</p>
+              <p class="mb-0"><a href="ajc-sos.html" style="font-weight:800;">Xem mục AJC SOS &rarr;</a></p>
+            </div>
+          </div>
+          <div class="accordion-item" data-filter-item data-category="hoc-tap">
+            <h3 class="faq-heading" style="margin:0;">
+              <button type="button" class="accordion-trigger" id="faq-trigger-3" aria-expanded="false" aria-controls="faq-panel-3">
+                <span><span class="pill pill-indigo" style="margin-right:0.6rem;">Học tập</span>Điều kiện để được xét học bổng khuyến khích học tập?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-panel-3" class="accordion-panel" role="region" aria-labelledby="faq-trigger-3" hidden>
+              <p>Học bổng được xét theo điểm trung bình học kỳ và điểm rèn luyện, trong khuôn khổ quy chế của Học viện. Bạn nên theo dõi thông báo chính thức mỗi học kỳ để biết tiêu chí và hạn nộp cụ thể.</p>
+              <p class="mb-0"><a href="chuyen-hoc-hanh.html" style="font-weight:800;">Mẹo học bổng tại Chuyện học hành &rarr;</a></p>
+            </div>
+          </div>
+          <div class="accordion-item" data-filter-item data-category="hoc-tap">
+            <h3 class="faq-heading" style="margin:0;">
+              <button type="button" class="accordion-trigger" id="faq-trigger-4" aria-expanded="false" aria-controls="faq-panel-4">
+                <span><span class="pill pill-indigo" style="margin-right:0.6rem;">Học tập</span>Chuẩn đầu ra ngoại ngữ cần đạt những gì?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-panel-4" class="accordion-panel" role="region" aria-labelledby="faq-trigger-4" hidden>
+              <p>Mỗi chương trình đào tạo có yêu cầu ngoại ngữ riêng. Hãy đối chiếu chuẩn đầu ra của ngành mình với thông báo mới nhất của Học viện và lên kế hoạch thi chứng chỉ sớm từ năm hai.</p>
+              <p class="mb-0"><a href="chuyen-hoc-hanh.html" style="font-weight:800;">Kinh nghiệm ôn thi và chứng chỉ &rarr;</a></p>
+            </div>
+          </div>
+          <div class="accordion-item" data-filter-item data-category="thu-tuc">
+            <h3 class="faq-heading" style="margin:0;">
+              <button type="button" class="accordion-trigger" id="faq-trigger-5" aria-expanded="false" aria-controls="faq-panel-5">
+                <span><span class="pill pill-navy" style="margin-right:0.6rem;">Thủ tục</span>Làm lại thẻ sinh viên khi bị mất ở đâu?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-panel-5" class="accordion-panel" role="region" aria-labelledby="faq-trigger-5" hidden>
+              <p>Bạn chuẩn bị đơn đề nghị cấp lại và giấy tờ tùy thân, sau đó nộp theo hướng dẫn của bộ phận phụ trách thẻ sinh viên. Thời gian và lệ phí có thể thay đổi, hãy xác nhận trước khi đến.</p>
+              <p class="mb-0"><a href="ajc-sos.html" style="font-weight:800;">Xem quy trình trong AJC SOS &rarr;</a></p>
+            </div>
+          </div>
+          <div class="accordion-item" data-filter-item data-category="thu-tuc">
+            <h3 class="faq-heading" style="margin:0;">
+              <button type="button" class="accordion-trigger" id="faq-trigger-6" aria-expanded="false" aria-controls="faq-panel-6">
+                <span><span class="pill pill-navy" style="margin-right:0.6rem;">Thủ tục</span>Xin giấy xác nhận sinh viên cần những gì?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-panel-6" class="accordion-panel" role="region" aria-labelledby="faq-trigger-6" hidden>
+              <p>Giấy xác nhận thường được cấp khi bạn nộp đơn đề nghị tại bộ phận chức năng, kèm thẻ sinh viên. Nên ghi rõ mục đích sử dụng (vay vốn, tạm hoãn nghĩa vụ, hồ sơ visa...) để được cấp đúng mẫu.</p>
+              <p class="mb-0"><a href="ajc-sos.html" style="font-weight:800;">Xem hướng dẫn thủ tục học vụ &rarr;</a></p>
+            </div>
+          </div>
+          <div class="accordion-item" data-filter-item data-category="thu-tuc">
+            <h3 class="faq-heading" style="margin:0;">
+              <button type="button" class="accordion-trigger" id="faq-trigger-7" aria-expanded="false" aria-controls="faq-panel-7">
+                <span><span class="pill pill-navy" style="margin-right:0.6rem;">Thủ tục</span>Muốn bảo lưu kết quả hoặc nghỉ học tạm thời thì làm thế nào?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-panel-7" class="accordion-panel" role="region" aria-labelledby="faq-trigger-7" hidden>
+              <p>Sinh viên làm đơn có lý do rõ ràng, nộp qua khoa và Phòng Đào tạo trong thời hạn quy định. Đừng tự ý nghỉ học vì có thể ảnh hưởng đến kết quả và học phí.</p>
+              <p class="mb-0"><a href="ajc-sos.html" style="font-weight:800;">Xem mục AJC SOS &rarr;</a></p>
+            </div>
+          </div>
+          <div class="accordion-item" data-filter-item data-category="thu-tuc">
+            <h3 class="faq-heading" style="margin:0;">
+              <button type="button" class="accordion-trigger" id="faq-trigger-8" aria-expanded="false" aria-controls="faq-panel-8">
+                <span><span class="pill pill-navy" style="margin-right:0.6rem;">Thủ tục</span>Chuyển ngành hoặc đổi lớp học phần có được không?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-panel-8" class="accordion-panel" role="region" aria-labelledby="faq-trigger-8" hidden>
+              <p>Việc này phụ thuộc quy chế và chỉ tiêu từng đợt. Bạn hãy theo dõi thông báo chính thức và trao đổi với cố vấn học tập trước khi làm đơn.</p>
+              <p class="mb-0"><a href="chuyen-hoc-hanh.html" style="font-weight:800;">Xem Chuyện học hành &rarr;</a></p>
+            </div>
+          </div>
+          <div class="accordion-item" data-filter-item data-category="tai-chinh">
+            <h3 class="faq-heading" style="margin:0;">
+              <button type="button" class="accordion-trigger" id="faq-trigger-9" aria-expanded="false" aria-controls="faq-panel-9">
+                <span><span class="pill pill-red" style="margin-right:0.6rem;">Tài chính</span>Học phí đóng khi nào và đóng bằng cách nào?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-panel-9" class="accordion-panel" role="region" aria-labelledby="faq-trigger-9" hidden>
+              <p>Hạn đóng học phí được công bố trong thông báo của Học viện mỗi học kỳ, hình thức thường là chuyển khoản hoặc nộp qua ngân hàng liên kết. Hãy giữ lại biên lai để đối chiếu khi cần.</p>
+              <p class="mb-0"><a href="timeline-ajc.html" style="font-weight:800;">Xem mốc thời gian trong Timeline &rarr;</a></p>
+            </div>
+          </div>
+          <div class="accordion-item" data-filter-item data-category="tai-chinh">
+            <h3 class="faq-heading" style="margin:0;">
+              <button type="button" class="accordion-trigger" id="faq-trigger-10" aria-expanded="false" aria-controls="faq-panel-10">
+                <span><span class="pill pill-red" style="margin-right:0.6rem;">Tài chính</span>Nộp học phí muộn có bị ảnh hưởng gì không?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-panel-10" class="accordion-panel" role="region" aria-labelledby="faq-trigger-10" hidden>
+              <p>Chậm đóng học phí có thể dẫn đến việc bị hạn chế đăng ký học phần hoặc xử lý theo quy định. Nếu gặp khó khăn, hãy chủ động liên hệ phòng chức năng để được hướng dẫn sớm.</p>
+              <p class="mb-0"><a href="ajc-sos.html" style="font-weight:800;">Xem mục AJC SOS &rarr;</a></p>
+            </div>
+          </div>
+          <div class="accordion-item" data-filter-item data-category="tai-chinh">
+            <h3 class="faq-heading" style="margin:0;">
+              <button type="button" class="accordion-trigger" id="faq-trigger-11" aria-expanded="false" aria-controls="faq-panel-11">
+                <span><span class="pill pill-red" style="margin-right:0.6rem;">Tài chính</span>Có những chính sách miễn giảm hoặc hỗ trợ nào cho sinh viên?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-panel-11" class="accordion-panel" role="region" aria-labelledby="faq-trigger-11" hidden>
+              <p>Sinh viên thuộc diện chính sách có thể được miễn giảm theo quy định của Nhà nước và Học viện. Chuẩn bị đủ giấy tờ chứng minh đối tượng và nộp đúng hạn theo thông báo.</p>
+              <p class="mb-0"><a href="chuyen-hoc-hanh.html" style="font-weight:800;">Xem thông tin hỗ trợ tài chính &rarr;</a></p>
+            </div>
+          </div>
+          <div class="accordion-item" data-filter-item data-category="tai-khoan">
+            <h3 class="faq-heading" style="margin:0;">
+              <button type="button" class="accordion-trigger" id="faq-trigger-12" aria-expanded="false" aria-controls="faq-panel-12">
+                <span><span class="pill pill-soft" style="margin-right:0.6rem;">Tài khoản</span>Quên mật khẩu tài khoản sinh viên thì lấy lại thế nào?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-panel-12" class="accordion-panel" role="region" aria-labelledby="faq-trigger-12" hidden>
+              <p>Bạn dùng chức năng quên mật khẩu trên cổng sinh viên nếu có, hoặc mang thẻ sinh viên đến bộ phận công nghệ thông tin để được cấp lại. Không chia sẻ mật khẩu cho bất kỳ ai.</p>
+              <p class="mb-0"><a href="ajc-sos.html" style="font-weight:800;">Xem xử lý sự cố trong AJC SOS &rarr;</a></p>
+            </div>
+          </div>
+          <div class="accordion-item" data-filter-item data-category="tai-khoan">
+            <h3 class="faq-heading" style="margin:0;">
+              <button type="button" class="accordion-trigger" id="faq-trigger-13" aria-expanded="false" aria-controls="faq-panel-13">
+                <span><span class="pill pill-soft" style="margin-right:0.6rem;">Tài khoản</span>Không đăng nhập được email hoặc cổng thông tin sinh viên?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-panel-13" class="accordion-panel" role="region" aria-labelledby="faq-trigger-13" hidden>
+              <p>Hãy kiểm tra lại tên đăng nhập, bàn phím tiếng Việt và kết nối mạng. Nếu vẫn lỗi, chụp màn hình thông báo và gửi cho bộ phận hỗ trợ kỹ thuật của Học viện.</p>
+              <p class="mb-0"><a href="ajc-sos.html" style="font-weight:800;">Xem mục AJC SOS &rarr;</a></p>
+            </div>
+          </div>
+          <div class="accordion-item" data-filter-item data-category="tai-khoan">
+            <h3 class="faq-heading" style="margin:0;">
+              <button type="button" class="accordion-trigger" id="faq-trigger-14" aria-expanded="false" aria-controls="faq-panel-14">
+                <span><span class="pill pill-soft" style="margin-right:0.6rem;">Tài khoản</span>Kết nối Wi-Fi trong trường bằng tài khoản nào?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-panel-14" class="accordion-panel" role="region" aria-labelledby="faq-trigger-14" hidden>
+              <p>Sinh viên thường dùng tài khoản được cấp khi nhập học để kết nối Wi-Fi tại các khu giảng đường và thư viện. Nếu không kết nối được, hãy hỏi bộ phận kỹ thuật tại chỗ.</p>
+              <p class="mb-0"><a href="tien-ich-sinh-vien.html" style="font-weight:800;">Xem Tiện ích sinh viên &rarr;</a></p>
+            </div>
+          </div>
+          <div class="accordion-item" data-filter-item data-category="doi-song">
+            <h3 class="faq-heading" style="margin:0;">
+              <button type="button" class="accordion-trigger" id="faq-trigger-15" aria-expanded="false" aria-controls="faq-panel-15">
+                <span><span class="pill pill-yellow" style="margin-right:0.6rem;">Đời sống</span>Thư viện mở cửa giờ nào và mượn sách ra sao?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-panel-15" class="accordion-panel" role="region" aria-labelledby="faq-trigger-15" hidden>
+              <p>Thư viện có giờ mở cửa theo ngày học và ngày thi, thường cần thẻ sinh viên để mượn và trả sách. Hãy kiểm tra thông tin mới nhất trước khi đến.</p>
+              <p class="mb-0"><a href="tien-ich-sinh-vien.html" style="font-weight:800;">Xem Tiện ích sinh viên &rarr;</a></p>
+            </div>
+          </div>
+          <div class="accordion-item" data-filter-item data-category="doi-song">
+            <h3 class="faq-heading" style="margin:0;">
+              <button type="button" class="accordion-trigger" id="faq-trigger-16" aria-expanded="false" aria-controls="faq-panel-16">
+                <span><span class="pill pill-yellow" style="margin-right:0.6rem;">Đời sống</span>Gửi xe quanh trường như thế nào?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-panel-16" class="accordion-panel" role="region" aria-labelledby="faq-trigger-16" hidden>
+              <p>Khu vực gửi xe tại và quanh 36 Xuân Thủy có quy định về giờ và giá riêng. Bạn nên giữ vé xe cẩn thận và không để vật có giá trị trên xe.</p>
+              <p class="mb-0"><a href="tien-ich-sinh-vien.html" style="font-weight:800;">Xem mục gửi xe và xe buýt &rarr;</a></p>
+            </div>
+          </div>
+          <div class="accordion-item" data-filter-item data-category="doi-song">
+            <h3 class="faq-heading" style="margin:0;">
+              <button type="button" class="accordion-trigger" id="faq-trigger-17" aria-expanded="false" aria-controls="faq-panel-17">
+                <span><span class="pill pill-yellow" style="margin-right:0.6rem;">Đời sống</span>Làm sao tham gia câu lạc bộ trong trường?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-panel-17" class="accordion-panel" role="region" aria-labelledby="faq-trigger-17" hidden>
+              <p>Các CLB thường tuyển thành viên theo đợt vào đầu mỗi học kỳ. Bạn xem danh sách CLB, đọc kỹ lĩnh vực hoạt động và nộp đơn đúng hạn.</p>
+              <p class="mb-0"><a href="kham-pha-clb.html" style="font-weight:800;">Khám phá các CLB &rarr;</a></p>
+            </div>
+          </div>
+          <div class="accordion-item" data-filter-item data-category="doi-song">
+            <h3 class="faq-heading" style="margin:0;">
+              <button type="button" class="accordion-trigger" id="faq-trigger-18" aria-expanded="false" aria-controls="faq-panel-18">
+                <span><span class="pill pill-yellow" style="margin-right:0.6rem;">Đời sống</span>Ăn trưa và cà phê chạy deadline ở đâu quanh trường?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-panel-18" class="accordion-panel" role="region" aria-labelledby="faq-trigger-18" hidden>
+              <p>Quanh khu Xuân Thủy có nhiều quán cơm, bún phở và quán cà phê phù hợp ví sinh viên. AJC ƠI! tổng hợp các gợi ý theo khu vực và mức giá.</p>
+              <p class="mb-0"><a href="an-uong-quanh-truong.html" style="font-weight:800;">Xem Ăn uống quanh trường &rarr;</a></p>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CTA Card -->
+    <section class="section" aria-labelledby="faq-cta-heading">
+      <div class="container" data-reveal>
+        <div class="bento-card bento-card--navy">
+          <div class="section-header mb-0" style="align-items:center;">
+            <div>
+              <h2 id="faq-cta-heading" style="color:var(--color-yellow); margin-bottom:0.4rem;">Chưa thấy câu hỏi của bạn?</h2>
+              <p class="mb-0">Gửi thắc mắc cho Ban quản trị AJC ƠI!, chúng mình sẽ phản hồi trong 24-48 giờ và bổ sung vào kho FAQ.</p>
+            </div>
+            <a class="btn btn-yellow" href="lien-he-gop-y.html">Gửi câu hỏi cho AJC ƠI! &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-logo" href="index.html" style="color:var(--color-white); padding-left:0;">
+            <img class="brand-mark" src="assets/images/logo-ajc.png" alt="Logo Học viện Báo chí và Tuyên truyền" width="44" height="44">
+            <span>AJC ƠI!</span>
+          </a>
+          <p style="color:#e6e8ff; margin-top:0.75rem; font-size:0.92rem;">
+            Trang web do nhóm sinh viên Học viện Báo chí và Tuyên truyền (36 Xuân Thủy, Cầu Giấy, Hà Nội) xây dựng với mục đích học tập và hỗ trợ cộng đồng sinh viên.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Học tập</h2>
+          <ul class="footer-links">
+            <li><a href="kham-pha-ajc.html">Khám phá AJC</a></li>
+            <li><a href="chuyen-hoc-hanh.html">Chuyện học hành</a></li>
+            <li><a href="ajc-sos.html">AJC SOS</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Cộng đồng</h2>
+          <ul class="footer-links">
+            <li><a href="kham-pha-clb.html">Khám phá CLB</a></li>
+            <li><a href="goc-sinh-vien.html">Góc sinh viên</a></li>
+            <li><a href="su-kien-ajc.html">Sự kiện AJC</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Đời sống</h2>
+          <ul class="footer-links">
+            <li><a href="kham-pha-truong.html">Khám phá trường</a></li>
+            <li><a href="tien-ich-sinh-vien.html">Tiện ích sinh viên</a></li>
+            <li><a href="an-uong-quanh-truong.html">Ăn uống quanh trường</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Hỗ trợ</h2>
+          <ul class="footer-links">
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="timeline-ajc.html">Timeline AJC</a></li>
+            <li><a href="lien-he-gop-y.html">Liên hệ &amp; góp ý</a></li>
+            <li><a href="ve-ajc-oi.html">Về AJC ƠI!</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2025 - 2026 AJC ƠI! Dự án sinh viên phi lợi nhuận. Không phải cổng thông tin chính thức của Học viện.</span>
+        <span>Chuẩn tiếp cận WCAG 2.1 AA</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site-data.js?v=pre-web2"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

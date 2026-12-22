@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timeline AJC - Lịch trình sinh viên | AJC ƠI!</title>
+  <meta name="description" content="Các mốc quan trọng trong năm học tại Học viện Báo chí và Tuyên truyền: nhập học, đăng ký tín chỉ, học phí, thi cử, học bổng, CLB và sự kiện.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css?v=pre-web2">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Bỏ qua đến nội dung chính</a>
+
+  <!-- Shared Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="AJC ƠI! - Về trang chủ">
+        <img class="brand-mark" src="assets/images/logo-ajc.png" alt="Logo Học viện Báo chí và Tuyên truyền" width="44" height="44">
+        <span>
+          AJC ƠI!
+          <span class="brand-tagline">36 Xuân Thủy</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-hoc-tap">
+              Học tập
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-hoc-tap" class="nav-dropdown" hidden>
+              <li><a href="kham-pha-ajc.html">Khám phá AJC<span>Tổng quan trường, khoa và ngành học</span></a></li>
+              <li><a href="chuyen-hoc-hanh.html">Chuyện học hành<span>Tín chỉ, học bổng và bí kíp ôn thi</span></a></li>
+              <li><a href="ajc-sos.html">AJC SOS<span>Xử lý nhanh sự cố khẩn cấp</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-cong-dong">
+              Cộng đồng
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-cong-dong" class="nav-dropdown" hidden>
+              <li><a href="kham-pha-clb.html">Khám phá CLB<span>Hơn 40 câu lạc bộ và đội nhóm</span></a></li>
+              <li><a href="goc-sinh-vien.html">Góc sinh viên<span>Chia sẻ kinh nghiệm từ AJC-ers</span></a></li>
+              <li><a href="su-kien-ajc.html">Sự kiện AJC<span>Lịch hoạt động và lễ hội nổi bật</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-doi-song">
+              Đời sống
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-doi-song" class="nav-dropdown" hidden>
+              <li><a href="kham-pha-truong.html">Khám phá trường<span>Bản đồ tòa nhà và không gian học</span></a></li>
+              <li><a href="tien-ich-sinh-vien.html">Tiện ích sinh viên<span>Thư viện, gửi xe, photo, xe buýt</span></a></li>
+              <li><a href="an-uong-quanh-truong.html">Ăn uống quanh trường<span>Quán ngon và cà phê chạy deadline</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-ho-tro">
+              Hỗ trợ
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-ho-tro" class="nav-dropdown" hidden>
+              <li><a href="faq.html">FAQ<span>Câu hỏi thường gặp cho sinh viên</span></a></li>
+              <li><a href="timeline-ajc.html">Timeline AJC<span>Các mốc quan trọng trong năm học</span></a></li>
+              <li><a href="lien-he-gop-y.html">Liên hệ &amp; góp ý<span>Gửi câu hỏi hoặc cộng tác nội dung</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="ve-ajc-oi.html">Về AJC ƠI!</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-search aria-label="Mở tìm kiếm toàn trang (phím tắt /)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="search-btn-label">Tìm kiếm</span>
+          <span class="kbd-hint" aria-hidden="true">/</span>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="Mở menu điều hướng">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop" hidden></div>
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Menu di động" hidden>
+    <div class="mobile-drawer-header">
+      <strong style="color:var(--color-navy); font-size:1.1rem;">Menu AJC ƠI!</strong>
+      <button type="button" class="icon-btn" data-mobile-menu-close aria-label="Đóng menu">&times;</button>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Học tập</p>
+      <ul class="mobile-nav-links">
+        <li><a href="kham-pha-ajc.html">Khám phá AJC</a></li>
+        <li><a href="chuyen-hoc-hanh.html">Chuyện học hành</a></li>
+        <li><a href="ajc-sos.html">AJC SOS</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Cộng đồng</p>
+      <ul class="mobile-nav-links">
+        <li><a href="kham-pha-clb.html">Khám phá CLB</a></li>
+        <li><a href="goc-sinh-vien.html">Góc sinh viên</a></li>
+        <li><a href="su-kien-ajc.html">Sự kiện AJC</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Đời sống</p>
+      <ul class="mobile-nav-links">
+        <li><a href="kham-pha-truong.html">Khám phá trường</a></li>
+        <li><a href="tien-ich-sinh-vien.html">Tiện ích sinh viên</a></li>
+        <li><a href="an-uong-quanh-truong.html">Ăn uống quanh trường</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Hỗ trợ &amp; Giới thiệu</p>
+      <ul class="mobile-nav-links">
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="timeline-ajc.html">Timeline AJC</a></li>
+        <li><a href="lien-he-gop-y.html">Liên hệ &amp; góp ý</a></li>
+        <li><a href="ve-ajc-oi.html">Về AJC ƠI!</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <nav aria-label="Đường dẫn trang">
+        <ol class="breadcrumb">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="faq.html">Hỗ trợ</a></li>
+          <li><span aria-current="page">Timeline AJC</span></li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. Fresh Hero + Watermark + Scallop -->
+    <section class="sippa-hero sippa-hero--fresh watermark-bg" data-watermark="TIMELINE" aria-labelledby="tl-title">
+      <div class="container">
+        <div class="sippa-hero-grid">
+          <div>
+            <span class="sticker-badge">Lịch trình sinh viên</span>
+            <h1 id="tl-title" class="sippa-hero-title mt-1">Timeline AJC: các mốc quan trọng trong năm học</h1>
+            <p class="mb-0">Từ nhập học, đăng ký tín chỉ, đóng học phí đến mùa thi, học bổng và ngày hội CLB, tất cả được sắp xếp rõ ràng trên một dòng thời gian trực quan.</p>
+          </div>
+          <div style="display:flex; justify-content:flex-end;">
+            <div class="floating-preview" style="max-width:320px;">
+              <span class="pill pill-navy">Bản đồ năm học</span>
+              <p class="stat-number mt-1" style="font-size:2.5rem; margin-bottom:0.25rem;">14</p>
+              <p class="mb-0">mốc học vụ và sự kiện chính, phân tách rõ giữa thông báo chính thức và mốc tham khảo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scallop-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 64" preserveAspectRatio="none">
+          <path fill="#faf7f0" d="M0,26 Q120,64 240,26 T480,26 T720,26 T960,26 T1200,26 T1440,26 L1440,64 L0,64 Z"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 2. Clear Legend Callout -->
+    <section class="section section--tight" aria-labelledby="legend-heading">
+      <div class="container" data-reveal>
+        <div class="callout callout--warning">
+          <h2 id="legend-heading" style="font-size:1.25rem;">Cách phân biệt 2 loại nhãn trên timeline</h2>
+          <p><span class="pill pill-navy">Thông báo chính thức</span> là mốc gắn với quy định hoặc thông báo công bố chính thức từ Học viện. Luôn ưu tiên đối chiếu văn bản gốc khi thực hiện thủ tục.</p>
+          <p class="mb-0"><span class="pill pill-yellow" style="color:var(--color-navy-dark);">Mốc tham khảo</span> là khung thời gian ước tính theo chu kỳ các năm học điển hình để bạn chủ động chuẩn bị trước. Thời điểm thực tế có thể điều chỉnh theo từng kỳ.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Winding Lavender Ribbon -->
+    <div class="winding-ribbon winding-ribbon--band" aria-hidden="true">
+      <svg viewBox="0 0 1440 160">
+        <defs>
+          <path id="timeline-ribbon-curve" d="M -80,92 C 260,20 560,152 900,76 C 1150,24 1320,136 1540,78"/>
+        </defs>
+        <use href="#timeline-ribbon-curve" fill="none" stroke="#dcd6f7" stroke-width="56" stroke-linecap="round"/>
+        <text dy="10">
+          <textPath href="#timeline-ribbon-curve">LỊCH TRÌNH NĂM HỌC • ĐĂNG KÝ TÍN CHỈ • MÙA THI • TUYỂN CLB •</textPath>
+        </text>
+      </svg>
+    </div>
+
+    <!-- 4. Filter Bar + Alternating Colorful Milestone Cards -->
+    <section class="section section--tight" aria-labelledby="tl-list-heading">
+      <div class="container" data-reveal>
+        <div class="section-header" style="margin-bottom:1rem;">
+          <div>
+            <span class="pill pill-indigo">Theo dõi từng chặng</span>
+            <h2 id="tl-list-heading" class="mt-1 mb-0">Dòng thời gian năm học</h2>
+          </div>
+        </div>
+        <div class="filter-bar" data-filter-group="timeline" role="group" aria-label="Lọc mốc thời gian">
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Tất cả</button>
+        <button type="button" class="filter-btn" data-filter="hk1" aria-pressed="false">Học kỳ 1</button>
+        <button type="button" class="filter-btn" data-filter="hk2" aria-pressed="false">Học kỳ 2</button>
+        <button type="button" class="filter-btn" data-filter="hoc-phi" aria-pressed="false">Học phí &amp; Học bổng</button>
+        <button type="button" class="filter-btn" data-filter="clb" aria-pressed="false">CLB &amp; Sự kiện</button>
+        </div>
+        <p class="filter-status" data-filter-status="timeline" aria-live="polite">Đang hiển thị 14 trên tổng số 14 mục.</p>
+
+        <div class="timeline" data-filter-target="timeline">
+          <article class="timeline-item" data-filter-item data-category="hk1">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="bento-card bento-card--sage">
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+                <span class="pill pill-navy">Thông báo chính thức</span>
+                <span class="pill pill-soft"><span class="sr-only">Thời gian: </span>22/08 - 24/08/2026</span>
+              </div>
+              <h3>Mốc 1: Nhập học tân sinh viên</h3>
+              <p>Kế hoạch tiếp sinh dự kiến ngày 22/08/2026; sinh viên bắt đầu thực hiện kế hoạch học tập năm học mới từ ngày 24/08/2026.</p>
+              <p style="margin-bottom:0.3rem;"><strong>Tân sinh viên cần chuẩn bị những gì?</strong></p>
+              <p style="margin-bottom:0.25rem;"><strong>Checklist hồ sơ tuyển sinh:</strong></p>
+              <ul style="margin:0 0 0.65rem; padding-left:1.25rem;">
+                <li>Bản sao công chứng học bạ THPT.</li>
+                <li>Chứng chỉ tiếng Anh, SAT nếu có.</li>
+                <li>Giấy chứng nhận đạt giải học sinh giỏi cấp tỉnh hoặc quốc gia nếu có.</li>
+                <li>Hai bản photocopy căn cước công dân.</li>
+                <li>Giấy tờ xác nhận ưu tiên nếu có.</li>
+                <li>Giấy chứng nhận kết quả thi tốt nghiệp THPT và bằng tốt nghiệp THPT (bản sao công chứng).</li>
+              </ul>
+              <p style="margin-bottom:0.25rem;"><strong>Checklist hồ sơ nhập học:</strong></p>
+              <ul style="margin:0 0 0.65rem; padding-left:1.25rem;">
+                <li>Giấy báo nhập học bản chính.</li>
+                <li>Giấy chứng nhận kết quả thi tốt nghiệp THPT hoặc bằng tốt nghiệp THPT (bản sao công chứng).</li>
+                <li>Học bạ THPT (bản sao công chứng).</li>
+                <li>Chứng chỉ tiếng Anh, SAT nếu có.</li>
+                <li>Giấy chứng nhận đạt giải và giấy tờ ưu tiên nếu có.</li>
+                <li>Hai bản photocopy căn cước công dân.</li>
+                <li>Lý lịch sinh viên có xác nhận của địa phương.</li>
+                <li>Hồ sơ và giấy chuyển sinh hoạt Đảng nếu là đảng viên.</li>
+                <li>Sổ Đoàn viên và giấy giới thiệu chuyển sinh hoạt Đoàn.</li>
+                <li>Giấy chuyển đăng ký nghĩa vụ quân sự đối với sinh viên nam.</li>
+              </ul>
+              <p style="margin-bottom:0.25rem;"><strong>Ngoài ra, tân sinh viên cần:</strong></p>
+              <ul style="margin:0 0 0.65rem; padding-left:1.25rem;">
+                <li>Theo dõi sơ đồ tiếp sinh và khu vực làm thủ tục.</li>
+                <li>Kiểm tra thông tin lớp, ngành học và tài khoản sinh viên.</li>
+                <li>Thực hiện hướng dẫn đăng ký ký túc xá nếu có nhu cầu.</li>
+                <li>Theo dõi hướng dẫn về bảo hiểm y tế.</li>
+                <li>Tiếp nhận thông tin về thẻ sinh viên và cách sử dụng các hệ thống của Học viện.</li>
+              </ul>
+              <a href="kham-pha-ajc.html#tan-sinh-vien" style="font-weight:800;">Xem Cẩm nang tân sinh viên &rarr;</a>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-filter-item data-category="hk1">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="bento-card bento-card--soft-yellow">
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+                <span class="pill pill-navy">Thông báo chính thức</span>
+                <span class="pill pill-soft"><span class="sr-only">Thời gian: </span>24/08 - 11/09</span>
+              </div>
+              <h3>Mốc 2: Tuần sinh hoạt công dân đầu khóa</h3>
+              <p>Theo thông báo của Học viện, tuần sinh hoạt công dân K46 được tổ chức dự kiến từ ngày 24/08 đến hết ngày 11/09 tại hội trường lớn.</p>
+              <p style="margin-bottom:0.25rem;"><strong>Sinh viên sẽ được tìm hiểu:</strong></p>
+              <ul style="margin:0 0 0.65rem; padding-left:1.25rem;">
+                <li>Lịch sử hình thành, truyền thống và cơ cấu tổ chức Học viện.</li>
+                <li>Quy chế đào tạo và công tác quản lý sinh viên.</li>
+                <li>Quyền, nghĩa vụ và trách nhiệm của sinh viên.</li>
+                <li>Các chế độ chính sách, thi đua, khen thưởng và kỷ luật.</li>
+                <li>Phương pháp học tập đại học, kỹ năng giao tiếp, thuyết trình và làm việc nhóm.</li>
+                <li>Chuẩn đầu ra ngoại ngữ, tin học và phương pháp nghiên cứu khoa học.</li>
+                <li>Thông tin về Đoàn Thanh niên, câu lạc bộ và hoạt động sinh viên.</li>
+                <li>Hướng dẫn sử dụng thư viện số, an toàn trên không gian mạng và ứng dụng AI trong học tập.</li>
+              </ul>
+              <p style="margin-bottom:0.25rem;"><strong>Sinh viên cần lưu ý:</strong></p>
+              <ul class="mb-0" style="padding-left:1.25rem;">
+                <li>Theo dõi lịch học chi tiết được thông báo.</li>
+                <li>Tham gia đầy đủ các buổi sinh hoạt.</li>
+                <li>Ghi lại những thông tin quan trọng về quy chế, chính sách và hoạt động của Học viện.</li>
+                <li>Chủ động đặt câu hỏi khi chưa hiểu về các thủ tục học tập.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-filter-item data-category="hk1 clb">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="bento-card bento-card--lavender">
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+                <span class="pill pill-yellow" style="color:var(--color-navy-dark);">Mốc tham khảo</span>
+                <span class="pill pill-soft"><span class="sr-only">Thời gian: </span>Dự kiến 11/09</span>
+              </div>
+              <h3>Mốc 3: Lễ khai giảng năm học mới và chào tân sinh viên</h3>
+              <p>Học viện tổ chức lễ khai giảng dự kiến vào ngày 11/09.</p>
+              <p style="margin-bottom:0.25rem;"><strong>Sinh viên nên làm gì?</strong></p>
+              <ul class="mb-0" style="padding-left:1.25rem;">
+                <li>Theo dõi thông báo và kế hoạch tổ chức lễ khai giảng.</li>
+                <li>Tìm hiểu các chương trình chào tân sinh viên do khoa, viện tổ chức.</li>
+                <li>Đăng ký tham dự nếu chương trình yêu cầu.</li>
+                <li>Chủ động kết nối với bạn cùng khóa, các anh chị khóa trên.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-filter-item data-category="hk1 clb">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="bento-card bento-card--blush">
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+                <span class="pill pill-yellow" style="color:var(--color-navy-dark);">Mốc tham khảo 2026</span>
+                <span class="pill pill-soft"><span class="sr-only">Thời gian: </span>Tháng 9 - 11</span>
+              </div>
+              <h3>Mốc 4: Tuyển thành viên câu lạc bộ (tham khảo năm 2026)</h3>
+              <ul style="margin:0 0 0.75rem; padding-left:1.25rem; display:flex; flex-direction:column; gap:0.5rem;">
+                <li><strong>CJC - Câu lạc bộ Báo chí Truyền thông (Gen 14 NOCTILUCA WISH):</strong> Mở đơn: 16/10-29/10/2026. Phỏng vấn: 29/10/2026. Đối tượng: Sinh viên AJC và sinh viên các trường đại học tại Hà Nội. Hình thức: Đăng ký trực tuyến, đặt bàn tư vấn tuyển thành viên, phỏng vấn trực tiếp. Các ban tuyển: Nội dung, Truyền thông, Trị sự, Đối ngoại.</li>
+                <li><strong>C.S.C - CLB Kỹ năng Truyền thông:</strong> Vòng đơn: 27/09-08/10/2026. Vòng phỏng vấn: 12/10/2026. Vòng đề án: 17/10-23/10/2026. Tuyển cộng tác viên cho các ban chuyên môn của CLB. Có bài recap First Meeting C.S.C thế hệ 12 ngày 30/10/2026, xác nhận đợt tuyển đã diễn ra và kết thúc.</li>
+                <li><strong>Sóng Trẻ News (STN):</strong> Mở đơn: 2/10/26. Đóng đơn ban đầu: 9/10/26. Gia hạn đơn: đến 23h59 ngày 11/10/26. Bài đánh giá năng lực và phỏng vấn dự kiến: 16/10/2026. Phỏng vấn thực tế: 16/10/2026. Hình thức: đăng ký trực tuyến, làm bài đánh giá năng lực và phỏng vấn trực tiếp tại tòa nhà B5.</li>
+                <li><strong>Văn nghệ xung kích AJC:</strong> 03/11/2026: Công bố các thành viên mới của Đội Truyền thông, Đội Múa, Đội Nhảy, Đoàn Kịch báo chí và Đội Đối ngoại. 05/11/2026: Thông báo buổi First Meeting. 06/11/2026 lúc 11h00: Buổi gặp mặt thành viên mới tại tầng 6, tòa B1. 07/11/2026: Recap buổi gặp mặt, xác nhận các thành viên K46 đã gia nhập và chuẩn bị bước vào tháng sát hạch.</li>
+                <li><strong>ACC - Câu lạc bộ truyền thông (tham khảo 2025):</strong> Thời gian tuyển: 24/9/2025-5/10/2025. Địa điểm: sân trường Học viện Báo chí và Tuyên truyền. Vòng đơn đăng ký online: 22/9/2025-5/10/2025. Vòng phỏng vấn trực tiếp: 12/10/2025.</li>
+                <li><strong>STV - Câu lạc bộ truyền hình sinh viên:</strong> Hạn đóng đơn: 23h59 ngày 17/10/2026.</li>
+              </ul>
+              <a href="kham-pha-clb.html" style="font-weight:800;">Xem danh bạ CLB AJC &rarr;</a>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-filter-item data-category="hk1">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="bento-card bento-card--sage">
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+                <span class="pill pill-navy">Thông báo chính thức</span>
+                <span class="pill pill-soft"><span class="sr-only">Thời gian: </span>Đầu học kỳ 1</span>
+              </div>
+              <h3>Mốc 5: Đăng ký tín chỉ học kỳ 1</h3>
+              <p style="margin-bottom:0.25rem;"><strong>Hướng dẫn đăng ký tín chỉ:</strong></p>
+              <ol style="margin:0 0 0.65rem; padding-left:1.25rem;">
+                <li><strong>Theo dõi thông báo đăng ký:</strong> Kiểm tra thông báo của Ban Quản lý Đào tạo về thời gian mở cổng, thời hạn đăng ký và những học phần được phép đăng ký.</li>
+                <li><strong>Đối chiếu chương trình đào tạo:</strong> Kiểm tra các môn bắt buộc, môn tự chọn, môn tiên quyết và những học phần còn thiếu trong chương trình đào tạo.</li>
+                <li><strong>Kiểm tra thời khóa biểu:</strong> Rà soát ngày học, ca học, lịch học của từng lớp học phần để tránh đăng ký những lớp bị trùng thời gian.</li>
+                <li><strong>Lựa chọn học phần:</strong> Chọn các môn học phù hợp với tiến độ đào tạo, năng lực và khối lượng tín chỉ được phép đăng ký.</li>
+                <li><strong>Xác nhận đăng ký:</strong> Thực hiện thao tác đăng ký, xác nhận theo hướng dẫn của hệ thống.</li>
+                <li><strong>Kiểm tra kết quả:</strong> Lưu lại thông tin đăng ký, kiểm tra danh sách học phần đã được ghi nhận và theo dõi thời gian điều chỉnh nếu có.</li>
+              </ol>
+              <p style="margin-bottom:0.25rem;"><strong>Sinh viên cần lưu ý:</strong></p>
+              <ul style="margin:0 0 0.65rem; padding-left:1.25rem;">
+                <li>Không đăng ký học phần khi chưa đáp ứng điều kiện tiên quyết.</li>
+                <li>Kiểm tra kỹ số tín chỉ và lớp học phần.</li>
+                <li>Chủ động xử lý tình trạng trùng lịch hoặc lớp học phần không được mở.</li>
+                <li>Không chờ đến sát hạn mới thực hiện đăng ký.</li>
+              </ul>
+              <a href="chuyen-hoc-hanh.html" style="font-weight:800;">Xem hướng dẫn đăng ký tín chỉ bằng hình ảnh &rarr;</a>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-filter-item data-category="hk1 hoc-phi">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="bento-card bento-card--soft-yellow">
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+                <span class="pill pill-navy">Thông báo chính thức</span>
+                <span class="pill pill-soft"><span class="sr-only">Thời gian: </span>20/08/2026</span>
+              </div>
+              <h3>Mốc 6: Thông báo và đóng học phí kỳ 1</h3>
+              <p>Thông báo học phí kỳ 1 năm học 2026-2027 được đăng ngày 20/08/2026. Văn bản áp dụng cho các lớp đại học chính quy, chất lượng cao và hệ đạt chuẩn.</p>
+              <p style="margin-bottom:0.25rem;"><strong>Sinh viên cần thực hiện:</strong></p>
+              <ul class="mb-0" style="padding-left:1.25rem;">
+                <li>Theo dõi thông báo thu học phí trên website Học viện.</li>
+                <li>Đăng nhập hệ thống quản lý sinh viên.</li>
+                <li>Kiểm tra số tiền học phí cần nộp.</li>
+                <li>Thực hiện thanh toán theo hướng dẫn.</li>
+                <li>Kiểm tra tình trạng giao dịch và số dư học phí.</li>
+                <li>Lưu lại thông tin xác nhận thanh toán.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-filter-item data-category="hk1">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="bento-card bento-card--lavender">
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+                <span class="pill pill-yellow" style="color:var(--color-navy-dark);">Mốc tham khảo</span>
+                <span class="pill pill-soft"><span class="sr-only">Thời gian: </span>Giữa học kỳ</span>
+              </div>
+              <h3>Mốc 7: Kiểm tra, đánh giá giữa kỳ</h3>
+              <p style="margin-bottom:0.25rem;"><strong>Sinh viên cần chuẩn bị:</strong></p>
+              <ul style="margin:0 0 0.5rem; padding-left:1.25rem;">
+                <li>Theo dõi kế hoạch kiểm tra của từng giảng viên.</li>
+                <li>Nắm rõ hình thức đánh giá: bài kiểm tra, thuyết trình, tiểu luận, thực hành hoặc các yêu cầu khác.</li>
+                <li>Ôn tập theo đề cương và nội dung giảng dạy.</li>
+                <li>Hoàn thành bài tập, bài nhóm và những yêu cầu đánh giá thành phần.</li>
+                <li>Kiểm tra thông tin phòng học, thời gian và hình thức kiểm tra.</li>
+              </ul>
+              <p class="mb-0"><em>(Theo kế hoạch giảng dạy của từng học phần)</em></p>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-filter-item data-category="hk1">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="bento-card bento-card--blush">
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+                <span class="pill pill-navy">Thông báo chính thức</span>
+                <span class="pill pill-soft"><span class="sr-only">Thời gian: </span>Tháng 12</span>
+              </div>
+              <h3>Mốc 8: Thi kết thúc học kỳ 1</h3>
+              <p style="margin-bottom:0.25rem;"><strong>Sinh viên cần thực hiện:</strong></p>
+              <ul style="margin:0 0 0.65rem; padding-left:1.25rem;">
+                <li>Theo dõi lịch thi chính thức do Ban Quản lý Đào tạo công bố.</li>
+                <li>Kiểm tra tên học phần, ngày thi, giờ thi và phòng thi.</li>
+                <li>Kiểm tra điều kiện dự thi của từng học phần.</li>
+                <li>Ôn tập theo đề cương và nội dung giảng viên hướng dẫn.</li>
+                <li>Chuẩn bị giấy tờ tùy thân, thẻ sinh viên và dụng cụ được phép sử dụng.</li>
+                <li>Đến địa điểm thi đúng thời gian quy định.</li>
+                <li>Theo dõi thông báo về kết quả thi và thời gian phúc khảo nếu cần.</li>
+              </ul>
+              <p>Về căn cứ thời gian: Học viện xác định tháng 12 là thời điểm triển khai tổ chức thi học kỳ I năm học 2025-2026, đồng thời công bố lịch thi và lịch học kỳ II.</p>
+              <a href="chuyen-hoc-hanh.html" style="font-weight:800;">Xem quy định phòng thi &rarr;</a>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-filter-item data-category="hk2">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="bento-card bento-card--sage">
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+                <span class="pill pill-yellow" style="color:var(--color-navy-dark);">Mốc tham khảo</span>
+                <span class="pill pill-soft"><span class="sr-only">Thời gian: </span>Dự kiến tháng 12</span>
+              </div>
+              <h3>Mốc 9: Đăng ký tín chỉ học kỳ 2</h3>
+              <p style="margin-bottom:0.25rem;"><strong>Sinh viên cần thực hiện:</strong></p>
+              <ul style="margin:0 0 0.5rem; padding-left:1.25rem;">
+                <li>Kiểm tra kết quả học tập học kỳ I.</li>
+                <li>Rà soát những học phần đã hoàn thành và còn thiếu.</li>
+                <li>Đối chiếu với chương trình đào tạo của ngành.</li>
+                <li>Lựa chọn các học phần bắt buộc và tự chọn của học kỳ II.</li>
+                <li>Đăng ký học lại hoặc học cải thiện nếu đủ điều kiện.</li>
+                <li>Kiểm tra thời khóa biểu, tránh trùng lịch.</li>
+                <li>Xác nhận và lưu lại kết quả đăng ký.</li>
+              </ul>
+              <p class="mb-0">Dự kiến trong tháng 12 sẽ triển khai đăng ký tín chỉ, xây dựng và công bố lịch học chính thức học kỳ II năm học 2025-2026.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-filter-item data-category="hk2 hoc-phi">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="bento-card bento-card--soft-yellow">
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+                <span class="pill pill-navy">Thông báo chính thức</span>
+                <span class="pill pill-soft"><span class="sr-only">Thời gian: </span>Tháng 2 - 02/03</span>
+              </div>
+              <h3>Mốc 10: Đóng học phí học kỳ 2</h3>
+              <p style="margin-bottom:0.25rem;"><strong>Sinh viên cần thực hiện:</strong></p>
+              <ul style="margin:0 0 0.5rem; padding-left:1.25rem;">
+                <li>Kiểm tra thông báo thu học phí học kỳ II.</li>
+                <li>Đối chiếu số tín chỉ và mức học phí phải nộp.</li>
+                <li>Kiểm tra số tiền trên hệ thống tài chính.</li>
+                <li>Thanh toán đúng phương thức và thời hạn.</li>
+                <li>Kiểm tra trạng thái giao dịch sau khi nộp tiền.</li>
+              </ul>
+              <p class="mb-0">Ngày 02/03/2026, Học viện đăng thông báo gia hạn thu học phí học kỳ II năm học 2025-2026 cho các lớp đại học chính quy, hệ đạt chuẩn và chất lượng cao. Thời hạn thu có thể được điều chỉnh thông qua thông báo riêng.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-filter-item data-category="hk2 hoc-phi">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="bento-card bento-card--lavender">
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+                <span class="pill pill-navy">Thông báo chính thức</span>
+                <span class="pill pill-soft"><span class="sr-only">Thời gian: </span>Cuối mỗi kỳ</span>
+              </div>
+              <h3>Mốc 11: Rà soát và xét học bổng khuyến khích học tập</h3>
+              <p style="margin-bottom:0.25rem;"><strong>Một số điều kiện quan trọng gồm:</strong></p>
+              <ul style="margin:0 0 0.65rem; padding-left:1.25rem;">
+                <li>Sinh viên hệ đại học chính quy 4 năm.</li>
+                <li>Kết quả học tập và rèn luyện từ loại Khá trở lên.</li>
+                <li>Không bị kỷ luật từ mức khiển trách trở lên trong học kỳ xét.</li>
+                <li>Điểm học tập xét theo kết quả thi lần đầu, không tính điểm học lại, học cải thiện và không có điểm F.</li>
+                <li>Khối lượng đăng ký tối thiểu 15 tín chỉ, hoặc bằng khối lượng tối đa được mở cho ngành nếu ngành có ít hơn 15 tín chỉ; không tính Giáo dục thể chất và Giáo dục quốc phòng an ninh.</li>
+                <li>Không thuộc trường hợp xin bảo lưu hoặc thôi học tại thời điểm xét.</li>
+                <li>Không vi phạm quy định về tài chính, nội trú và ngoại trú của Học viện.</li>
+                <li>Có ngoại lệ về số tín chỉ đối với sinh viên đã học vượt và tích lũy đủ số tín chỉ theo quy định: có thể đăng ký không dưới 12 tín chỉ trong kỳ xét học bổng.</li>
+              </ul>
+              <p style="margin-bottom:0.35rem;"><strong>Các mức học bổng:</strong></p>
+              <div style="overflow-x:auto; margin-bottom:0.5rem;">
+                <table style="width:100%; border-collapse:collapse; background:rgba(255,255,255,0.65); border-radius:12px; overflow:hidden;">
+                  <thead>
+                    <tr>
+                      <th style="text-align:left; padding:0.5rem 0.65rem; border-bottom:2px solid var(--color-navy);">Loại học bổng</th>
+                      <th style="text-align:left; padding:0.5rem 0.65rem; border-bottom:2px solid var(--color-navy);">Điều kiện kết quả học tập</th>
+                      <th style="text-align:left; padding:0.5rem 0.65rem; border-bottom:2px solid var(--color-navy);">Điều kiện rèn luyện</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td style="padding:0.5rem 0.65rem; border-bottom:1px solid rgba(43,39,106,0.12); font-weight:700;">Khá</td><td style="padding:0.5rem 0.65rem; border-bottom:1px solid rgba(43,39,106,0.12);">Khá trở lên</td><td style="padding:0.5rem 0.65rem; border-bottom:1px solid rgba(43,39,106,0.12);">Khá trở lên</td></tr>
+                    <tr><td style="padding:0.5rem 0.65rem; border-bottom:1px solid rgba(43,39,106,0.12); font-weight:700;">Giỏi</td><td style="padding:0.5rem 0.65rem; border-bottom:1px solid rgba(43,39,106,0.12);">Giỏi trở lên</td><td style="padding:0.5rem 0.65rem; border-bottom:1px solid rgba(43,39,106,0.12);">Tốt trở lên</td></tr>
+                    <tr><td style="padding:0.5rem 0.65rem; font-weight:700;">Xuất sắc</td><td style="padding:0.5rem 0.65rem;">Xuất sắc</td><td style="padding:0.5rem 0.65rem;">Xuất sắc</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>Mức học bổng tương ứng là 100%, 110% và 120% học phí của kỳ tính học bổng.</p>
+              <p style="margin-bottom:0.25rem;"><strong>Quy trình 5 bước xét học bổng tại Học viện:</strong></p>
+              <ol style="margin:0 0 0.65rem; padding-left:1.25rem;">
+                <li><strong>Bình xét tại tập thể lớp:</strong> Căn cứ kết quả học tập và rèn luyện, tập thể lớp họp bình xét và tổng hợp danh sách sinh viên đề nghị nhận học bổng.</li>
+                <li><strong>Hội đồng cấp khoa/viện xét duyệt:</strong> Xem xét danh sách từng lớp, tổng hợp và đề nghị sinh viên đủ điều kiện.</li>
+                <li><strong>Phòng Công tác chính trị và Hỗ trợ sinh viên kiểm tra:</strong> Kiểm tra hồ sơ, tổng hợp danh sách và trình Hội đồng cấp Học viện.</li>
+                <li><strong>Hội đồng cấp Học viện họp xét:</strong> Xem xét và quyết định danh sách sinh viên được cấp học bổng.</li>
+                <li><strong>Giám đốc Học viện ký quyết định:</strong> Công bố danh sách sinh viên nhận học bổng. Ban Kế hoạch Tài chính phối hợp thực hiện cấp học bổng qua tài khoản ngân hàng.</li>
+              </ol>
+              <p style="margin-bottom:0.25rem;"><strong>Sinh viên cần làm gì?</strong></p>
+              <ul style="margin:0 0 0.45rem; padding-left:1.25rem;">
+                <li>Theo dõi kết quả học tập và điểm rèn luyện.</li>
+                <li>Kiểm tra các điều kiện xét học bổng.</li>
+                <li>Tham gia bình xét tại tập thể lớp khi được triển khai.</li>
+                <li>Theo dõi danh sách đề nghị và danh sách chính thức.</li>
+                <li>Cung cấp chính xác số tài khoản ngân hàng khi được yêu cầu.</li>
+              </ul>
+              <p class="mb-0"><em>(Thời gian thường cuối mỗi kỳ)</em></p>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-filter-item data-category="hk2">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="bento-card bento-card--blush">
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+                <span class="pill pill-navy">Thông báo chính thức</span>
+                <span class="pill pill-soft"><span class="sr-only">Thời gian: </span>Cuối mỗi kỳ</span>
+              </div>
+              <h3>Mốc 12: Đánh giá kết quả rèn luyện sinh viên</h3>
+              <p style="margin-bottom:0.25rem;"><strong>Quy trình thực hiện:</strong></p>
+              <ol style="margin:0 0 0.65rem; padding-left:1.25rem;">
+                <li><strong>Sinh viên tự đánh giá:</strong> Căn cứ vào kết quả học tập, tham gia hoạt động và những thành tích trong học kỳ, sinh viên tự chấm điểm theo mẫu phiếu đánh giá kết quả rèn luyện.</li>
+                <li><strong>Bình xét tại tập thể lớp:</strong> Cố vấn học tập tổ chức họp lớp với sự tham gia của Ban cán sự, Ban Chấp hành Chi đoàn và ít nhất 90% sinh viên trong lớp để bình xét, biểu quyết.</li>
+                <li><strong>Cố vấn học tập xác nhận:</strong> Kết quả họp lớp được xác nhận và chuyển lên Hội đồng đánh giá cấp khoa/viện.</li>
+                <li><strong>Hội đồng cấp khoa/viện xét duyệt:</strong> Xem xét và thống nhất kết quả rèn luyện của sinh viên, sau đó gửi danh sách lên cấp Học viện.</li>
+                <li><strong>Hội đồng cấp Học viện công nhận:</strong> Xem xét kết quả, trình Giám đốc Học viện ban hành quyết định công nhận.</li>
+              </ol>
+              <p style="margin-bottom:0.25rem;"><strong>Sinh viên cần lưu ý:</strong></p>
+              <ul class="mb-0" style="padding-left:1.25rem;">
+                <li>Hoàn thành phiếu tự đánh giá đúng hạn.</li>
+                <li>Điền đầy đủ các tiêu chí và minh chứng cần thiết.</li>
+                <li>Tham gia buổi họp bình xét của lớp.</li>
+                <li>Kiểm tra kết quả rèn luyện sau khi được công bố.</li>
+                <li>Có thể khiếu nại nếu kết quả chưa chính xác trong thời hạn một tuần kể từ khi công bố danh sách điểm rèn luyện.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-filter-item data-category="hk2">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="bento-card bento-card--sage">
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+                <span class="pill pill-yellow" style="color:var(--color-navy-dark);">Mốc tham khảo</span>
+                <span class="pill pill-soft"><span class="sr-only">Thời gian: </span>Tháng 5 - 6</span>
+              </div>
+              <h3>Mốc 13: Thi kết thúc học kỳ 2</h3>
+              <p style="margin-bottom:0.25rem;"><strong>Sinh viên cần thực hiện:</strong></p>
+              <ul style="margin:0 0 0.5rem; padding-left:1.25rem;">
+                <li>Theo dõi lịch thi do Ban Quản lý Đào tạo thông báo.</li>
+                <li>Kiểm tra chính xác ngày thi, giờ thi, phòng thi và hình thức thi.</li>
+                <li>Ôn tập theo đề cương của từng học phần.</li>
+                <li>Hoàn thành các bài tập, tiểu luận và yêu cầu đánh giá còn lại.</li>
+                <li>Kiểm tra điều kiện dự thi.</li>
+                <li>Tuân thủ quy chế thi.</li>
+                <li>Theo dõi kết quả và thời gian phúc khảo.</li>
+              </ul>
+              <p class="mb-0">Báo cáo công tác tháng 06/2025 của Học viện có đề cập việc kiểm tra, giám sát hoạt động thi học kỳ II năm học 2024-2025. Vì vậy, tháng 5-6 là khoảng thời gian tham khảo hợp lý để bố trí mốc thi cuối kỳ II, không phải lịch thi chính thức cho năm học 2026-2027.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-filter-item data-category="hk2">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="bento-card bento-card--soft-yellow">
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+                <span class="pill pill-yellow" style="color:var(--color-navy-dark);">Mốc tham khảo</span>
+                <span class="pill pill-soft"><span class="sr-only">Thời gian: </span>Cuối năm học</span>
+              </div>
+              <h3>Mốc 14: Cập nhật và tổng kết năm học</h3>
+              <p style="margin-bottom:0.25rem;"><strong>Sinh viên cần lưu ý:</strong></p>
+              <ul style="margin:0 0 0.5rem; padding-left:1.25rem;">
+                <li>Kiểm tra kết quả học tập và các học phần đã tích lũy.</li>
+                <li>Theo dõi kết quả rèn luyện cả năm.</li>
+                <li>Hoàn thành các học phần còn thiếu nếu có kế hoạch học tập tiếp theo.</li>
+                <li>Theo dõi các thông báo về học lại, học hè và đăng ký tín chỉ.</li>
+                <li>Cập nhật những sự kiện, hoạt động tổng kết của khoa và Học viện.</li>
+              </ul>
+              <p class="mb-0"><em>(Thời điểm kết thúc năm học và lịch học hè cần căn cứ kế hoạch đào tạo riêng của từng năm)</em></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CTA -->
+    <section class="section" aria-labelledby="tl-cta-heading">
+      <div class="container" data-reveal>
+        <div class="bento-card bento-card--navy">
+          <div class="section-header mb-0" style="align-items:center;">
+            <div>
+              <h2 id="tl-cta-heading" style="color:var(--color-yellow); margin-bottom:0.4rem;">Phát hiện mốc thời gian mới từ Học viện?</h2>
+              <p class="mb-0">Báo ngay cho Ban quản trị AJC ƠI! để chúng mình cập nhật kịp thời cho cộng đồng sinh viên.</p>
+            </div>
+            <a class="btn btn-yellow" href="lien-he-gop-y.html">Báo lỗi hoặc cập nhật &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-logo" href="index.html" style="color:var(--color-white); padding-left:0;">
+            <img class="brand-mark" src="assets/images/logo-ajc.png" alt="Logo Học viện Báo chí và Tuyên truyền" width="44" height="44">
+            <span>AJC ƠI!</span>
+          </a>
+          <p style="color:#e6e8ff; margin-top:0.75rem; font-size:0.92rem;">
+            Trang web do nhóm sinh viên Học viện Báo chí và Tuyên truyền (36 Xuân Thủy, Cầu Giấy, Hà Nội) xây dựng với mục đích học tập và hỗ trợ cộng đồng sinh viên.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Học tập</h2>
+          <ul class="footer-links">
+            <li><a href="kham-pha-ajc.html">Khám phá AJC</a></li>
+            <li><a href="chuyen-hoc-hanh.html">Chuyện học hành</a></li>
+            <li><a href="ajc-sos.html">AJC SOS</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Cộng đồng</h2>
+          <ul class="footer-links">
+            <li><a href="kham-pha-clb.html">Khám phá CLB</a></li>
+            <li><a href="goc-sinh-vien.html">Góc sinh viên</a></li>
+            <li><a href="su-kien-ajc.html">Sự kiện AJC</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Đời sống</h2>
+          <ul class="footer-links">
+            <li><a href="kham-pha-truong.html">Khám phá trường</a></li>
+            <li><a href="tien-ich-sinh-vien.html">Tiện ích sinh viên</a></li>
+            <li><a href="an-uong-quanh-truong.html">Ăn uống quanh trường</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Hỗ trợ</h2>
+          <ul class="footer-links">
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="timeline-ajc.html">Timeline AJC</a></li>
+            <li><a href="lien-he-gop-y.html">Liên hệ &amp; góp ý</a></li>
+            <li><a href="ve-ajc-oi.html">Về AJC ƠI!</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2025 - 2026 AJC ƠI! Dự án sinh viên phi lợi nhuận. Không phải cổng thông tin chính thức của Học viện.</span>
+        <span>Chuẩn tiếp cận WCAG 2.1 AA</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site-data.js?v=pre-web2"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

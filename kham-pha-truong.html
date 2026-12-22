@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khám phá trường - Bản đồ khuôn viên AJC | AJC ƠI!</title>
+  <meta name="description" content="Bản đồ tương tác khuôn viên Học viện Báo chí và Tuyên truyền tại 36 Xuân Thủy: tòa nhà, giảng đường, thư viện, ký túc xá và địa điểm check-in.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css?v=pre-web2">
+  <style>
+    [hidden]{display:none!important}
+    .map-b{cursor:pointer;outline:none}
+    .map-b rect,.map-b polygon{fill:rgba(251,237,34,0);stroke:transparent;stroke-width:5;transition:fill .2s ease, stroke .2s ease}
+    .map-b:hover rect,.map-b:hover polygon{fill:rgba(251,237,34,0.28);stroke:#fbed22}
+    .map-b:focus-visible rect,.map-b:focus-visible polygon{stroke:#ee2226;stroke-width:6}
+    .map-b[aria-pressed="true"] rect,.map-b[aria-pressed="true"] polygon{fill:rgba(238,34,38,0.28);stroke:#ee2226;stroke-width:6}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Bỏ qua đến nội dung chính</a>
+
+  <!-- Shared Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="AJC ƠI! - Về trang chủ">
+        <img class="brand-mark" src="assets/images/logo-ajc.png" alt="Logo Học viện Báo chí và Tuyên truyền" width="44" height="44">
+        <span>
+          AJC ƠI!
+          <span class="brand-tagline">36 Xuân Thủy</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-hoc-tap">
+              Học tập
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-hoc-tap" class="nav-dropdown" hidden>
+              <li><a href="kham-pha-ajc.html">Khám phá AJC<span>Tổng quan trường, khoa và ngành học</span></a></li>
+              <li><a href="chuyen-hoc-hanh.html">Chuyện học hành<span>Tín chỉ, học bổng và bí kíp ôn thi</span></a></li>
+              <li><a href="ajc-sos.html">AJC SOS<span>Xử lý nhanh sự cố khẩn cấp</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-cong-dong">
+              Cộng đồng
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-cong-dong" class="nav-dropdown" hidden>
+              <li><a href="kham-pha-clb.html">Khám phá CLB<span>Hơn 40 câu lạc bộ và đội nhóm</span></a></li>
+              <li><a href="goc-sinh-vien.html">Góc sinh viên<span>Chia sẻ kinh nghiệm từ AJC-ers</span></a></li>
+              <li><a href="su-kien-ajc.html">Sự kiện AJC<span>Lịch hoạt động và lễ hội nổi bật</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-doi-song">
+              Đời sống
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-doi-song" class="nav-dropdown" hidden>
+              <li><a href="kham-pha-truong.html">Khám phá trường<span>Bản đồ tòa nhà và không gian học</span></a></li>
+              <li><a href="tien-ich-sinh-vien.html">Tiện ích sinh viên<span>Thư viện, gửi xe, photo, xe buýt</span></a></li>
+              <li><a href="an-uong-quanh-truong.html">Ăn uống quanh trường<span>Quán ngon và cà phê chạy deadline</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-ho-tro">
+              Hỗ trợ
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-ho-tro" class="nav-dropdown" hidden>
+              <li><a href="faq.html">FAQ<span>Câu hỏi thường gặp cho sinh viên</span></a></li>
+              <li><a href="timeline-ajc.html">Timeline AJC<span>Các mốc quan trọng trong năm học</span></a></li>
+              <li><a href="lien-he-gop-y.html">Liên hệ &amp; góp ý<span>Gửi câu hỏi hoặc cộng tác nội dung</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="ve-ajc-oi.html">Về AJC ƠI!</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-search aria-label="Mở tìm kiếm toàn trang (phím tắt /)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="search-btn-label">Tìm kiếm</span>
+          <span class="kbd-hint" aria-hidden="true">/</span>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="Mở menu điều hướng">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop" hidden></div>
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Menu di động" hidden>
+    <div class="mobile-drawer-header">
+      <strong style="color:var(--color-navy); font-size:1.1rem;">Menu AJC ƠI!</strong>
+      <button type="button" class="icon-btn" data-mobile-menu-close aria-label="Đóng menu">&times;</button>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Học tập</p>
+      <ul class="mobile-nav-links">
+        <li><a href="kham-pha-ajc.html">Khám phá AJC</a></li>
+        <li><a href="chuyen-hoc-hanh.html">Chuyện học hành</a></li>
+        <li><a href="ajc-sos.html">AJC SOS</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Cộng đồng</p>
+      <ul class="mobile-nav-links">
+        <li><a href="kham-pha-clb.html">Khám phá CLB</a></li>
+        <li><a href="goc-sinh-vien.html">Góc sinh viên</a></li>
+        <li><a href="su-kien-ajc.html">Sự kiện AJC</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Đời sống</p>
+      <ul class="mobile-nav-links">
+        <li><a href="kham-pha-truong.html">Khám phá trường</a></li>
+        <li><a href="tien-ich-sinh-vien.html">Tiện ích sinh viên</a></li>
+        <li><a href="an-uong-quanh-truong.html">Ăn uống quanh trường</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Hỗ trợ &amp; Giới thiệu</p>
+      <ul class="mobile-nav-links">
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="timeline-ajc.html">Timeline AJC</a></li>
+        <li><a href="lien-he-gop-y.html">Liên hệ &amp; góp ý</a></li>
+        <li><a href="ve-ajc-oi.html">Về AJC ƠI!</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <nav aria-label="Đường dẫn trang">
+        <ol class="breadcrumb">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><span>Đời sống</span></li>
+          <li><span aria-current="page">Khám phá trường</span></li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="sippa-hero sippa-hero--fresh watermark-bg" data-watermark="36 XUÂN THỦY" aria-labelledby="campus-title">
+      <div class="container">
+        <div class="sippa-hero-grid">
+          <div>
+            <div class="flex-wrap" style="margin-bottom:0.85rem;">
+              <span class="sticker-badge">Đời sống AJC</span>
+              <span class="pill pill-navy">36 Xuân Thủy, Cầu Giấy</span>
+            </div>
+            <h1 id="campus-title" class="sippa-hero-title">Khám phá khuôn viên AJC</h1>
+            <p>Chuyên mục Khám phá trường được xây dựng như một cuốn cẩm nang tham quan Học viện Báo chí và Tuyên truyền dành cho các AJC-ers, đặc biệt là những bạn tân sinh viên đang làm quen với môi trường học tập mới.</p>
+            <div class="flex-wrap mt-1">
+              <a class="btn btn-primary" href="#map-heading">Mở bản đồ khuôn viên &darr;</a>
+              <a class="btn btn-outline" href="#checkin-heading">Top góc check-in</a>
+            </div>
+          </div>
+          <div class="sippa-hero-media">
+            <aside class="floating-preview" aria-label="Điểm nhấn bản đồ khuôn viên">
+              <div class="flex-wrap" style="justify-content:space-between;">
+                <span class="pill pill-yellow">Bản đồ tương tác</span>
+                <span style="font-size:0.82rem; font-weight:800; color:var(--color-navy);">13 khu vực chính</span>
+              </div>
+              <p><strong>Từ những giảng đường quen thuộc đến những góc check-in thú vị</strong>, bấm trực tiếp từng khu vực bên dưới để xem chi tiết.</p>
+            </aside>
+          </div>
+        </div>
+      </div>
+      <div class="winding-ribbon hero-ribbon" aria-hidden="true">
+        <svg viewBox="0 0 1440 170">
+          <defs>
+            <path id="campus-hero-curve" d="M -80,100 C 260,22 540,160 880,82 C 1130,24 1310,136 1540,74"/>
+          </defs>
+          <use href="#campus-hero-curve" fill="none" stroke="#fdfaf3" stroke-width="58" stroke-linecap="round"/>
+          <text dy="10">
+            <textPath href="#campus-hero-curve">KHÁM PHÁ KHUÔN VIÊN • THƯ VIỆN • GIẢNG ĐƯỜNG • GÓC CHECK-IN •</textPath>
+          </text>
+        </svg>
+      </div>
+      <div class="scallop-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 64" preserveAspectRatio="none">
+          <path fill="#faf7f0" d="M0,26 Q120,64 240,26 T480,26 T720,26 T960,26 T1200,26 T1440,26 L1440,64 L0,64 Z"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="map-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="pill pill-red">Bản đồ tương tác</span>
+            <h2 id="map-heading" class="mt-1 mb-0">Sơ đồ khuôn viên AJC</h2>
+          </div>
+          <p class="section-subtitle">Chọn trực tiếp một tòa nhà hoặc cổng trên sơ đồ (hoặc dùng phím Tab và Enter) để xem thông tin chi tiết.</p>
+        </div>
+        <div class="bento-grid" data-reveal>
+          <div class="bento-card col-8">
+            <svg id="campus-map" viewBox="0 0 985 1024" role="group" aria-label="Sơ đồ khuôn viên Học viện Báo chí và Tuyên truyền" style="width:100%; height:auto; border-radius:20px; display:block;">
+              <image href="assets/images/kham-pha-truong/so-do-khuon-vien.jpg" x="0" y="0" width="985" height="1024" preserveAspectRatio="xMidYMid meet"/>
+              <g class="map-b" data-building="ktx" role="button" tabindex="0" aria-pressed="false" aria-label="Khu Ký túc xá">
+                <rect x="216" y="34" width="178" height="102" rx="14"/>
+              </g>
+              <g class="map-b" data-building="cong-phu-2" role="button" tabindex="0" aria-pressed="false" aria-label="Cổng phụ 2 (Ký túc xá)">
+                <rect x="398" y="24" width="156" height="92" rx="12"/>
+              </g>
+              <g class="map-b" data-building="a345" role="button" tabindex="0" aria-pressed="false" aria-label="Khu nhà A3, A4, A5">
+                <polygon points="156,166 318,158 318,238 238,244 232,318 142,318"/>
+              </g>
+              <g class="map-b" data-building="thuvien" role="button" tabindex="0" aria-pressed="false" aria-label="Nhà A2 - Thư viện">
+                <rect x="184" y="334" width="130" height="98" rx="10"/>
+              </g>
+              <g class="map-b" data-building="a1" role="button" tabindex="0" aria-pressed="false" aria-label="Nhà A1 - Hành chính">
+                <rect x="180" y="448" width="132" height="106" rx="10"/>
+              </g>
+              <g class="map-b" data-building="hoitruong" role="button" tabindex="0" aria-pressed="false" aria-label="Hội trường C">
+                <rect x="394" y="148" width="194" height="136" rx="16"/>
+              </g>
+              <g class="map-b" data-building="san" role="button" tabindex="0" aria-pressed="false" aria-label="Sân chung &amp; Đài phun nước">
+                <rect x="394" y="308" width="194" height="248" rx="16"/>
+              </g>
+              <g class="map-b" data-building="b10" role="button" tabindex="0" aria-pressed="false" aria-label="Giảng đường B10">
+                <rect x="666" y="146" width="168" height="62" rx="10"/>
+              </g>
+              <g class="map-b" data-building="b9" role="button" tabindex="0" aria-pressed="false" aria-label="Giảng đường B9">
+                <rect x="666" y="218" width="168" height="62" rx="10"/>
+              </g>
+              <g class="map-b" data-building="b8" role="button" tabindex="0" aria-pressed="false" aria-label="Giảng đường B8">
+                <rect x="666" y="292" width="168" height="62" rx="10"/>
+              </g>
+              <g class="map-b" data-building="b7" role="button" tabindex="0" aria-pressed="false" aria-label="B7 - Trung tâm Tin học">
+                <rect x="666" y="394" width="168" height="64" rx="10"/>
+              </g>
+              <g class="map-b" data-building="b6" role="button" tabindex="0" aria-pressed="false" aria-label="Giảng đường B6">
+                <rect x="666" y="480" width="168" height="66" rx="10"/>
+              </g>
+              <g class="map-b" data-building="cong-nps" role="button" tabindex="0" aria-pressed="false" aria-label="Cổng phụ 1 (Nguyễn Phong Sắc)">
+                <rect x="754" y="558" width="102" height="60" rx="10"/>
+              </g>
+              <g class="map-b" data-building="b5" role="button" tabindex="0" aria-pressed="false" aria-label="Giảng đường B5">
+                <rect x="656" y="616" width="146" height="68" rx="10"/>
+              </g>
+              <g class="map-b" data-building="b3" role="button" tabindex="0" aria-pressed="false" aria-label="Studio B3">
+                <rect x="656" y="704" width="146" height="70" rx="10"/>
+              </g>
+              <g class="map-b" data-building="b" role="button" tabindex="0" aria-pressed="false" aria-label="Giảng đường B1">
+                <rect x="298" y="660" width="348" height="74" rx="10"/>
+              </g>
+              <g class="map-b" data-building="cong" role="button" tabindex="0" aria-pressed="false" aria-label="Cổng chính 36 Xuân Thủy">
+                <rect x="416" y="836" width="118" height="78" rx="12"/>
+              </g>
+            </svg>
+          </div>
+          <div class="bento-card bento-card--navy col-4" style="align-self:start;">
+            <span class="pill pill-yellow" style="align-self:flex-start;">Thông tin tòa nhà</span>
+            <div id="map-info" aria-live="polite" aria-atomic="true">
+              <h3 id="map-info-name" style="color:var(--color-yellow);">Chọn một khu vực</h3>
+              <p id="map-info-desc">Bấm vào tòa nhà bất kỳ trên sơ đồ để xem mô tả, số tầng và mẹo hữu ích.</p>
+              <p class="mb-0"><strong>Tầng / Quy mô:</strong> <span id="map-info-floors">...</span></p>
+              <p class="mb-0 mt-1"><strong>Mẹo AJC-ers:</strong> <span id="map-info-tip">...</span></p>
+            </div>
+          </div>
+        </div>
+        <div class="callout callout--warning mt-2" style="margin-top:1.25rem;" data-reveal><strong>Lưu ý:</strong> số tầng, tên phòng và công năng từng khu có thể thay đổi. Vui lòng đối chiếu với thông báo chính thức của Học viện.</div>
+      </div>
+    </section>
+
+    <section class="section section--warm" aria-labelledby="details-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="pill pill-navy">Chi tiết không gian</span>
+            <h2 id="details-heading" class="mt-1 mb-0">Các khu vực trọng điểm trong trường</h2>
+          </div>
+        </div>
+        <div class="card-grid-3" data-reveal style="overflow-wrap:anywhere;">
+          <button type="button" class="bento-card bento-card--blush bento-card--interactive compact-card" data-modal-open="ajc-detail-modal" data-modal-badge="2.1. Hành chính" data-modal-title="Tòa nhà hành chính A1" data-modal-meta="Trung tâm của mọi thủ tục | Giờ làm việc: Sáng 8h - 11h, Chiều 13h30 - 17h30" data-modal-body="A1 là nơi tập trung các phòng ban của trường. Khi cần làm giấy tờ, hỏi thông tin hay gặp bộ phận hỗ trợ, bạn đến đây trước tiên.&#10;&#10;Bạn có biết? A1 là tòa nhà duy nhất ở AJC có thang máy.&#10;&#10;Nên biết khi đến A1:&#10;- Mang theo thẻ sinh viên và giấy tờ liên quan.&#10;- Ghi sẵn câu hỏi hoặc nội dung cần giải quyết để làm việc nhanh hơn.&#10;- Giờ làm việc: Sáng 8h - 11h, Chiều 13h30 - 17h30." aria-haspopup="dialog">
+            <span class="pill pill-red" style="align-self:flex-start;">2.1. Hành chính</span>
+            <h3 style="margin:0;">Tòa nhà hành chính A1</h3>
+            <p class="compact-card__excerpt">Trung tâm của mọi thủ tục, tập trung các phòng ban và...</p>
+            <span class="compact-card__cta">Xem chi tiết &rarr;</span>
+          </button>
+
+          <button type="button" class="bento-card bento-card--soft-yellow bento-card--interactive compact-card" data-modal-open="ajc-detail-modal" data-modal-badge="2.2. Thư viện" data-modal-title="Thư viện A2" data-modal-meta="Nơi tự học yên tĩnh trước mùa thi" data-modal-body="Thư viện cho mượn giáo trình, có báo để đọc và không gian tự học. Có khu đọc tài liệu và bàn tự học cá nhân.&#10;&#10;Lưu ý giờ mở cửa: Lịch thay đổi vào mùa thi và dịp lễ. Hãy xem thông báo của Trung tâm Thông tin Khoa học &amp; Thư viện trước khi đến.&#10;&#10;Mẹo:&#10;- Đến sớm vào tuần ôn thi để có chỗ ngồi.&#10;- Giữ yên lặng và để điện thoại ở chế độ im lặng." aria-haspopup="dialog">
+            <span class="pill pill-navy" style="align-self:flex-start;">2.2. Thư viện</span>
+            <h3 style="margin:0;">Thư viện A2</h3>
+            <p class="compact-card__excerpt">Nơi tự học yên tĩnh trước mùa thi, cho mượn giáo trình...</p>
+            <span class="compact-card__cta">Xem chi tiết &rarr;</span>
+          </button>
+
+          <button type="button" class="bento-card bento-card--lavender bento-card--interactive compact-card" data-modal-open="ajc-detail-modal" data-modal-badge="2.3. Thực hành" data-modal-title="Studio B3" data-modal-meta="Nơi ý tưởng truyền thông thành sản phẩm" data-modal-body="Studio B3 là không gian thực hành dành cho sinh viên các ngành báo chí, truyền thông.&#10;&#10;Bạn có biết? B3 có đầy đủ thiết bị để thực hiện podcast, ghi âm, truyền hình, MC.&#10;&#10;Phù hợp với: podcast, ghi âm, dựng chương trình truyền hình, luyện MC và dẫn chương trình.&#10;&#10;Cách sử dụng: Liên hệ giảng viên phụ trách để đăng ký mượn phòng thực hành." aria-haspopup="dialog">
+            <span class="pill pill-indigo" style="align-self:flex-start;">2.3. Thực hành</span>
+            <h3 style="margin:0;">Studio B3</h3>
+            <p class="compact-card__excerpt">Không gian thực hành báo chí, truyền thông với thiết bị...</p>
+            <span class="compact-card__cta">Xem chi tiết &rarr;</span>
+          </button>
+
+          <button type="button" class="bento-card bento-card--sage bento-card--interactive compact-card" data-modal-open="ajc-detail-modal" data-modal-badge="2.4. Giảng đường" data-modal-title="Các dãy nhà học B1, B4, B5, B6, B8, B9, B10, B11, B12" data-modal-meta="Nơi bạn dành phần lớn thời gian trên giảng đường" data-modal-body="Các dãy nhà B là hệ thống giảng đường chính.&#10;&#10;Cách đọc số phòng:&#10;Ví dụ B2-301: tòa B2, tầng 3, phòng 301.&#10;&#10;Sinh viên cần lưu ý:&#10;- Kiểm tra thời khóa biểu để xác định chính xác mã phòng học.&#10;- Xác định đúng tòa nhà trước khi di chuyển.&#10;- Chủ động đến lớp sớm để tránh nhầm phòng.&#10;- Theo dõi thông báo nếu có thay đổi địa điểm học.&#10;&#10;MẸO NHỎ CHO TÂN SINH VIÊN: Đừng chỉ nhớ tên môn học và giờ học! Hãy lưu lại cả mã tòa nhà và mã phòng học trong thời khóa biểu để không phải chạy vòng quanh Học viện tìm lớp nhé." aria-haspopup="dialog">
+            <span class="pill pill-navy" style="align-self:flex-start;">2.4. Giảng đường</span>
+            <h3 style="margin:0;">Các dãy nhà học B1 - B12</h3>
+            <p class="compact-card__excerpt">Hệ thống giảng đường chính cùng mẹo đọc mã phòng học...</p>
+            <span class="compact-card__cta">Xem chi tiết &rarr;</span>
+          </button>
+
+          <button type="button" class="bento-card bento-card--yellow bento-card--interactive compact-card" data-modal-open="ajc-detail-modal" data-modal-badge="2.5. Tin học" data-modal-title="B7: Trung tâm Tin học" data-modal-meta="Đăng ký thi và nhận chứng chỉ tin học | Giờ làm việc: Sáng 8h - 11h, Chiều 13h30 - 17h30" data-modal-body="Trung tâm Tin học là địa điểm sinh viên cần quan tâm khi có nhu cầu tìm hiểu các khóa học, đăng ký dự thi hoặc thực hiện những thủ tục liên quan đến chứng chỉ tin học theo hướng dẫn của Trung tâm.&#10;&#10;Đây là một trong những địa điểm hữu ích đối với sinh viên, đặc biệt là những bạn cần hoàn thiện các yêu cầu về chứng chỉ phục vụ học tập và tốt nghiệp.&#10;&#10;Sinh viên có thể đến đây để:&#10;- Tìm hiểu thông tin về các chương trình đào tạo tin học.&#10;- Hỏi về thủ tục đăng ký học và dự thi chứng chỉ.&#10;- Nộp hồ sơ, đơn đăng ký theo hướng dẫn của Trung tâm.&#10;- Tìm hiểu quy trình nhận giấy chứng nhận hoặc chứng chỉ.&#10;- Liên hệ giải đáp những thắc mắc liên quan đến chương trình tin học.&#10;&#10;Giờ làm việc: Sáng: 8h - 11h, Chiều: 13h30 - 17h30" aria-haspopup="dialog">
+            <span class="pill pill-navy" style="align-self:flex-start;">2.5. Tin học</span>
+            <h3 style="margin:0;">B7: Trung tâm Tin học</h3>
+            <p class="compact-card__excerpt">Đăng ký thi, nộp hồ sơ và nhận chứng chỉ tin học phục vụ...</p>
+            <span class="compact-card__cta">Xem chi tiết &rarr;</span>
+          </button>
+
+          <button type="button" class="bento-card bento-card--lavender bento-card--interactive compact-card" data-modal-open="ajc-detail-modal" data-modal-badge="2.6. Sự kiện" data-modal-title="Hội trường C" data-modal-meta="Trung tâm sự kiện của AJC" data-modal-body="Hội trường C là không gian tổ chức các chương trình, sự kiện và hoạt động tập thể trong khuôn viên Học viện. Đây là địa điểm gắn liền với nhiều hoạt động giao lưu, sinh hoạt và trải nghiệm của cộng đồng sinh viên.&#10;&#10;Từ những buổi tọa đàm học thuật, hội thảo chuyên đề đến các chương trình văn nghệ, cuộc thi và hoạt động giao lưu, hội trường là nơi tạo điều kiện để sinh viên gặp gỡ, học hỏi và thể hiện bản thân.&#10;&#10;Những hoạt động thường gắn với không gian hội trường:&#10;- Hội thảo, tọa đàm và chương trình giao lưu.&#10;- Các buổi sinh hoạt, gặp gỡ sinh viên.&#10;- Chương trình văn nghệ và biểu diễn nghệ thuật.&#10;- Cuộc thi, lễ phát động và các chương trình do Học viện tổ chức.&#10;- Các hoạt động tập thể và sự kiện quy mô lớn.&#10;&#10;AJC FACT: Đây là một địa điểm nên biết nếu bạn thường xuyên tham gia các hoạt động ngoại khóa, chương trình văn nghệ và sự kiện tại Học viện." aria-haspopup="dialog">
+            <span class="pill pill-indigo" style="align-self:flex-start;">2.6. Sự kiện</span>
+            <h3 style="margin:0;">Hội trường C</h3>
+            <p class="compact-card__excerpt">Trung tâm tổ chức hội thảo, văn nghệ và các sự kiện lớn...</p>
+            <span class="compact-card__cta">Xem chi tiết &rarr;</span>
+          </button>
+
+          <button type="button" class="bento-card bento-card--blush bento-card--interactive compact-card" data-modal-open="ajc-detail-modal" data-modal-badge="2.7. Nội trú" data-modal-title="Ký túc xá AJC" data-modal-meta="Địa chỉ: 89 Nguyễn Phong Sắc, Cầu Giấy, Hà Nội" data-modal-image="assets/images/kham-pha-truong/ktx-the-thao.jpg" data-modal-image-alt="Khu thể thao và sân bóng tại Ký túc xá Học viện Báo chí và Tuyên truyền" data-modal-body="Địa chỉ: 89 Nguyễn Phong Sắc, Cầu Giấy, Hà Nội.&#10;&#10;- Khu phòng ở sinh viên: Không gian lưu trú tập thể, phục vụ nhu cầu nghỉ ngơi, sinh hoạt hằng ngày. Sinh viên cần tuân thủ quy định về vệ sinh, giờ giấc và bảo quản tài sản chung.&#10;- Khu thể thao và sân bóng: Không gian để sinh viên vận động, rèn luyện sức khỏe, tổ chức các hoạt động thể thao và giao lưu giữa các nhóm bạn.&#10;- Không gian sinh hoạt chung: Nơi sinh viên gặp gỡ, trò chuyện, giao lưu và tham gia các hoạt động tập thể trong môi trường nội trú.&#10;- Hệ thống điện, nước và Wi-Fi: Ký túc xá có đầy đủ điện, nước, wifi, máy giặt, máy lọc nước." aria-haspopup="dialog">
+            <span class="pill pill-red" style="align-self:flex-start;">2.7. Nội trú</span>
+            <h3 style="margin:0;">Ký túc xá AJC</h3>
+            <p class="compact-card__excerpt">Khu nội trú sinh viên tại 89 Nguyễn Phong Sắc với đủ...</p>
+            <span class="compact-card__cta">Xem chi tiết &rarr;</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="checkin-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="pill pill-red">Góc sống ảo trường Báo</span>
+            <h2 id="checkin-heading" class="mt-1 mb-0">Top góc check-in nổi tiếng tại AJC</h2>
+          </div>
+          <p class="section-subtitle">Gợi ý từ sinh viên, hãy tôn trọng giờ học và không gian chung khi chụp ảnh nhé.</p>
+        </div>
+        <div class="card-grid-3" data-reveal>
+          <article class="bento-card bento-card--yellow">
+            <span class="pill pill-navy" style="align-self:flex-start;">1. Góc mở đầu</span>
+            <h3>Bảng tên AJC ở cổng 36 Xuân Thủy</h3>
+            <p class="mb-0">Điểm check-in mở đầu ngày nhập học và khép lại ngày tốt nghiệp. Tấm ảnh trước bảng tên là kỷ niệm mà gần như sinh viên nào cũng có.</p>
+          </article>
+          <article class="bento-card bento-card--sage">
+            <div class="media-frame"><img src="assets/images/kham-pha-truong/checkin-hanh-lang.jpg" alt="Hành lang giảng đường AJC" loading="lazy"></div>
+            <span class="pill pill-navy" style="align-self:flex-start;">2. Góc kinh điển</span>
+            <h3 class="mb-0">Hành lang giảng đường</h3>
+          </article>
+          <article class="bento-card bento-card--lavender">
+            <div class="media-frame"><img src="assets/images/kham-pha-truong/checkin-ghe-da.png" alt="Ghế đá khuôn viên AJC" loading="lazy"></div>
+            <span class="pill pill-indigo" style="align-self:flex-start;">3. Góc xanh</span>
+            <h3 class="mb-0">Ghế đá</h3>
+          </article>
+          <article class="bento-card bento-card--blush">
+            <div class="media-frame"><img src="assets/images/kham-pha-truong/checkin-b11.png" alt="Tòa B11 Học viện Báo chí và Tuyên truyền" loading="lazy" style="object-position:center bottom;"></div>
+            <span class="pill pill-red" style="align-self:flex-start;">4. Góc Châu Âu trong lòng 36 Xuân Thủy</span>
+            <h3 class="mb-0">Tòa B11</h3>
+          </article>
+          <article class="bento-card bento-card--soft-yellow">
+            <div class="media-frame"><img src="assets/images/kham-pha-truong/checkin-ktx.png" alt="Ký túc xá Học viện Báo chí và Tuyên truyền" loading="lazy"></div>
+            <span class="pill pill-navy" style="align-self:flex-start;">5. Góc thanh xuân vườn trường</span>
+            <h3 class="mb-0">Ký túc xá</h3>
+          </article>
+          <article class="bento-card bento-card--sage">
+            <div class="media-frame"><img src="assets/images/kham-pha-truong/checkin-hoi-truong-c.png" alt="Hội trường C Học viện Báo chí và Tuyên truyền" loading="lazy"></div>
+            <span class="pill pill-navy" style="align-self:flex-start;">6. Sự kiện</span>
+            <h3 class="mb-0">Hội trường C</h3>
+          </article>
+        </div>
+
+        <div class="callout callout--info mt-2" data-reveal>
+          <h3 style="margin-top:0;">Quy tắc check-in văn minh</h3>
+          <ul class="mb-0" style="padding-left:1.25rem; display:flex; flex-direction:column; gap:0.35rem;">
+            <li>Không chụp ảnh khi đang có giờ học, giờ thi.</li>
+            <li>Không chặn lối đi cầu thang, hành lang.</li>
+            <li>Xin phép trước khi chụp người khác.</li>
+            <li>Hạn chế đưa người ngoài trường vào chụp ảnh nếu chưa được phép.</li>
+            <li>Giữ gìn cây xanh, dọn rác sau khi chụp.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--navy" aria-labelledby="cta-heading">
+      <div class="container" data-reveal>
+        <div class="section-header mb-0" style="align-items:center;">
+          <div>
+            <h2 id="cta-heading" style="color:var(--color-yellow);">Đói bụng sau giờ học?</h2>
+            <p class="mb-0">Xem ngay bản đồ ẩm thực và 10 quán ăn, cà phê quanh 36 Xuân Thủy do sinh viên gợi ý.</p>
+          </div>
+          <a class="btn btn-yellow" href="an-uong-quanh-truong.html">Ăn uống quanh trường &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-logo" href="index.html" style="color:var(--color-white); padding-left:0;">
+            <img class="brand-mark" src="assets/images/logo-ajc.png" alt="Logo Học viện Báo chí và Tuyên truyền" width="44" height="44">
+            <span>AJC ƠI!</span>
+          </a>
+          <p style="color:#e6e8ff; margin-top:0.75rem; font-size:0.92rem;">
+            Trang web do nhóm sinh viên Học viện Báo chí và Tuyên truyền (36 Xuân Thủy, Cầu Giấy, Hà Nội) xây dựng với mục đích học tập và hỗ trợ cộng đồng sinh viên.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Học tập</h2>
+          <ul class="footer-links">
+            <li><a href="kham-pha-ajc.html">Khám phá AJC</a></li>
+            <li><a href="chuyen-hoc-hanh.html">Chuyện học hành</a></li>
+            <li><a href="ajc-sos.html">AJC SOS</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Cộng đồng</h2>
+          <ul class="footer-links">
+            <li><a href="kham-pha-clb.html">Khám phá CLB</a></li>
+            <li><a href="goc-sinh-vien.html">Góc sinh viên</a></li>
+            <li><a href="su-kien-ajc.html">Sự kiện AJC</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Đời sống</h2>
+          <ul class="footer-links">
+            <li><a href="kham-pha-truong.html">Khám phá trường</a></li>
+            <li><a href="tien-ich-sinh-vien.html">Tiện ích sinh viên</a></li>
+            <li><a href="an-uong-quanh-truong.html">Ăn uống quanh trường</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Hỗ trợ</h2>
+          <ul class="footer-links">
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="timeline-ajc.html">Timeline AJC</a></li>
+            <li><a href="lien-he-gop-y.html">Liên hệ &amp; góp ý</a></li>
+            <li><a href="ve-ajc-oi.html">Về AJC ƠI!</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2025 - 2026 AJC ƠI! Dự án sinh viên phi lợi nhuận. Không phải cổng thông tin chính thức của Học viện.</span>
+        <span>Chuẩn tiếp cận WCAG 2.1 AA</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site-data.js?v=pre-web2"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    (function(){
+      var D={
+        "cong": {"name": "Cổng chính 36 Xuân Thủy", "short": "Cổng chính", "desc": "Cổng chính trên đường Xuân Thủy, nơi đón sinh viên mỗi ngày và là điểm hẹn quen thuộc của cả trường.", "floors": "Cổng chính", "tip": "Đến sớm vào tuần đầu học kỳ để làm quen đường đi và giờ cao điểm ra vào."},
+        "cong-nps": {"name": "Cổng phụ 1 (Nguyễn Phong Sắc)", "short": "Cổng phụ 1", "desc": "Cổng phụ kết nối ra đường Nguyễn Phong Sắc, thuận tiện đi từ khu dãy nhà B.", "floors": "Cổng phụ", "tip": "Không mở thứ 7 và chủ nhật."},
+        "cong-phu-2": {"name": "Cổng phụ 2 (Ký túc xá)", "short": "Cổng phụ 2", "desc": "Cổng phụ nối từ khuôn viên trường ra ngõ 81 Nguyễn Phong Sắc và khu Ký túc xá.", "floors": "Cổng phụ KTX", "tip": "Rất tiện cho sinh viên ở KTX di chuyển lên giảng đường và Hội trường C."},
+        "a1": {"name": "Nhà A1 - Hành chính", "short": "Nhà A1", "desc": "Tòa nhà hành chính, tập trung các phòng ban. Đây là tòa duy nhất có thang máy.", "floors": "11 tầng", "tip": "Mang sẵn giấy tờ cần nộp. Giờ làm việc: Sáng 8h - 11h, Chiều 13h30 - 17h30."},
+        "thuvien": {"name": "Nhà A2 - Thư viện", "short": "Thư viện A2", "desc": "Nơi mượn giáo trình, đọc báo và tự học yên tĩnh trước mùa thi.", "floors": "5 tầng", "tip": "Giờ mở cửa thay đổi theo học kỳ, xem thông báo trước khi đến và giữ yên lặng."},
+        "a345": {"name": "Khu nhà A3, A4, A5", "short": "A3 / A4 / A5", "desc": "Khu phòng làm việc và không gian hỗ trợ đào tạo nằm phía sau tòa A2, sát đường sang KTX.", "floors": "Khu dãy nhà A", "tip": "Kiểm tra trước thông báo phòng ban hoặc lịch họp trước khi di chuyển."},
+        "hoitruong": {"name": "Hội trường C", "short": "Hội trường C", "desc": "Trung tâm tổ chức sự kiện của AJC, nơi diễn ra lễ khai giảng, hội thảo và các đêm nhạc chào tân.", "floors": "2 tầng", "tip": "Chương trình lớn thường đông, hãy đến sớm để có chỗ ngồi đẹp."},
+        "san": {"name": "Sân chung & Đài phun nước", "short": "Sân chung", "desc": "Khoảng sân trung tâm thoáng mát giữa Hội trường C và các dãy nhà, nơi các CLB tập luyện và tổ chức sự kiện.", "floors": "Ngoài trời", "tip": "Buổi chiều muộn là lúc sân đông vui nhất."},
+        "b": {"name": "Giảng đường B1", "short": "B1", "desc": "Dãy giảng đường chính nằm ngay phía sau Cổng chính, nơi học lý thuyết hằng ngày.", "floors": "6 tầng", "tip": "Đọc kỹ ký hiệu phòng trên thời khóa biểu (ví dụ B1-301) để lên đúng tầng."},
+        "b3": {"name": "Studio B3", "short": "Studio B3", "desc": "Không gian thực hành báo chí, truyền thông với đầy đủ thiết bị podcast, ghi âm, truyền hình và luyện MC.", "floors": "Khu thực hành", "tip": "Liên hệ giảng viên phụ trách học phần để đăng ký mượn phòng thực hành."},
+        "b5": {"name": "Giảng đường B5", "short": "B5", "desc": "Dãy giảng đường chính phía đông nam khuôn viên, gần Cổng phụ 1.", "floors": "2 tầng", "tip": "Đọc ký hiệu phòng (ví dụ B5-201) để biết tòa và tầng."},
+        "b6": {"name": "Giảng đường B6", "short": "B6", "desc": "Dãy giảng đường chính nằm phía trên Cổng phụ 1, cạnh tòa B7.", "floors": "2 tầng", "tip": "Đi từ Cổng phụ 1 Nguyễn Phong Sắc vào rất nhanh."},
+        "b7": {"name": "B7 - Trung tâm Tin học", "short": "B7", "desc": "Trung tâm Tin học, nơi tìm hiểu khóa học, đăng ký thi và nhận chứng chỉ tin học.", "floors": "2 tầng", "tip": "Tầng 2 phòng cuối cùng bên phải. Giờ làm việc: Sáng 8h - 11h, Chiều 13h30 - 17h30."},
+        "b8": {"name": "Giảng đường B8", "short": "B8", "desc": "Dãy giảng đường chính nằm giữa tòa B7 và B9.", "floors": "4 tầng", "tip": "Đọc ký hiệu phòng (ví dụ B8-201) để biết tòa và tầng."},
+        "b9": {"name": "Giảng đường B9", "short": "B9", "desc": "Dãy giảng đường chính nằm giữa tòa B8 và B10.", "floors": "4 tầng", "tip": "Kiểm tra kỹ mã phòng trên cổng đào tạo trước giờ học."},
+        "b10": {"name": "Giảng đường B10", "short": "B10", "desc": "Dãy giảng đường phía đông bắc khuôn viên, giáp ngõ 81 Nguyễn Phong Sắc.", "floors": "Dãy giảng đường B", "tip": "Nên đi sớm 10 phút nếu di chuyển từ Cổng chính 36 Xuân Thủy."},
+        "ktx": {"name": "Khu Ký túc xá AJC", "short": "Ký túc xá", "desc": "Khu nội trú sinh viên tại 89 Nguyễn Phong Sắc, đầy đủ điện, nước, wifi, máy giặt và sân thể thao.", "floors": "3 tòa", "tip": "Mở cửa: 5h30, Đóng cửa: 23h."}
+      };
+      var nodes=document.querySelectorAll("[data-building]");
+      function select(id){
+        var d=D[id]; if(!d) return;
+        nodes.forEach(function(n){n.setAttribute("aria-pressed",String(n.getAttribute("data-building")===id));});
+        document.getElementById("map-info-name").textContent=d.name;
+        document.getElementById("map-info-desc").textContent=d.desc;
+        document.getElementById("map-info-floors").textContent=d.floors;
+        document.getElementById("map-info-tip").textContent=d.tip;
+      }
+      nodes.forEach(function(n){
+        var id=n.getAttribute("data-building");
+        n.addEventListener("click",function(){select(id);});
+        n.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();select(id);}});
+      });
+    })();
+  </script>
+</body>
+</html>

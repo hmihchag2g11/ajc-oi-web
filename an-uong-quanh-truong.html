@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ăn uống quanh trường - Quán ngon quanh 36 Xuân Thủy | AJC ƠI!</title>
+  <meta name="description" content="Gợi ý quán ăn bình dân, cà phê học bài, đồ ăn vặt giá sinh viên quanh Học viện Báo chí và Tuyên truyền, kèm bản đồ ẩm thực và bộ lọc.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css?v=pre-web2">
+  <style>
+    [hidden]{display:none!important}
+    .map-z{cursor:pointer;outline:none}
+    .map-z:hover rect{filter:brightness(.92)}
+    .map-z:focus-visible rect{stroke:#ee2226;stroke-width:6}
+    .map-z[aria-pressed="true"] rect{fill:#ee2226}
+    .map-z[aria-pressed="true"] text{fill:#fff}
+    .food-arch{text-align:left;padding:1.25rem}
+    .food-arch h3{text-align:center;margin-top:.25rem}
+    .food-meta{margin:.5rem 0 0;display:grid;gap:.4rem;font-size:.93rem}
+    .food-meta dt{font-weight:800;color:var(--color-navy-dark)}
+    .food-meta dd{margin:0}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Bỏ qua đến nội dung chính</a>
+
+  <!-- Shared Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="AJC ƠI! - Về trang chủ">
+        <img class="brand-mark" src="assets/images/logo-ajc.png" alt="Logo Học viện Báo chí và Tuyên truyền" width="44" height="44">
+        <span>
+          AJC ƠI!
+          <span class="brand-tagline">36 Xuân Thủy</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-hoc-tap">
+              Học tập
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-hoc-tap" class="nav-dropdown" hidden>
+              <li><a href="kham-pha-ajc.html">Khám phá AJC<span>Tổng quan trường, khoa và ngành học</span></a></li>
+              <li><a href="chuyen-hoc-hanh.html">Chuyện học hành<span>Tín chỉ, học bổng và bí kíp ôn thi</span></a></li>
+              <li><a href="ajc-sos.html">AJC SOS<span>Xử lý nhanh sự cố khẩn cấp</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-cong-dong">
+              Cộng đồng
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-cong-dong" class="nav-dropdown" hidden>
+              <li><a href="kham-pha-clb.html">Khám phá CLB<span>Hơn 40 câu lạc bộ và đội nhóm</span></a></li>
+              <li><a href="goc-sinh-vien.html">Góc sinh viên<span>Chia sẻ kinh nghiệm từ AJC-ers</span></a></li>
+              <li><a href="su-kien-ajc.html">Sự kiện AJC<span>Lịch hoạt động và lễ hội nổi bật</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-doi-song">
+              Đời sống
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-doi-song" class="nav-dropdown" hidden>
+              <li><a href="kham-pha-truong.html">Khám phá trường<span>Bản đồ tòa nhà và không gian học</span></a></li>
+              <li><a href="tien-ich-sinh-vien.html">Tiện ích sinh viên<span>Thư viện, gửi xe, photo, xe buýt</span></a></li>
+              <li><a href="an-uong-quanh-truong.html">Ăn uống quanh trường<span>Quán ngon và cà phê chạy deadline</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-ho-tro">
+              Hỗ trợ
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul id="menu-ho-tro" class="nav-dropdown" hidden>
+              <li><a href="faq.html">FAQ<span>Câu hỏi thường gặp cho sinh viên</span></a></li>
+              <li><a href="timeline-ajc.html">Timeline AJC<span>Các mốc quan trọng trong năm học</span></a></li>
+              <li><a href="lien-he-gop-y.html">Liên hệ &amp; góp ý<span>Gửi câu hỏi hoặc cộng tác nội dung</span></a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="ve-ajc-oi.html">Về AJC ƠI!</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-search aria-label="Mở tìm kiếm toàn trang (phím tắt /)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="search-btn-label">Tìm kiếm</span>
+          <span class="kbd-hint" aria-hidden="true">/</span>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="Mở menu điều hướng">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop" hidden></div>
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Menu di động" hidden>
+    <div class="mobile-drawer-header">
+      <strong style="color:var(--color-navy); font-size:1.1rem;">Menu AJC ƠI!</strong>
+      <button type="button" class="icon-btn" data-mobile-menu-close aria-label="Đóng menu">&times;</button>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Học tập</p>
+      <ul class="mobile-nav-links">
+        <li><a href="kham-pha-ajc.html">Khám phá AJC</a></li>
+        <li><a href="chuyen-hoc-hanh.html">Chuyện học hành</a></li>
+        <li><a href="ajc-sos.html">AJC SOS</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Cộng đồng</p>
+      <ul class="mobile-nav-links">
+        <li><a href="kham-pha-clb.html">Khám phá CLB</a></li>
+        <li><a href="goc-sinh-vien.html">Góc sinh viên</a></li>
+        <li><a href="su-kien-ajc.html">Sự kiện AJC</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Đời sống</p>
+      <ul class="mobile-nav-links">
+        <li><a href="kham-pha-truong.html">Khám phá trường</a></li>
+        <li><a href="tien-ich-sinh-vien.html">Tiện ích sinh viên</a></li>
+        <li><a href="an-uong-quanh-truong.html">Ăn uống quanh trường</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-group-title">Hỗ trợ &amp; Giới thiệu</p>
+      <ul class="mobile-nav-links">
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="timeline-ajc.html">Timeline AJC</a></li>
+        <li><a href="lien-he-gop-y.html">Liên hệ &amp; góp ý</a></li>
+        <li><a href="ve-ajc-oi.html">Về AJC ƠI!</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <nav aria-label="Đường dẫn trang">
+        <ol class="breadcrumb">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><span>Đời sống</span></li>
+          <li><span aria-current="page">Ăn uống quanh trường</span></li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="sippa-hero sippa-hero--sunset watermark-bg" data-watermark="ĂN NGON" aria-labelledby="food-title">
+      <div class="container">
+        <div class="sippa-hero-grid">
+          <div>
+            <div class="flex-wrap" style="margin-bottom:0.85rem;">
+              <span class="sticker-badge">Food Map 36 Xuân Thủy</span>
+              <span class="pill pill-navy">32 địa điểm sinh viên chọn</span>
+            </div>
+            <h1 id="food-title" class="sippa-hero-title">Ăn uống quanh trường</h1>
+            <p>Khám phá những địa điểm ăn uống và học bài dành cho sinh viên AJC quanh Đường Xuân Thủy, Chợ Nhà Xanh, Ngõ 130 Xuân Thủy, Phố Phan Văn Trường và Dịch Vọng Hậu.</p>
+            <div class="flex-wrap mt-1">
+              <a class="btn btn-primary" href="#spots-heading">Khám phá 32 quán ngay &darr;</a>
+              <a class="btn btn-outline" href="#fmap-heading">Xem bản đồ ẩm thực</a>
+            </div>
+          </div>
+          <div class="sippa-hero-media">
+            <div class="media-frame" style="max-width:420px; border-radius:28px; box-shadow:var(--shadow-soft-lg);"><img src="assets/images/an-uong/dookki.jpg" alt="Địa điểm ăn uống quanh Học viện Báo chí và Tuyên truyền" loading="eager"></div>
+            <aside class="floating-preview" aria-label="Gợi ý quán nổi bật">
+              <div class="flex-wrap" style="justify-content:space-between;">
+                <span class="pill pill-red">5 khu vực quanh AJC</span>
+                <span style="font-size:0.82rem; font-weight:800; color:var(--color-navy);">15k - 250k</span>
+              </div>
+              <p><strong>Đầy đủ quán ăn, ăn vặt và cà phê học bài 24 giờ</strong> quanh 36 Xuân Thủy cho mọi khung giờ chạy deadline.</p>
+            </aside>
+          </div>
+        </div>
+      </div>
+      <div class="winding-ribbon hero-ribbon" aria-hidden="true">
+        <svg viewBox="0 0 1440 170">
+          <defs>
+            <path id="food-hero-curve" d="M -80,100 C 260,22 540,160 880,82 C 1130,24 1310,136 1540,74"/>
+          </defs>
+          <use href="#food-hero-curve" fill="none" stroke="#fbed22" stroke-width="58" stroke-linecap="round"/>
+          <text dy="10">
+            <textPath href="#food-hero-curve">CƠM NGON XUÂN THỦY • CÀ PHÊ CHẠY DEADLINE • ĂN VẶT NHÀ XANH •</textPath>
+          </text>
+        </svg>
+      </div>
+      <div class="scallop-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 64" preserveAspectRatio="none">
+          <path fill="#faf7f0" d="M0,26 Q120,64 240,26 T480,26 T720,26 T960,26 T1200,26 T1440,26 L1440,64 L0,64 Z"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="fmap-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="pill pill-red">Bản đồ khu vực</span>
+            <h2 id="fmap-heading" class="mt-1 mb-0">Bản đồ ẩm thực quanh 36 Xuân Thủy</h2>
+          </div>
+          <p class="section-subtitle">Chọn một khu vực bên dưới để di chuyển bản đồ Google Maps, xem mẹo đi ăn và tự động lọc các quán thuộc khu đó.</p>
+        </div>
+        <div class="bento-grid" data-reveal>
+          <div class="bento-card col-8">
+            <div style="position:relative; width:100%; border-radius:20px; overflow:hidden; border:2.5px solid var(--color-navy); background:var(--color-bg-warm); aspect-ratio:16 / 10; min-height:320px;">
+              <iframe
+                id="food-google-map"
+                title="Bản đồ Google Maps khu vực ăn uống quanh 36 Xuân Thủy"
+                src="https://maps.google.com/maps?q=H%E1%BB%8Dc%20vi%E1%BB%87n%20B%C3%A1o%20ch%C3%AD%20v%C3%A0%20Tuy%C3%AAn%20truy%E1%BB%81n%2C%2036%20Xu%C3%A2n%20Th%E1%BB%A7y%2C%20C%E1%BA%A7u%20Gi%E1%BA%A5y%2C%20H%C3%A0%20N%E1%BB%99i&hl=vi&z=16&output=embed"
+                style="width:100%; height:100%; border:0; display:block;"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem;" role="group" aria-label="Chọn khu vực trên Google Maps"><button type="button" class="filter-btn" data-zone="xt" aria-pressed="false">Phố Xuân Thủy</button><button type="button" class="filter-btn" data-zone="cnx" aria-pressed="false">Chợ Nhà Xanh</button><button type="button" class="filter-btn" data-zone="n130" aria-pressed="false">Ngõ 130</button><button type="button" class="filter-btn" data-zone="pvt" aria-pressed="false">Phan Văn Trường</button><button type="button" class="filter-btn" data-zone="dvh" aria-pressed="false">Dịch Vọng Hậu</button><button type="button" class="filter-btn" id="zone-clear">Về 36 Xuân Thủy</button></div>
+          </div>
+          <div class="bento-card bento-card--navy col-4" style="align-self:start;">
+            <span class="pill pill-yellow" style="align-self:flex-start;">Mẹo khu vực</span>
+            <div aria-live="polite" aria-atomic="true">
+              <h3 id="zone-name" style="color:var(--color-yellow);">36 Xuân Thủy (AJC)</h3>
+              <p id="zone-tip" class="mb-0">Bấm vào từng khu vực bên dưới bản đồ để phóng to trên Google Maps, xem mẹo đi ăn và lọc quán tương ứng.</p>
+            </div>
+            <a id="zone-map-link" class="btn btn-yellow" href="https://www.google.com/maps/search/?api=1&query=H%E1%BB%8Dc%20vi%E1%BB%87n%20B%C3%A1o%20ch%C3%AD%20v%C3%A0%20Tuy%C3%AAn%20truy%E1%BB%81n%2C%2036%20Xu%C3%A2n%20Th%E1%BB%A7y%2C%20C%E1%BA%A7u%20Gi%E1%BA%A5y%2C%20H%C3%A0%20N%E1%BB%99i" target="_blank" rel="noopener noreferrer" style="margin-top:1rem; align-self:flex-start;">Mở trên Google Maps &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--warm" aria-labelledby="spots-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="pill pill-navy">Thực đơn sinh viên</span>
+            <h2 id="spots-heading" class="mt-1 mb-0">Quán ngon quanh trường</h2>
+          </div>
+        </div>
+        <div class="callout callout--info" style="margin-bottom:1.25rem;" data-reveal><strong>Lưu ý:</strong> giá và đánh giá mang tính tham khảo tổng hợp từ sinh viên, có thể thay đổi. Vui lòng kiểm tra lại tại quán.</div>
+        <div class="bento-card" style="margin-bottom:1.5rem;" data-reveal>
+          <label for="food-search" class="form-label">Tìm quán, món ăn hoặc tên phố</label>
+          <input id="food-search" class="form-control" type="search" data-filter-search="food" placeholder="Ví dụ: cà phê, tokbokki, sushi, Ngõ 130, Xuân Thủy">
+          <div class="filter-bar mt-1" data-filter-group="food" role="group" aria-label="Lọc quán theo khu vực">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Tất cả</button>
+            <button type="button" class="filter-btn" data-filter="xuan-thuy" aria-pressed="false">Đường Xuân Thủy</button>
+            <button type="button" class="filter-btn" data-filter="cho-nha-xanh" aria-pressed="false">Chợ Nhà Xanh</button>
+            <button type="button" class="filter-btn" data-filter="ngo-130" aria-pressed="false">Ngõ 130 Xuân Thủy</button>
+            <button type="button" class="filter-btn" data-filter="phan-van-truong" aria-pressed="false">Phố Phan Văn Trường</button>
+            <button type="button" class="filter-btn" data-filter="dich-vong-hau" aria-pressed="false">Dịch Vọng Hậu</button>
+          </div>
+          <p class="filter-status mb-0" data-filter-status="food" aria-live="polite">Đang hiển thị 32 trên tổng số 32 mục.</p>
+        </div>
+        <div class="card-grid-3" data-filter-target="food" data-reveal>
+          <!-- 1. Đường Xuân Thủy (9 quán) -->
+          <article class="arch-card food-arch" data-filter-item data-category="xuan-thuy">
+            <span class="corner-pill">139-189k/người</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/dookki.jpg" alt="DOOKKI Xuân Thủy" loading="lazy"></div>
+            <h3>DOOKKI Xuân Thủy</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Đường Xuân Thủy</span> <span class="pill pill-soft">10:00 - 22:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Tầng 4, Mipec Rubik 360, 122-124 Xuân Thủy, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, buffet</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Lẩu tokbokki, chả cá Hàn Quốc, mì Hàn, cơm trộn, xúc xích, phô mai và các loại topping</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn trưa, ăn tối, tụ tập bạn bè, liên hoan nhóm</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="xuan-thuy">
+            <span class="corner-pill">80-180k/người</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/lach-ca-lach-cach.jpg" alt="Lách Ca Lách Cách - The Loop" loading="lazy"></div>
+            <h3>Lách Ca Lách Cách - The Loop</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Đường Xuân Thủy</span> <span class="pill pill-soft">10:30 - 22:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Tầng 5, The Loop IPH, 241 Xuân Thủy, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Các món ăn Việt Nam ba miền, món cuốn, cá lăng và đặc sản vùng miền</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn trưa, ăn tối, gặp gỡ bạn bè, gia đình</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="xuan-thuy">
+            <span class="corner-pill">80-200k/người</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/sushibar.jpg" alt="Sushibar Xuân Thủy" loading="lazy"></div>
+            <h3>Sushibar Xuân Thủy</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Đường Xuân Thủy</span> <span class="pill pill-soft">10:00-14:00 &amp; 17:00-22:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Tầng 1, The Loop IPH, 241 Xuân Thủy, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, mang đi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Sushi cá hồi, sashimi, cơm Nhật, maki và các món ăn Nhật Bản</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn trưa, ăn tối, hẹn hò, gặp gỡ bạn bè</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="xuan-thuy">
+            <span class="corner-pill">150-250k/người</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/cloudpot.jpg" alt="CloudPot Xuân Thủy" loading="lazy"></div>
+            <h3>CloudPot Xuân Thủy</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Đường Xuân Thủy</span> <span class="pill pill-soft">10:30 - 22:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Tầng 3, Mipec Rubik 360, 122-124 Xuân Thủy, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Lẩu hấp thủy nhiệt, cá hấp Vân Nam, hải sản và các set lẩu</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn trưa, ăn tối, liên hoan và đi theo nhóm</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="xuan-thuy">
+            <span class="corner-pill">45-100k/người</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/de-faifo.jpg" alt="De Faifo - Cơm gà Hội An" loading="lazy"></div>
+            <h3>De Faifo - Cơm gà Hội An</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Đường Xuân Thủy</span> <span class="pill pill-soft">09:30 - 22:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Tầng 3, The Loop IPH, 241 Xuân Thủy, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, mang đi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Cơm gà Hội An, gà xé, cơm nghệ, rau ăn kèm và các món đặc sản Hội An</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn sáng, ăn trưa, ăn tối</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="xuan-thuy">
+            <span class="corner-pill">35-75k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/o-cafe.jpg" alt="Ơ... Cafe" loading="lazy"></div>
+            <h3>Ơ... Cafe</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Đường Xuân Thủy</span> <span class="pill pill-soft">08:00 - 22:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Ngõ 85 Xuân Thủy, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Uống tại quán hoặc mang đi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Cafe muối, cold brew</dd></div>
+              <div><dt>Phù hợp</dt><dd>Cà phê sáng, ngắm mèo, ngồi chạy deadline</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="xuan-thuy">
+            <span class="corner-pill">45-85k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/mon-man.jpg" alt="Mơn Man - Coffee" loading="lazy"></div>
+            <h3>Mơn Man - Coffee</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Đường Xuân Thủy</span> <span class="pill pill-soft">Mở 24 giờ</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>10 ngõ 89 Nguyễn Phong Sắc, Cầu Giấy</dd></div>
+              <div><dt>Hình thức</dt><dd>Uống tại quán, mang đi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Matcha, khoai chiên</dd></div>
+              <div><dt>Phù hợp</dt><dd>Cà phê sáng, ngồi học, chạy deadline, ngồi chill, chụp ảnh góc đẹp</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="xuan-thuy">
+            <span class="corner-pill">55-80k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/cheese-coffee.jpg" alt="Cheese Coffee" loading="lazy"></div>
+            <h3>Cheese Coffee</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Đường Xuân Thủy</span> <span class="pill pill-soft">09:00 - 22:30</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>3 Đường Xuân Thủy, làng Vòng, Cầu Giấy</dd></div>
+              <div><dt>Hình thức</dt><dd>Uống tại quán, mang đi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Trà sữa bơ, Bơ cacao kem muối</dd></div>
+              <div><dt>Phù hợp</dt><dd>Cà phê sáng, ngồi học, chụp ảnh góc đẹp</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="xuan-thuy">
+            <span class="corner-pill">55-80k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/88-coffee.jpg" alt="88+ Coffee Roastery" loading="lazy"></div>
+            <h3>88+ Coffee Roastery</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Đường Xuân Thủy</span> <span class="pill pill-soft">06:30 - 22:30</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>144 Đường Xuân Thủy, Cầu Giấy</dd></div>
+              <div><dt>Hình thức</dt><dd>Uống tại quán, mang đi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Cacao kem muối, latte</dd></div>
+              <div><dt>Phù hợp</dt><dd>Cà phê sáng, ngồi học, chụp ảnh góc đẹp</dd></div>
+            </dl>
+          </article>
+
+          <!-- 2. Chợ Nhà Xanh (5 quán) -->
+          <article class="arch-card food-arch" data-filter-item data-category="cho-nha-xanh">
+            <span class="corner-pill">15-40k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/banh-ga-pvt.jpg" alt="Bánh Gà - Phan Văn Trường" loading="lazy"></div>
+            <h3>Bánh Gà - Phan Văn Trường</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Chợ Nhà Xanh</span> <span class="pill pill-soft">10:00 - 23:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Số 10, ngõ 31 Phan Văn Trường, khu tập thể ĐH Sư phạm, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, mang đi, đặt giao hàng</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Bánh gà chiên giòn, gà viên, các món chiên ăn vặt</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn xế, ăn vặt, ăn tối nhẹ</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="cho-nha-xanh">
+            <span class="corner-pill">15-35k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/youone-hotdog.jpg" alt="YouOne Hotdog" loading="lazy"></div>
+            <h3>YouOne Hotdog</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Chợ Nhà Xanh</span> <span class="pill pill-soft">10:00 - 21:30</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Số 26, ngõ 31 Phan Văn Trường, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, mang đi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Hotdog Hàn Quốc, hotdog phô mai kéo sợi, hotdog khoai tây</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn xế, ăn vặt, ăn nhẹ sau giờ học</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="cho-nha-xanh">
+            <span class="corner-pill">30-80k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/kyodon.jpg" alt="Gà Rán Nghệ Nhân KyoDon" loading="lazy"></div>
+            <h3>Gà Rán Nghệ Nhân KyoDon</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Chợ Nhà Xanh</span> <span class="pill pill-soft">09:00 - 23:30</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Số 20, ngõ 33 Phan Văn Trường, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, mang đi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Gà rán giòn, gà sốt cay, gà sốt ngọt, gà chiên và các món ăn kèm</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn trưa, ăn tối, ăn vặt, tụ tập bạn bè</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="cho-nha-xanh">
+            <span class="corner-pill">20-50k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/chang-rau-takoyaki.jpg" alt="Chàng Râu - Takoyaki" loading="lazy"></div>
+            <h3>Chàng Râu - Takoyaki</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Chợ Nhà Xanh</span> <span class="pill pill-soft">10:00 - 22:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Số 30, ngõ 33 Phan Văn Trường, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, mang đi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Bánh bạch tuộc Takoyaki, sốt Nhật, rong biển, cá bào</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn vặt, ăn xế, ăn nhẹ cùng bạn bè</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="cho-nha-xanh">
+            <span class="corner-pill">20-60k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/an-vat-hiep-ga.jpg" alt="Ăn Vặt Hiệp Gà" loading="lazy"></div>
+            <h3>Ăn Vặt Hiệp Gà</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Chợ Nhà Xanh</span> <span class="pill pill-soft">10:00 - 21:30</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Số 18, ngõ 27 Phan Văn Trường, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Mang đi, đặt giao hàng, ăn tại quán nếu có chỗ ngồi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Bánh gà, nem chua rán, gà viên sốt, mì trộn và đồ chiên</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn xế, ăn vặt buổi tối, ăn nhẹ sau giờ học</dd></div>
+            </dl>
+          </article>
+
+          <!-- 3. Ngõ 130 Xuân Thủy (5 quán) -->
+          <article class="arch-card food-arch" data-filter-item data-category="ngo-130">
+            <span class="corner-pill">30-60k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/nem-nuong-co-le.jpg" alt="Nem Nướng Nha Trang Cô Lê" loading="lazy"></div>
+            <h3>Nem Nướng Nha Trang Cô Lê</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Ngõ 130 Xuân Thủy</span> <span class="pill pill-soft">08:00 - 22:30</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>19H2, ngõ 130 Xuân Thủy, khu tập thể ĐH Sư phạm, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, mang đi, đặt giao hàng</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Mẹt nem nướng Nha Trang, bún trộn thịt nướng, nem chua rán, bánh tráng cuốn</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn trưa, ăn xế, ăn tối, tụ tập bạn bè</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="ngo-130">
+            <span class="corner-pill">25-70k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/family-99.jpg" alt="Family 99" loading="lazy"></div>
+            <h3>Family 99</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Ngõ 130 Xuân Thủy</span> <span class="pill pill-soft">10:30 - 23:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Số 1H8, ngõ 130 Xuân Thủy, khu tập thể ĐH Sư phạm, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, mang đi, đặt giao hàng</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Gà rán Hàn Quốc, gà sốt cay, gà sốt phô mai, các món ăn vặt</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn trưa, ăn tối, ăn vặt, tụ tập nhóm</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="ngo-130">
+            <span class="corner-pill">25-60k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/yuha-shin.jpg" alt="Tokbokki Yuha&amp;Shin" loading="lazy"></div>
+            <h3>Tokbokki Yuha&amp;Shin</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Ngõ 130 Xuân Thủy</span> <span class="pill pill-soft">08:00 - 23:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Số 18H2, ngõ 130 Xuân Thủy, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, mang đi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Tokbokki, gimbap chiên, mì trộn, miến trộn, mì tương đen</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn trưa, ăn xế, ăn tối, tụ tập bạn bè</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="ngo-130">
+            <span class="corner-pill">25-50k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/mi-tron-kim-kim.jpg" alt="Mì trộn Kim Kim" loading="lazy"></div>
+            <h3>Mì trộn Kim Kim</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Ngõ 130 Xuân Thủy</span> <span class="pill pill-soft">10:00 - 20:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Ngõ 130 Xuân Thủy, khu tập thể ĐH Sư phạm, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, mang đi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Mì trộn Indomie, bún trộn thập cẩm</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn trưa, ăn vặt</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="ngo-130">
+            <span class="corner-pill">35-50k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/bun-bo-o-hue.jpg" alt="Bún bò Huế O Huệ" loading="lazy"></div>
+            <h3>Bún bò Huế O Huệ</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Ngõ 130 Xuân Thủy</span> <span class="pill pill-soft">06:00 - 22:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Ngõ 130 Xuân Thủy, khu tập thể ĐH Sư phạm, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, mang đi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Bún bò Huế, bún bò nhiều topping, giò heo và rau ăn kèm</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn sáng, ăn trưa, ăn tối</dd></div>
+            </dl>
+          </article>
+
+          <!-- 4. Phố Phan Văn Trường (7 quán) -->
+          <article class="arch-card food-arch" data-filter-item data-category="phan-van-truong">
+            <span class="corner-pill">25-99k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/co-han-tokbokki.jpg" alt="Cô Han Tokbokki - Gà Sốt Cay Hàn &amp; Ăn Vặt" loading="lazy"></div>
+            <h3>Cô Han Tokbokki - Gà Sốt Cay Hàn</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Phố Phan Văn Trường</span> <span class="pill pill-soft">10:00 - 22:30</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Số 32, ngõ 31 Phan Văn Trường, khu tập thể ĐH Sư phạm, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, mang đi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Tokbokki, gà lắc phô mai, gà sốt cay ngọt phủ phô mai mozzarella</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn trưa, ăn vặt, ăn xế, tụ tập bạn bè</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="phan-van-truong">
+            <span class="corner-pill">50-150k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/yatai-sushi.jpg" alt="Yatai Sushi" loading="lazy"></div>
+            <h3>Yatai Sushi</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Phố Phan Văn Trường</span> <span class="pill pill-soft">11:00-14:00 &amp; 16:00-22:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Ngõ 31 Phan Văn Trường, khu tập thể ĐH Sư phạm, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, mang đi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Sushi cá hồi, maki, cơm Nhật, các món ăn Nhật Bản</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn trưa, ăn tối, gặp gỡ bạn bè</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="phan-van-truong">
+            <span class="corner-pill">20-50k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/chang-rau-pvt.jpg" alt="Chàng Râu - Takoyaki Phan Văn Trường" loading="lazy"></div>
+            <h3>Chàng Râu - Takoyaki</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Phố Phan Văn Trường</span> <span class="pill pill-soft">10:00 - 22:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Số 30, ngõ 33 Phan Văn Trường, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, mang đi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Takoyaki, sốt Nhật, rong biển, cá bào</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn vặt, ăn xế, ăn nhẹ</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="phan-van-truong">
+            <span class="corner-pill">15-35k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/youone-pvt.jpg" alt="YouOne Hotdog Phan Văn Trường" loading="lazy"></div>
+            <h3>YouOne Hotdog</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Phố Phan Văn Trường</span> <span class="pill pill-soft">10:00 - 21:30</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Số 26, ngõ 31 Phan Văn Trường, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, mang đi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Hotdog Hàn Quốc, hotdog phô mai, hotdog khoai tây</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn xế, ăn vặt, ăn nhẹ sau giờ học</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="phan-van-truong">
+            <span class="corner-pill">20-60k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/an-vat-88.jpg" alt="Ăn Vặt 88" loading="lazy"></div>
+            <h3>Ăn Vặt 88</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Phố Phan Văn Trường</span> <span class="pill pill-soft">11:00 - 23:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Số 15, ngõ 33 Phan Văn Trường, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, mang đi, đặt giao hàng</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Mì trộn Indomie, nem chua rán, đồ chiên và các món ăn vặt</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn xế, ăn tối, ăn vặt cùng bạn bè</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="phan-van-truong">
+            <span class="corner-pill">25-50k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/ontime-study.jpg" alt="Ontime study space" loading="lazy"></div>
+            <h3>Ontime study space</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Phố Phan Văn Trường</span> <span class="pill pill-soft">Mở 24 giờ</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Số 2 ngõ 16 Phan Văn Trường, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ngồi làm việc tại quán</dd></div>
+              <div><dt>Phù hợp</dt><dd>Học bài, chạy deadline, làm việc, cần không gian yên tĩnh</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="phan-van-truong">
+            <span class="corner-pill">35-55k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/mat-tra-matcha.jpg" alt="Mát trà - Matcha" loading="lazy"></div>
+            <h3>Mát trà - Matcha</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Phố Phan Văn Trường</span> <span class="pill pill-soft">09:00 - 20:30</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>113 Phan Văn Trường, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Uống tại quán, mang đi</dd></div>
+              <div><dt>Phù hợp</dt><dd>Uống matcha, chill tại quán</dd></div>
+            </dl>
+          </article>
+
+          <!-- 5. Dịch Vọng Hậu (6 quán) -->
+          <article class="arch-card food-arch" data-filter-item data-category="dich-vong-hau">
+            <span class="corner-pill">100-200k/người</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/ssamjang.jpg" alt="SSamjang - Nướng &amp; Cuốn Chợ Hàn" loading="lazy"></div>
+            <h3>SSamjang - Nướng &amp; Cuốn Chợ Hàn</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Dịch Vọng Hậu</span> <span class="pill pill-soft">10:30-14:00 &amp; 17:00-22:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Số 1A Dịch Vọng Hậu, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, có thể mang đi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Thịt nướng Hàn Quốc, ba chỉ nướng, rau cuốn, panchan và sốt ssamjang</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn trưa, ăn tối, liên hoan, tụ tập nhóm</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="dich-vong-hau">
+            <span class="corner-pill">120-250k/người</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/lau-duc-troc.jpg" alt="Lẩu Đức Trọc" loading="lazy"></div>
+            <h3>Lẩu Đức Trọc</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Dịch Vọng Hậu</span> <span class="pill pill-soft">09:00-13:30 &amp; 16:30-23:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Số 100 Dịch Vọng Hậu, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, đặt bàn, mang về</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Lẩu riêu cua, lẩu ếch măng cay, lẩu Thái, lẩu cá lăng, lẩu cháo chim</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn trưa, ăn tối, liên hoan lớp, tụ tập bạn bè</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="dich-vong-hau">
+            <span class="corner-pill">100-250k/người</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/fu-rong-hua.jpg" alt="Fu Rong Hua - Ẩm thực Quảng Đông" loading="lazy"></div>
+            <h3>Fu Rong Hua - Ẩm thực Quảng Đông</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Dịch Vọng Hậu</span> <span class="pill pill-soft">07:30 - 22:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Khu D5A, Trần Thái Tông, Dịch Vọng Hậu, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Dimsum, há cảo, xíu mại, vịt quay và các món Quảng Đông</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn sáng, ăn trưa, ăn tối, gặp gỡ gia đình</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="dich-vong-hau">
+            <span class="corner-pill">150-250k/người</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/meiwei.jpg" alt="MeiWei - Trung Hoa Mỹ Vị" loading="lazy"></div>
+            <h3>MeiWei - Trung Hoa Mỹ Vị</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Dịch Vọng Hậu</span> <span class="pill pill-soft">10:00 - 22:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Tầng 1, The Loop IPH, 241 Xuân Thủy, khu Dịch Vọng Hậu, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Các món Trung Hoa, món xào, món hải sản và đặc sản Trung Quốc</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn trưa, ăn tối, gặp gỡ bạn bè, gia đình</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="dich-vong-hau">
+            <span class="corner-pill">25-60k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/xuan-thuy-quan.jpg" alt="Xuân Thủy Quán - Bún Đậu &amp; Cháo Lòng" loading="lazy"></div>
+            <h3>Xuân Thủy Quán - Bún Đậu &amp; Cháo Lòng</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Dịch Vọng Hậu</span> <span class="pill pill-soft">06:00 - 22:00</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Số 24, ngõ 133 Xuân Thủy, Dịch Vọng Hậu, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Ăn tại quán, mang đi, đặt giao hàng</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Bún đậu mắm tôm, đậu rán, chả cốm, thịt luộc, cháo lòng</dd></div>
+              <div><dt>Phù hợp</dt><dd>Ăn sáng, ăn trưa, ăn xế, ăn tối</dd></div>
+            </dl>
+          </article>
+
+          <article class="arch-card food-arch" data-filter-item data-category="dich-vong-hau">
+            <span class="corner-pill">45-85k</span>
+            <div class="media-frame" style="border-radius:110px 110px 18px 18px; margin-bottom:0.85rem;"><img src="assets/images/an-uong/recoffee.jpg" alt="Recoffee" loading="lazy"></div>
+            <h3>Recoffee</h3>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;margin-bottom:.6rem;"><span class="pill pill-soft">Dịch Vọng Hậu</span> <span class="pill pill-soft">07:30 - 22:45</span></div>
+            <dl class="food-meta">
+              <div><dt>Địa chỉ</dt><dd>Ngõ 82 phố Duy Tân, Dịch Vọng Hậu, Cầu Giấy, Hà Nội</dd></div>
+              <div><dt>Hình thức</dt><dd>Uống tại quán, mang đi</dd></div>
+              <div><dt>Món nổi bật</dt><dd>Matcha foam, cold brew</dd></div>
+              <div><dt>Phù hợp</dt><dd>Cà phê sáng, ngồi học, chạy deadline, ngồi chill, chụp ảnh góc đẹp</dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="pill pill-indigo">Review ngắn gọn</span>
+            <h2 id="reviews-heading" class="mt-1 mb-0">AJC-ers nói gì về đồ ăn quanh trường?</h2>
+          </div>
+        </div>
+        <div class="story-strip" data-reveal>
+          <article class="story-card story-card--quote">
+            <span class="pill pill-navy" style="align-self:flex-start; margin-bottom:auto;">K44 Báo in</span>
+            <div class="story-caption">"Trưa chỉ có 45 phút nghỉ giữa hai ca thì cứ chạy thẳng vào Ngõ 130, cơm gà lên món cực nhanh mà no tới chiều."</div>
+          </article>
+          <article class="story-card story-card--quote">
+            <span class="pill pill-red" style="align-self:flex-start; margin-bottom:auto;">K43 Truyền thông</span>
+            <div class="story-caption">"Chạy deadline bài nhóm cuối kỳ ở quán cà phê tầng 2 Phan Văn Trường rất yên tĩnh, bàn dài đủ 6 laptop."</div>
+          </article>
+          <article class="story-card story-card--quote">
+            <span class="pill pill-yellow" style="align-self:flex-start; margin-bottom:auto;">K45 Tân sinh viên</span>
+            <div class="story-caption">"Tuần cuối tháng ví mỏng thì xôi xéo và bánh mì Chợ Nhà Xanh đúng chuẩn cứu đói buổi sáng trước tiết 1."</div>
+          </article>
+          <article class="story-card story-card--quote">
+            <span class="pill pill-navy" style="align-self:flex-start; margin-bottom:auto;">CLB Văn nghệ</span>
+            <div class="story-caption">"Tập xong buổi tối cả đội hay ra nem chua rán cổng sau ngồi tán gẫu, chia tiền đầu người chỉ tầm 30k."</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--navy" aria-labelledby="food-cta">
+      <div class="container" data-reveal>
+        <div class="section-header mb-0" style="align-items:center;">
+          <div>
+            <h2 id="food-cta" style="color:var(--color-yellow);">Biết quán ngon chưa có trong danh sách?</h2>
+            <p class="mb-0">Gửi gợi ý để AJC ƠI! cập nhật thêm cho cả cộng đồng sinh viên.</p>
+          </div>
+          <a class="btn btn-yellow" href="lien-he-gop-y.html">Đề xuất quán mới &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-logo" href="index.html" style="color:var(--color-white); padding-left:0;">
+            <img class="brand-mark" src="assets/images/logo-ajc.png" alt="Logo Học viện Báo chí và Tuyên truyền" width="44" height="44">
+            <span>AJC ƠI!</span>
+          </a>
+          <p style="color:#e6e8ff; margin-top:0.75rem; font-size:0.92rem;">
+            Trang web do nhóm sinh viên Học viện Báo chí và Tuyên truyền (36 Xuân Thủy, Cầu Giấy, Hà Nội) xây dựng với mục đích học tập và hỗ trợ cộng đồng sinh viên.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Học tập</h2>
+          <ul class="footer-links">
+            <li><a href="kham-pha-ajc.html">Khám phá AJC</a></li>
+            <li><a href="chuyen-hoc-hanh.html">Chuyện học hành</a></li>
+            <li><a href="ajc-sos.html">AJC SOS</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Cộng đồng</h2>
+          <ul class="footer-links">
+            <li><a href="kham-pha-clb.html">Khám phá CLB</a></li>
+            <li><a href="goc-sinh-vien.html">Góc sinh viên</a></li>
+            <li><a href="su-kien-ajc.html">Sự kiện AJC</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Đời sống</h2>
+          <ul class="footer-links">
+            <li><a href="kham-pha-truong.html">Khám phá trường</a></li>
+            <li><a href="tien-ich-sinh-vien.html">Tiện ích sinh viên</a></li>
+            <li><a href="an-uong-quanh-truong.html">Ăn uống quanh trường</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Hỗ trợ</h2>
+          <ul class="footer-links">
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="timeline-ajc.html">Timeline AJC</a></li>
+            <li><a href="lien-he-gop-y.html">Liên hệ &amp; góp ý</a></li>
+            <li><a href="ve-ajc-oi.html">Về AJC ƠI!</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2025 - 2026 AJC ƠI! Dự án sinh viên phi lợi nhuận. Không phải cổng thông tin chính thức của Học viện.</span>
+        <span>Chuẩn tiếp cận WCAG 2.1 AA</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site-data.js?v=pre-web2"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    (function(){
+      var DEFAULT_QUERY = "Học viện Báo chí và Tuyên truyền, 36 Xuân Thủy, Cầu Giấy, Hà Nội";
+      var Z = {
+        "xt": {
+          "name": "Phố Xuân Thủy",
+          "filter": "xuan-thuy",
+          "query": "Phố Xuân Thủy, Cầu Giấy, Hà Nội",
+          "zoom": 16,
+          "tip": "Mặt phố, gần cổng trường nhất. Nhiều quán cà phê, nhà hàng, tiện nhưng giá nhỉnh hơn."
+        },
+        "cnx": {
+          "name": "Chợ Nhà Xanh",
+          "filter": "cho-nha-xanh",
+          "query": "Chợ Nhà Xanh, Phan Văn Trường, Cầu Giấy, Hà Nội",
+          "zoom": 17,
+          "tip": "Thiên đường ăn vặt giá rẻ cho sinh viên quanh các ngõ Phan Văn Trường."
+        },
+        "n130": {
+          "name": "Ngõ 130 Xuân Thủy",
+          "filter": "ngo-130",
+          "query": "Ngõ 130 Xuân Thủy, Dịch Vọng Hậu, Cầu Giấy, Hà Nội",
+          "zoom": 17,
+          "tip": "Ngõ nhỏ phía sau trường, nhiều quán nem nướng, gà rán, mì trộn và bún bò."
+        },
+        "pvt": {
+          "name": "Phố Phan Văn Trường",
+          "filter": "phan-van-truong",
+          "query": "Phố Phan Văn Trường, Dịch Vọng Hậu, Cầu Giấy, Hà Nội",
+          "zoom": 17,
+          "tip": "Phố ăn uống, takoyaki, hotdog và không gian học bài 24 giờ."
+        },
+        "dvh": {
+          "name": "Dịch Vọng Hậu",
+          "filter": "dich-vong-hau",
+          "query": "Phố Dịch Vọng Hậu, Cầu Giấy, Hà Nội",
+          "zoom": 16,
+          "tip": "Khu ẩm thực phong phú từ lẩu, nướng, dimsum đến bún đậu và cà phê yên tĩnh."
+        }
+      };
+      var nodes = document.querySelectorAll("[data-zone]");
+      var input = document.getElementById("food-search");
+      var mapFrame = document.getElementById("food-google-map");
+      var mapLink = document.getElementById("zone-map-link");
+      function setZone(id){
+        var z = id ? Z[id] : null;
+        var query = z ? z.query : DEFAULT_QUERY;
+        var zoom = z ? z.zoom : 16;
+        nodes.forEach(function(n){ n.setAttribute("aria-pressed", String(n.getAttribute("data-zone") === id)); });
+        document.getElementById("zone-name").textContent = z ? z.name : "36 Xuân Thủy (AJC)";
+        document.getElementById("zone-tip").textContent = z ? z.tip : "Bấm vào từng khu vực bên dưới bản đồ để phóng to trên Google Maps, xem mẹo đi ăn và lọc quán tương ứng.";
+        if (mapFrame) {
+          mapFrame.src = "https://maps.google.com/maps?q=" + encodeURIComponent(query) + "&hl=vi&z=" + zoom + "&output=embed";
+          mapFrame.title = "Bản đồ Google Maps: " + (z ? z.name : "36 Xuân Thủy");
+        }
+        if (mapLink) {
+          mapLink.href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(query);
+        }
+        var targetFilter = z ? z.filter : "all";
+        var btn = document.querySelector("[data-filter-group='food'] [data-filter='" + targetFilter + "']");
+        if (btn) btn.click();
+        if (input) { input.value = ""; input.dispatchEvent(new Event("input", { bubbles: true })); }
+      }
+      nodes.forEach(function(n){
+        var id = n.getAttribute("data-zone");
+        n.addEventListener("click", function(){ setZone(id); });
+      });
+      document.getElementById("zone-clear").addEventListener("click", function(){ setZone(null); });
+    })();
+  </script>
+</body>
+</html>
