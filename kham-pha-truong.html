@@ -214,15 +214,18 @@
         <div class="bento-grid" data-reveal>
           <div class="bento-card col-8">
             <svg id="campus-map" viewBox="0 0 985 1024" role="group" aria-label="Sơ đồ khuôn viên Học viện Báo chí và Tuyên truyền" style="width:100%; height:auto; border-radius:20px; display:block;">
-              <image href="assets/images/kham-pha-truong/so-do-khuon-vien.jpg" x="0" y="0" width="985" height="1024" preserveAspectRatio="xMidYMid meet"/>
+              <image href="assets/images/kham-pha-truong/so-do-ajc-b11.png" x="0" y="0" width="985" height="1024" preserveAspectRatio="xMidYMid meet"/>
               <g class="map-b" data-building="ktx" role="button" tabindex="0" aria-pressed="false" aria-label="Khu Ký túc xá">
                 <rect x="216" y="34" width="178" height="102" rx="14"/>
               </g>
               <g class="map-b" data-building="cong-phu-2" role="button" tabindex="0" aria-pressed="false" aria-label="Cổng phụ 2 (Ký túc xá)">
                 <rect x="398" y="24" width="156" height="92" rx="12"/>
               </g>
-              <g class="map-b" data-building="a345" role="button" tabindex="0" aria-pressed="false" aria-label="Khu nhà A3, A4, A5">
-                <polygon points="156,166 318,158 318,238 238,244 232,318 142,318"/>
+              <g class="map-b" data-building="b11" role="button" tabindex="0" aria-pressed="false" aria-label="Giảng đường B11">
+                <polygon points="163,171 311,163 311,235 154,236"/>
+              </g>
+              <g class="map-b" data-building="a3" role="button" tabindex="0" aria-pressed="false" aria-label="Nhà A3">
+                <polygon points="154,238 232,238 224,315 145,315"/>
               </g>
               <g class="map-b" data-building="thuvien" role="button" tabindex="0" aria-pressed="false" aria-label="Nhà A2 - Thư viện">
                 <rect x="184" y="334" width="130" height="98" rx="10"/>
@@ -235,9 +238,6 @@
               </g>
               <g class="map-b" data-building="san" role="button" tabindex="0" aria-pressed="false" aria-label="Sân chung &amp; Đài phun nước">
                 <rect x="394" y="308" width="194" height="248" rx="16"/>
-              </g>
-              <g class="map-b" data-building="b10" role="button" tabindex="0" aria-pressed="false" aria-label="Giảng đường B10">
-                <rect x="666" y="146" width="168" height="62" rx="10"/>
               </g>
               <g class="map-b" data-building="b9" role="button" tabindex="0" aria-pressed="false" aria-label="Giảng đường B9">
                 <rect x="666" y="218" width="168" height="62" rx="10"/>
@@ -267,6 +267,7 @@
                 <rect x="416" y="836" width="118" height="78" rx="12"/>
               </g>
             </svg>
+            <p class="mb-0 mt-1"><strong>Nhà gửi xe sinh viên</strong> · Buổi sáng 3.000 đồng/lượt, từ 18 giờ 7.000 đồng/lượt.</p>
           </div>
           <div class="bento-card bento-card--navy col-4" style="align-self:start;">
             <span class="pill pill-yellow" style="align-self:flex-start;">Thông tin tòa nhà</span>
@@ -314,7 +315,7 @@
 
           <button type="button" class="bento-card bento-card--sage bento-card--interactive compact-card" data-modal-open="ajc-detail-modal" data-modal-badge="2.4. Giảng đường" data-modal-title="Các dãy nhà học B1, B4, B5, B6, B8, B9, B10, B11, B12" data-modal-meta="Nơi bạn dành phần lớn thời gian trên giảng đường" data-modal-body="Các dãy nhà B là hệ thống giảng đường chính.&#10;&#10;Cách đọc số phòng:&#10;Ví dụ B2-301: tòa B2, tầng 3, phòng 301.&#10;&#10;Sinh viên cần lưu ý:&#10;- Kiểm tra thời khóa biểu để xác định chính xác mã phòng học.&#10;- Xác định đúng tòa nhà trước khi di chuyển.&#10;- Chủ động đến lớp sớm để tránh nhầm phòng.&#10;- Theo dõi thông báo nếu có thay đổi địa điểm học.&#10;&#10;MẸO NHỎ CHO TÂN SINH VIÊN: Đừng chỉ nhớ tên môn học và giờ học! Hãy lưu lại cả mã tòa nhà và mã phòng học trong thời khóa biểu để không phải chạy vòng quanh Học viện tìm lớp nhé." aria-haspopup="dialog">
             <span class="pill pill-navy" style="align-self:flex-start;">2.4. Giảng đường</span>
-            <h3 style="margin:0;">Các dãy nhà học B1 - B12</h3>
+            <h3 style="margin:0;">Các giảng đường dãy B</h3>
             <p class="compact-card__excerpt">Hệ thống giảng đường chính cùng mẹo đọc mã phòng học...</p>
             <span class="compact-card__cta">Xem chi tiết &rarr;</span>
           </button>
@@ -475,23 +476,23 @@
   <script>
     (function(){
       var D={
-        "cong": {"name": "Cổng chính 36 Xuân Thủy", "short": "Cổng chính", "desc": "Cổng chính trên đường Xuân Thủy, nơi đón sinh viên mỗi ngày và là điểm hẹn quen thuộc của cả trường.", "floors": "Cổng chính", "tip": "Đến sớm vào tuần đầu học kỳ để làm quen đường đi và giờ cao điểm ra vào."},
-        "cong-nps": {"name": "Cổng phụ 1 (Nguyễn Phong Sắc)", "short": "Cổng phụ 1", "desc": "Cổng phụ kết nối ra đường Nguyễn Phong Sắc, thuận tiện đi từ khu dãy nhà B.", "floors": "Cổng phụ", "tip": "Không mở thứ 7 và chủ nhật."},
-        "cong-phu-2": {"name": "Cổng phụ 2 (Ký túc xá)", "short": "Cổng phụ 2", "desc": "Cổng phụ nối từ khuôn viên trường ra ngõ 81 Nguyễn Phong Sắc và khu Ký túc xá.", "floors": "Cổng phụ KTX", "tip": "Rất tiện cho sinh viên ở KTX di chuyển lên giảng đường và Hội trường C."},
-        "a1": {"name": "Nhà A1 - Hành chính", "short": "Nhà A1", "desc": "Tòa nhà hành chính, tập trung các phòng ban. Đây là tòa duy nhất có thang máy.", "floors": "11 tầng", "tip": "Mang sẵn giấy tờ cần nộp. Giờ làm việc: Sáng 8h - 11h, Chiều 13h30 - 17h30."},
-        "thuvien": {"name": "Nhà A2 - Thư viện", "short": "Thư viện A2", "desc": "Nơi mượn giáo trình, đọc báo và tự học yên tĩnh trước mùa thi.", "floors": "5 tầng", "tip": "Giờ mở cửa thay đổi theo học kỳ, xem thông báo trước khi đến và giữ yên lặng."},
-        "a345": {"name": "Khu nhà A3, A4, A5", "short": "A3 / A4 / A5", "desc": "Khu phòng làm việc và không gian hỗ trợ đào tạo nằm phía sau tòa A2, sát đường sang KTX.", "floors": "Khu dãy nhà A", "tip": "Kiểm tra trước thông báo phòng ban hoặc lịch họp trước khi di chuyển."},
-        "hoitruong": {"name": "Hội trường C", "short": "Hội trường C", "desc": "Trung tâm tổ chức sự kiện của AJC, nơi diễn ra lễ khai giảng, hội thảo và các đêm nhạc chào tân.", "floors": "2 tầng", "tip": "Chương trình lớn thường đông, hãy đến sớm để có chỗ ngồi đẹp."},
-        "san": {"name": "Sân chung & Đài phun nước", "short": "Sân chung", "desc": "Khoảng sân trung tâm thoáng mát giữa Hội trường C và các dãy nhà, nơi các CLB tập luyện và tổ chức sự kiện.", "floors": "Ngoài trời", "tip": "Buổi chiều muộn là lúc sân đông vui nhất."},
-        "b": {"name": "Giảng đường B1", "short": "B1", "desc": "Dãy giảng đường chính nằm ngay phía sau Cổng chính, nơi học lý thuyết hằng ngày.", "floors": "6 tầng", "tip": "Đọc kỹ ký hiệu phòng trên thời khóa biểu (ví dụ B1-301) để lên đúng tầng."},
-        "b3": {"name": "Studio B3", "short": "Studio B3", "desc": "Không gian thực hành báo chí, truyền thông với đầy đủ thiết bị podcast, ghi âm, truyền hình và luyện MC.", "floors": "Khu thực hành", "tip": "Liên hệ giảng viên phụ trách học phần để đăng ký mượn phòng thực hành."},
-        "b5": {"name": "Giảng đường B5", "short": "B5", "desc": "Dãy giảng đường chính phía đông nam khuôn viên, gần Cổng phụ 1.", "floors": "2 tầng", "tip": "Đọc ký hiệu phòng (ví dụ B5-201) để biết tòa và tầng."},
-        "b6": {"name": "Giảng đường B6", "short": "B6", "desc": "Dãy giảng đường chính nằm phía trên Cổng phụ 1, cạnh tòa B7.", "floors": "2 tầng", "tip": "Đi từ Cổng phụ 1 Nguyễn Phong Sắc vào rất nhanh."},
-        "b7": {"name": "B7 - Trung tâm Tin học", "short": "B7", "desc": "Trung tâm Tin học, nơi tìm hiểu khóa học, đăng ký thi và nhận chứng chỉ tin học.", "floors": "2 tầng", "tip": "Tầng 2 phòng cuối cùng bên phải. Giờ làm việc: Sáng 8h - 11h, Chiều 13h30 - 17h30."},
-        "b8": {"name": "Giảng đường B8", "short": "B8", "desc": "Dãy giảng đường chính nằm giữa tòa B7 và B9.", "floors": "4 tầng", "tip": "Đọc ký hiệu phòng (ví dụ B8-201) để biết tòa và tầng."},
-        "b9": {"name": "Giảng đường B9", "short": "B9", "desc": "Dãy giảng đường chính nằm giữa tòa B8 và B10.", "floors": "4 tầng", "tip": "Kiểm tra kỹ mã phòng trên cổng đào tạo trước giờ học."},
-        "b10": {"name": "Giảng đường B10", "short": "B10", "desc": "Dãy giảng đường phía đông bắc khuôn viên, giáp ngõ 81 Nguyễn Phong Sắc.", "floors": "Dãy giảng đường B", "tip": "Nên đi sớm 10 phút nếu di chuyển từ Cổng chính 36 Xuân Thủy."},
-        "ktx": {"name": "Khu Ký túc xá AJC", "short": "Ký túc xá", "desc": "Khu nội trú sinh viên tại 89 Nguyễn Phong Sắc, đầy đủ điện, nước, wifi, máy giặt và sân thể thao.", "floors": "3 tòa", "tip": "Mở cửa: 5h30, Đóng cửa: 23h."}
+        "cong": {"name":"Cổng chính 36 Xuân Thủy","short":"Cổng chính","desc":"Cổng chính trên đường Xuân Thủy, nơi đón sinh viên mỗi ngày và là điểm hẹn quen thuộc của cả trường.","floors":"Cổng chính","tip":"Đến sớm vào tuần đầu học kỳ để làm quen đường đi và giờ cao điểm ra vào."},
+        "cong-nps": {"name":"Cổng phụ 1 (Nguyễn Phong Sắc)","short":"Cổng phụ 1","desc":"Cổng phụ kết nối ra đường Nguyễn Phong Sắc, thuận tiện đi từ khu dãy nhà B.","floors":"Cổng phụ","tip":"Không mở thứ 7 và chủ nhật."},
+        "cong-phu-2": {"name":"Cổng phụ 2 (Ký túc xá)","short":"Cổng phụ 2","desc":"Cổng phụ nối từ khuôn viên trường ra ngõ 81 Nguyễn Phong Sắc và khu Ký túc xá.","floors":"Cổng phụ KTX","tip":"Rất tiện cho sinh viên ở KTX di chuyển lên giảng đường và Hội trường C."},
+        "a1": {"name":"Nhà A1 - Hành chính","short":"Nhà A1","desc":"Tòa nhà hành chính, tập trung các phòng ban. Đây là tòa duy nhất có thang máy.","floors":"11 tầng","tip":"Mang sẵn giấy tờ cần nộp. Nếu đi lại khó khăn hoặc xách đồ nặng, A1 là tòa thuận tiện nhất."},
+        "thuvien": {"name":"Nhà A2 - Thư viện","short":"Thư viện A2","desc":"Nơi mượn giáo trình, đọc báo và tự học yên tĩnh.","floors":"5 tầng","tip":"Giờ mở cửa thay đổi theo học kỳ, xem thông báo trước khi đến."},
+        "hoitruong": {"name":"Hội trường C","short":"Hội trường C","desc":"Trung tâm tổ chức sự kiện của AJC, nơi diễn ra lễ khai giảng, hội thảo, chương trình văn nghệ.","floors":"2 tầng","tip":"Chương trình lớn thường đông, hãy đến sớm để có chỗ ngồi đẹp."},
+        "san": {"name":"Sân chung & Đài phun nước","short":"Sân chung","desc":"Khu sinh hoạt chung rộng và thoáng, nơi các CLB tập luyện và tổ chức hoạt động.","floors":"Ngoài trời","tip":"Buổi chiều muộn là lúc sân đông vui nhất."},
+        "b": {"name":"Giảng đường B1","short":"B1","desc":"Dãy giảng đường chính, nơi học lý thuyết hằng ngày.","floors":"6 tầng","tip":"Đọc ký hiệu phòng (ví dụ B1-301) để biết tòa và tầng."},
+        "b3": {"name":"Studio B3","short":"Studio B3","desc":"Không gian thực hành báo chí, truyền thông với đầy đủ thiết bị podcast, ghi âm, truyền hình và luyện MC.","floors":"Khu thực hành","tip":"Liên hệ giảng viên phụ trách học phần để đăng ký mượn phòng thực hành."},
+        "b5": {"name":"Giảng đường B5","short":"B5","desc":"Dãy giảng đường chính, nơi học lý thuyết hằng ngày.","floors":"2 tầng","tip":"Đọc ký hiệu phòng (ví dụ B5-201) để biết tòa và tầng."},
+        "b6": {"name":"Giảng đường B6","short":"B6","desc":"Dãy giảng đường chính, nơi học lý thuyết hằng ngày.","floors":"2 tầng","tip":"Đọc ký hiệu phòng (ví dụ B6-201) để biết tòa và tầng."},
+        "b7": {"name":"B7 - Trung tâm Tin học","short":"B7","desc":"Trung tâm Tin học, nơi tìm hiểu khóa học, đăng ký thi và nhận chứng chỉ tin học.","floors":"2 tầng","tip":"Tầng 2 phòng cuối cùng bên phải. Giờ làm việc: Sáng 8h - 11h, Chiều 13h30 - 17h30."},
+        "b8": {"name":"Giảng đường B8","short":"B8","desc":"Dãy giảng đường chính, nơi học lý thuyết hằng ngày.","floors":"4 tầng","tip":"Đọc ký hiệu phòng (ví dụ B8-201) để biết tòa và tầng."},
+        "b9": {"name":"Giảng đường B9","short":"B9","desc":"Dãy giảng đường chính, nơi học lý thuyết hằng ngày.","floors":"4 tầng","tip":"Đọc ký hiệu phòng (ví dụ B9-201) để biết tòa và tầng."},
+        "ktx": {"name":"Khu Ký túc xá AJC","short":"Ký túc xá","desc":"Khu nội trú sinh viên tại 89 Nguyễn Phong Sắc, đầy đủ điện, nước, Wi-Fi, máy giặt, máy lọc nước và sân thể thao.","floors":"3 tòa","tip":"Mở cửa: 5h30, Đóng cửa: 23h."},
+        "a3": {"name":"Nhà A3","short":"A3","desc":"A3 nằm giữa B11 và Thư viện A2.","floors":"—","tip":"Từ A2, đi về phía B11 để đến A3."},
+        "b11": {"name":"Giảng đường B11","short":"B11","desc":"Dãy giảng đường chính, nơi học lý thuyết hằng ngày.","floors":"5 tầng","tip":"B11 cũng là góc check-in được gọi là “Góc Châu Âu trong lòng 36 Xuân Thủy”."}
       };
       var nodes=document.querySelectorAll("[data-building]");
       function select(id){
